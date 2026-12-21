@@ -7,6 +7,7 @@ __pycache__/
 *.duckdb
 *.duckdb.wal
 cache/
+logs/
 scripts/_recon_out.txt
 dist/
 *.egg-info/

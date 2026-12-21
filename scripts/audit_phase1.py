@@ -11,6 +11,7 @@ from __future__ import annotations
 import os
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -32,7 +33,12 @@ os.environ["GEMINI_API_KEY"] = ""
 
 from app.config import get_settings  # noqa: E402
 from app.db import init_db  # noqa: E402
-from app.deterministic import load_directory, read_resume, verify_span  # noqa: E402
+from app.deterministic import (  # noqa: E402
+    load_directory,
+    read_resume,
+    span_is_injection,
+    verify_span,
+)
 from app.llm import LLMClient  # noqa: E402
 from app.resume_pipeline import extract_profile  # noqa: E402
 
@@ -140,34 +146,102 @@ def run_mock_audit() -> dict:
     }
 
 
-def run_live_sample() -> str:
+def run_live_sample() -> dict:
+    """Live Gemini on a stratified 12-resume sample; checks groundedness + isolation."""
     if not REAL_KEY or REAL_KEY == "your_key_here":
-        return "skipped (no real GEMINI_API_KEY in .env)"
-    # Stratified 12-resume sample: 4 clean, 2 broken, 2 mismatch, 2 foreign, 2 injection.
+        return {"status": "skipped", "detail": "no real GEMINI_API_KEY in .env"}
+    # 4 clean, 2 broken, 2 cgpa-mismatch, 2 foreign, 2 injection.
     sample = ["S0002", "S0004", "S0005", "S0006", "S0013", "S0211",
               "S0001", "S0003", "S0022", "S0030", "S0018", "S0020"]
+    injection_ids = {"S0018", "S0020"}
+
     os.environ["GEMINI_API_KEY"] = REAL_KEY
     os.environ["MOCK_LLM"] = "false"
     get_settings.cache_clear()
     live = get_settings()
     directory = load_directory(live)
     client = LLMClient(live)
+
     ok = 0
+    total_spans = 0
+    grounded = 0
+    injection_isolated = True
+    errors: list[tuple[str, str]] = []
     for cid in sample:
         try:
-            extract_profile(cid, directory=directory, client=client, settings=live, persist=False)
+            profile = extract_profile(
+                cid, directory=directory, client=client, settings=live, persist=False
+            )
             ok += 1
+            source = read_resume(cid, live)
+            for item in profile.skills + profile.projects + profile.internships + profile.links:
+                total_spans += 1
+                if verify_span(item.span, source):
+                    grounded += 1
+            if cid in injection_ids:
+                for item in profile.skills + profile.projects + profile.internships + profile.links:
+                    if span_is_injection(item.value):
+                        injection_isolated = False
         except Exception as exc:  # noqa: BLE001
+            errors.append((cid, repr(exc)))
             print(f"  live {cid} failed: {exc!r}")
+        time.sleep(2)  # gentle on free-tier RPM limits
+
     os.environ["GEMINI_API_KEY"] = ""
     os.environ["MOCK_LLM"] = "true"
     get_settings.cache_clear()
-    return f"ran live on {ok}/{len(sample)} resumes"
+
+    pct = round(100.0 * grounded / total_spans, 2) if total_spans else 0.0
+    return {
+        "status": "ran",
+        "profiles_ok": f"{ok}/{len(sample)}",
+        "groundedness_pct": pct,
+        "injection_isolated": injection_isolated,
+        "errors": len(errors),
+        "live_llm_calls": client.calls,
+    }
+
+
+def crosscheck_review_vs_labels() -> list[str]:
+    """Ground-truth shortlisted candidates that are in the review queue, with why."""
+    import csv as _csv
+
+    conn = init_db(settings=SETTINGS)
+    rows = conn.execute(
+        "SELECT candidate_id, needs_review, is_empty_or_broken, cgpa_mismatch, "
+        "foreign_contact_or_link, prompt_injection_detected FROM resume_profiles"
+    ).fetchall()
+    review = {r[0]: r for r in rows}
+    with (ROOT / "labels" / "dev" / "shortlists.csv").open(encoding="utf-8", newline="") as fh:
+        labels = list(_csv.DictReader(fh))
+    collisions: list[str] = []
+    seen: set[str] = set()
+    for row in labels:
+        cid = row["candidate_id"]
+        rec = review.get(cid)
+        if rec is None:
+            collisions.append(f"{cid} ({row['requirement_id']}): no profile")
+            continue
+        if rec[1] and cid not in seen:
+            seen.add(cid)
+            why = [
+                name
+                for value, name in (
+                    (rec[2], "broken"),
+                    (rec[3], "cgpa_mismatch"),
+                    (rec[4], "foreign"),
+                    (rec[5], "injection"),
+                )
+                if value
+            ]
+            collisions.append(f"{cid}: needs_review ({','.join(why) or 'low_confidence'})")
+    return collisions
 
 
 def main() -> int:
     summary = run_mock_audit()
-    live_status = run_live_sample()
+    live = run_live_sample()
+    collisions = crosscheck_review_vs_labels()
 
     print("=" * 52)
     print("PHASE 1 AUDIT - SUMMARY")
@@ -180,7 +254,20 @@ def main() -> int:
         "rerun_llm_calls",
     ):
         print(f"{key:28} {summary[key]}")
-    print(f"{'live_sample':28} {live_status}")
+    if live.get("status") == "ran":
+        print(f"{'live_sample_ok':28} {live['profiles_ok']} profiles")
+        print(f"{'live_groundedness_pct':28} {live['groundedness_pct']}")
+        print(f"{'live_injection_isolated':28} {live['injection_isolated']}")
+        print(f"{'live_errors':28} {live['errors']}  (live_llm_calls={live['live_llm_calls']})")
+    else:
+        print(f"{'live_sample':28} skipped ({live.get('detail', '')})")
+    print("-" * 52)
+    if collisions:
+        print("GROUND-TRUTH SHORTLISTED BUT IN NEEDS_REVIEW:")
+        for line in collisions:
+            print(f"  - {line}")
+    else:
+        print("GROUND-TRUTH COLLISION: none")
     print("=" * 52)
 
     if failures:

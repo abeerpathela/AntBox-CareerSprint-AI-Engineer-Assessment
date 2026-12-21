@@ -1,15 +1,16 @@
 # AntBox Career Sprint — Shortlist Agent
-# Phase 0 + Phase 1. Targets are portable; on Windows use `py` instead of `python`.
+# Phase 0 + Phase 1 + Phase 2. Targets are portable; on Windows use `py` instead of `python`.
 
-PY ?= python
+PY ?= py
 DATA ?= labels/dev
 
-.PHONY: help install test audit run eval clean
+.PHONY: help install test audit run audit2 eval clean
 
 help:
 	@echo "make install   - install pinned dependencies"
-	@echo "make test      - run the Phase 1 unit + adversarial tests"
+	@echo "make test      - run the unit + adversarial tests (Phase 1 + Phase 2)"
 	@echo "make audit     - run the full 300-resume Phase 1 audit"
+	@echo "make audit2    - run the Phase 2 shortlist agent audit (all 8 requirements)"
 	@echo "make run       - run the full offline pipeline (MOCK_LLM=true)"
 	@echo "make eval DATA=labels/dev - release-gating evals (Task C, later phase)"
 
@@ -21,6 +22,9 @@ test:
 
 audit:
 	$(PY) scripts/audit_phase1.py
+
+audit2:
+	$(PY) scripts/audit_phase2.py
 
 run:
 	$(PY) scripts/run_phase1.py

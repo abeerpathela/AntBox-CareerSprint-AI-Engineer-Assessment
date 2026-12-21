@@ -11,16 +11,34 @@ from typing import Any
 
 from app.config import Settings, get_settings
 from app.deterministic import (
+    EMAIL_RE,
     GITHUB_RE,
     LINKEDIN_RE,
+    PHONE_RE,
     parse_stated_cgpa,
     section_headers,
     span_is_injection,
 )
-from app.schemas import ExtractedResumeLLM, SpannedItem
+from app.requirement import parse_requirement
+from app.schemas import (
+    CitedReason,
+    ExtractedResumeLLM,
+    ParsedRequirement,
+    RankerLLMOutput,
+    RankedCandidate,
+    SpannedItem,
+)
 
 PROMPT_NAME = "resume_extract_v1.txt"
+PARSE_PROMPT = "parse_requirement_v1.txt"
+RANK_PROMPT = "shortlist_rank_v1.txt"
 MOCK_PARSER_VERSION = "m1"
+
+RESPONSE_MODELS: dict[str, type] = {
+    PROMPT_NAME: ExtractedResumeLLM,
+    PARSE_PROMPT: ParsedRequirement,
+    RANK_PROMPT: RankerLLMOutput,
+}
 
 
 class RateLimitError(RuntimeError):
@@ -45,30 +63,36 @@ class LLMClient:
         self,
         prompt_file: str,
         user_content: str,
-        response_model: type[ExtractedResumeLLM] = ExtractedResumeLLM,
-    ) -> tuple[ExtractedResumeLLM, dict[str, Any]]:
-        """Return a validated extraction and a usage dict. Retries HTTP 429."""
+        response_model: type | None = None,
+    ) -> tuple[Any, dict[str, Any]]:
+        """Return a validated structured response and a usage dict.
+
+        Retries HTTP 429 and transient 5xx/UNAVAILABLE errors. In MOCK_LLM mode a
+        deterministic, offline handler produces a realistic grounded result for each
+        supported prompt (resume extraction, requirement parsing, shortlist ranking).
+        """
+        response_model = response_model or RESPONSE_MODELS.get(prompt_file, ExtractedResumeLLM)
         self.last_user_content = user_content
         prompt_text = self._read_prompt(prompt_file)
         started = time.perf_counter()
         if self.settings.mock_llm:
-            extracted = self._mock_extract(user_content)
+            produced = self._mock_response(prompt_file, user_content)
             usage = self._usage(
                 model="mock",
                 prompt_text=prompt_text,
                 user_content=user_content,
-                output_text=extracted.model_dump_json(),
+                output_text=produced.model_dump_json(),
                 started=started,
                 cost_multiplier=0.0,
             )
             self.calls += 1
-            return response_model.model_validate(extracted.model_dump()), usage
+            return response_model.model_validate(produced.model_dump()), usage
 
         if not self.settings.gemini_api_key:
             raise RuntimeError(
                 "MOCK_LLM is false and GEMINI_API_KEY is empty. Set a key or MOCK_LLM=true."
             )
-        extracted, raw_usage = self._live_with_retries(prompt_text, user_content, response_model)
+        produced, raw_usage = self._live_with_retries(prompt_text, user_content, response_model)
         self.calls += 1
         usage = self._usage_from_provider(
             raw_usage,
@@ -76,9 +100,16 @@ class LLMClient:
             started=started,
             prompt_text=prompt_text,
             user_content=user_content,
-            output_text=extracted.model_dump_json(),
+            output_text=produced.model_dump_json(),
         )
-        return extracted, usage
+        return produced, usage
+
+    def _mock_response(self, prompt_file: str, user_content: str):
+        if prompt_file == PARSE_PROMPT:
+            return parse_requirement(user_content)
+        if prompt_file == RANK_PROMPT:
+            return self._mock_rank(user_content)
+        return self._mock_extract(user_content)
 
     def _read_prompt(self, prompt_file: str) -> str:
         path = self.settings.prompts_dir / prompt_file
@@ -92,18 +123,18 @@ class LLMClient:
         user_content: str,
         response_model: type[ExtractedResumeLLM],
     ) -> tuple[ExtractedResumeLLM, dict[str, Any]]:
-        delay = 1.0
+        delay = 2.0
         last_error: Exception | None = None
-        for attempt in range(4):
+        for attempt in range(6):
             try:
                 return self._live_once(prompt_text, user_content, response_model)
             except RateLimitError as exc:
                 last_error = exc
-                if attempt == 3:
+                if attempt == 5:
                     break
                 self.sleeper(delay)
-                delay *= 2
-        raise RateLimitError(f"Gemini rate limit persisted after retries: {last_error}")
+                delay = min(delay * 2, 30.0)
+        raise RateLimitError(f"Gemini transient error persisted after retries: {last_error}")
 
     def _live_once(
         self,
@@ -140,7 +171,7 @@ class LLMClient:
                 config=config,
             )
         except Exception as exc:
-            if _is_rate_limit(exc):
+            if _is_transient(exc):
                 raise RateLimitError(str(exc)) from exc
             raise
         text = getattr(response, "text", None) or ""
@@ -170,6 +201,55 @@ class LLMClient:
             stated_cgpa=cgpa,
             cgpa_span=cgpa_span,
             cgpa_confidence=0.96 if cgpa_span else 0.20,
+        )
+
+    def _mock_rank(self, user_content: str) -> RankerLLMOutput:
+        """Deterministic offline ranker: score by must/nice skill overlap + sprint score.
+
+        Every reason cites a verbatim span from the candidate's (sanitized) resume or
+        sprint note, so the offline path is 100% grounded by construction.
+        """
+        requirement = _requirement_json(user_content)
+        must = [s for s in requirement.get("must_have_skills", [])]
+        nice = [s for s in requirement.get("nice_to_have_skills", [])]
+        scored: list[tuple[float, int, str, list[CitedReason]]] = []
+        for block in _candidate_blocks(user_content):
+            resume = block["resume"]
+            must_hits = [(s, _find_verbatim(s, resume)) for s in must]
+            must_hits = [(s, span) for s, span in must_hits if span]
+            nice_hits = [(s, _find_verbatim(s, resume)) for s in nice]
+            nice_hits = [(s, span) for s, span in nice_hits if span]
+            sprint = block["score"] or 0
+            score = (
+                0.55 * (len(must_hits) / len(must) if must else 0.0)
+                + 0.20 * (len(nice_hits) / len(nice) if nice else 0.0)
+                + 0.25 * (sprint / 100.0)
+            )
+            reasons: list[CitedReason] = []
+            for skill, span in (must_hits or nice_hits)[:2]:
+                reasons.append(CitedReason(claim=f"Uses {skill}", source="resume", span=span))
+            if block["note"]:
+                reasons.append(
+                    CitedReason(claim="Career-sprint reviewer note", source="sprint_notes", span=block["note"])
+                )
+            if not reasons:
+                for token in _split_skills(block["skills"]):
+                    span = _find_verbatim(token, resume)
+                    if span:
+                        reasons.append(CitedReason(claim=f"Has {token}", source="resume", span=span))
+                        break
+            if not reasons:
+                continue
+            scored.append((score, sprint, block["candidate_id"], reasons))
+
+        scored.sort(key=lambda row: (-row[0], -row[1], row[2]))
+        return RankerLLMOutput(
+            candidates=[
+                RankedCandidate(
+                    candidate_id=cid, rank=index + 1, score=round(score, 4), reasons=reasons
+                )
+                for index, (score, _sprint, cid, reasons) in enumerate(scored[:10])
+            ]
         )
 
     def _usage(
@@ -270,6 +350,115 @@ def _unwrap_resume(user_content: str) -> str:
     return match.group(1) if match else user_content
 
 
+# --- Ranker packet parsing (shared with app/shortlist_agent.py) ----------------
+RANK_REQ_MARKER = "REQUIREMENT_JSON:"
+CAND_TAG = "untrusted_candidate_data"
+
+
+def _requirement_json(user_content: str) -> dict[str, Any]:
+    match = re.search(rf"^{re.escape(RANK_REQ_MARKER)}\s*(\{{.*\}})\s*$", user_content, re.MULTILINE)
+    if not match:
+        return {}
+    try:
+        return json.loads(match.group(1))
+    except json.JSONDecodeError:
+        return {}
+
+
+def _candidate_blocks(user_content: str) -> list[dict[str, Any]]:
+    pattern = re.compile(
+        rf'<{CAND_TAG} candidate_id="([^"]+)">(.*?)</{CAND_TAG}>', re.DOTALL
+    )
+    blocks: list[dict[str, Any]] = []
+    for match in pattern.finditer(user_content):
+        body = match.group(2)
+        score_text = _tag_text(body, "sprint_score")
+        blocks.append(
+            {
+                "candidate_id": match.group(1),
+                "score": int(score_text) if score_text.strip().isdigit() else None,
+                "note": _tag_text(body, "sprint_note").strip(),
+                "skills": _tag_text(body, "skills").strip(),
+                "resume": _tag_text(body, "resume"),
+            }
+        )
+    return blocks
+
+
+def _tag_text(body: str, tag: str) -> str:
+    match = re.search(rf"<{tag}>(.*?)</{tag}>", body, re.DOTALL)
+    return match.group(1) if match else ""
+
+
+def _find_verbatim(needle: str, haystack: str) -> str | None:
+    """Return the verbatim substring of haystack matching needle (case-insensitive)."""
+    if not needle:
+        return None
+    match = re.search(re.escape(needle), haystack, flags=re.IGNORECASE)
+    return match.group(0) if match else None
+
+
+def _split_skills(skills: str) -> list[str]:
+    return [part.strip() for part in skills.split(",") if part.strip()]
+
+
+def content_cache_file(key: str, settings: Settings | None = None) -> Path:
+    settings = settings or get_settings()
+    folder = settings.cache_dir / "shortlist"
+    folder.mkdir(parents=True, exist_ok=True)
+    digest = hashlib.sha256(key.encode("utf-8")).hexdigest()[:24]
+    return folder / f"{digest}.json"
+
+
+def content_cache_key(prompt_file: str, user_content: str, settings: Settings) -> str:
+    mode = "mock" if settings.mock_llm else "live"
+    return f"{prompt_file}|{mode}|{settings.model_name}|{user_content}"
+
+
+def read_content_cache(key: str, settings: Settings | None = None) -> dict[str, Any] | None:
+    path = content_cache_file(key, settings)
+    if not path.is_file():
+        return None
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return None
+
+
+def write_content_cache(key: str, payload: dict[str, Any], settings: Settings | None = None) -> None:
+    path = content_cache_file(key, settings)
+    path.write_text(json.dumps(payload), encoding="utf-8")
+
+
+def sanitize_for_llm(resume_text: str, candidate_name: str = "") -> str:
+    """Remove PII (name line, emails, phones, profile URLs) before sending a resume to an LLM.
+
+    The result is a strict subset of the raw resume, so any span verified against the
+    sanitized text also verifies against the raw text.
+    """
+    name_key = re.sub(r"\s+", " ", candidate_name.strip().lower())
+    lines: list[str] = []
+    for raw_line in resume_text.splitlines():
+        cleaned = EMAIL_RE.sub(" ", raw_line)
+        cleaned = PHONE_RE.sub(" ", cleaned)
+        cleaned = GITHUB_RE.sub(" ", cleaned)
+        cleaned = LINKEDIN_RE.sub(" ", cleaned)
+        squashed = re.sub(r"\s+", " ", cleaned).strip()
+        if name_key and name_key in squashed.lower():
+            squashed = squashed.replace(candidate_name, " ")
+            cleaned = cleaned.replace(candidate_name, " ")
+        lines.append(cleaned)
+    # Drop the leading name header if it is now (near) empty or a short name-only line.
+    while lines and not lines[0].strip():
+        lines.pop(0)
+    if lines:
+        head = lines[0].strip()
+        if head and not any(ch in head for ch in "@/|") and len(head.split()) <= 4 and head.replace(" ", "").isalpha():
+            lines[0] = ""
+    return "\n".join(lines)
+
+
+
 def _skills_from_resume(text: str, headers: set[str]) -> list[SpannedItem]:
     if "SKILLS" not in headers:
         return []
@@ -350,12 +539,32 @@ def _estimate_cost(settings: Settings, input_tokens: int, output_tokens: int) ->
     ) / 1_000_000
 
 
-def _is_rate_limit(exc: Exception) -> bool:
+def _is_transient(exc: Exception) -> bool:
+    """True for rate limits (429) and transient provider errors (5xx/UNAVAILABLE)."""
     code = getattr(exc, "code", None) or getattr(exc, "status_code", None)
-    if code == 429:
+    if code in {429, 500, 502, 503, 504}:
         return True
     message = str(exc).lower()
-    return "429" in message or "resource_exhausted" in message or "rate limit" in message
+    return any(
+        token in message
+        for token in (
+            "429",
+            "resource_exhausted",
+            "resource exhausted",
+            "rate limit",
+            "503",
+            "500",
+            "502",
+            "504",
+            "unavailable",
+            "overloaded",
+            "high demand",
+            "deadline exceeded",
+            "timed out",
+            "timeout",
+            "internal error",
+        )
+    )
 
 
 def _coerce_live_payload(payload: Any, response_model: type[ExtractedResumeLLM]) -> tuple[ExtractedResumeLLM, dict[str, Any]]:

@@ -1,7 +1,7 @@
-"""Pydantic models for resume profiles. Task B and Task D models can extend this module."""
+"""Pydantic models for resume profiles (Phase 1) and the shortlist agent (Task B)."""
 from __future__ import annotations
 
-from typing import Any
+from typing import Any, Literal
 
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
@@ -74,3 +74,93 @@ class ResumeProfile(BaseModel):
     flags: DeterministicFlags = Field(default_factory=DeterministicFlags)
     extraction_skipped_llm: bool = False
     llm_usage: dict[str, Any] | None = None
+
+
+# --- Task B: shortlist agent models -------------------------------------------
+
+
+class ParsedRequirement(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+
+    role_title: str | None = None
+    min_cgpa: float | None = None
+    eligible_batches: list[int] = Field(default_factory=list)
+    allowed_cities: list[str] = Field(default_factory=list)
+    available_by: str | None = None
+    allowed_programs: list[str] = Field(default_factory=list)
+    must_have_skills: list[str] = Field(default_factory=list)
+    nice_to_have_skills: list[str] = Field(default_factory=list)
+    has_contradiction: bool = False
+    contradiction_reason: str | None = None
+    missing_critical_info: bool = False
+    clarifying_question: str | None = None
+
+
+class CitedReason(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+
+    claim: str
+    source: Literal["resume", "sprint_notes"]
+    span: str
+
+
+class RankedCandidate(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+
+    candidate_id: str
+    rank: int
+    score: float
+    reasons: list[CitedReason] = Field(default_factory=list)
+
+
+class RankerLLMOutput(BaseModel):
+    """Internal shape returned by the ranker prompt (a list of ranked candidates)."""
+
+    model_config = ConfigDict(extra="ignore")
+
+    candidates: list[RankedCandidate] = Field(default_factory=list)
+
+
+class RunTrace(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+
+    run_id: str
+    requirement_id: str | None = None
+    llm_mode: Literal["live", "mock"]
+    tools_called: list[str] = Field(default_factory=list)
+    total_input_tokens: int = 0
+    total_output_tokens: int = 0
+    total_latency_ms: float = 0.0
+    total_cost_usd: float = 0.0
+    eligible_pool_count: int = 0
+    filtered_out_review_count: int = 0
+    dropped_ungrounded_reasons_count: int = 0
+    clarification_triggered: bool = False
+
+
+class ShortlistResponse(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+
+    status: Literal["shortlist_ready", "clarification_needed"]
+    clarifying_question: str | None = None
+    parsed_requirement: ParsedRequirement
+    shortlist: list[RankedCandidate] = Field(default_factory=list)
+    trace: RunTrace
+
+
+class ShortlistRequest(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+
+    requirement_text: str | None = None
+    requirement_id: str | None = None
+
+
+class HealthResponse(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+
+    status: Literal["ok"] = "ok"
+    db_ready: bool
+    candidates_count: int
+    profiles_count: int
+    llm_mode: str
+    model_name: str

@@ -1,0 +1,10 @@
+# Pinned for reproducible clean-machine installs (Python 3.11+).
+fastapi==0.136.1
+uvicorn==0.46.0
+pydantic==2.13.3
+duckdb==2.0.1
+pandas==3.0.3
+google-genai==1.73.1
+python-dotenv==1.2.2
+pytest==9.1.1
+httpx==0.28.1

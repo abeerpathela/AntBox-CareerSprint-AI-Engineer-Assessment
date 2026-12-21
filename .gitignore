@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.duckdb
+*.duckdb.wal
+cache/
+scripts/_recon_out.txt
+dist/
+*.egg-info/
+.coverage
+htmlcov/

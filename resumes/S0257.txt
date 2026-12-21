@@ -1,0 +1,23 @@
+SMRUTI BHATT
+smruti.bhatt65@gmail.com | +91 73997 44580 | github.com/smrutibha676 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.85 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, FastAPI, Docker, React, Django
+
+PROJECTS
+Placement Cell Assistant
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Built the React frontend with reusable components for a placement cell.
+
+Small Retail Shop Platform
+- Developed a Django app with role-based access for a small retail shop.
+- Containerised the app with Docker and docker-compose.
+- Wrote the data import and validation scripts in Python for a small retail shop.
+
+Local Clinic Tracker
+- Cleaned 16k rows with pandas, handling missing values and duplicates.

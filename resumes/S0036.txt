@@ -1,0 +1,19 @@
+VIHAAN PATEL
+vihaan.patel42@gmail.com | +91 74504 55713 | github.com/vihaanpat383 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2023 - 2027)
+CGPA: 8.33 / 10
+
+SKILLS
+Java, Spring Boot, SQL, Docker, Redis, Git, PostgreSQL
+
+PROJECTS
+Bus Pass System Platform
+- Containerised the app with Docker and docker-compose.
+- Added Redis caching and a job queue for slow requests.
+- Implemented the core module in Java with unit tests.
+
+Local Clinic Dashboard
+- Wrote SQL queries and views to report weekly numbers for a local clinic.
+- Designed a PostgreSQL schema with 11 tables and indexes for a local clinic.

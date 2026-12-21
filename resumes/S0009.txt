@@ -1,0 +1,23 @@
+RIYA RATH
+riya.rath26@gmail.com | +91 75166 40073 | github.com/riyarat245 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Eastgate University (2023 - 2027)
+CGPA: 9.9 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), LangChain, LLM evals, Pydantic, FastAPI, SQL, TypeScript, Node.js
+
+PROJECTS
+Event Ticketing Platform
+- Used LangChain to orchestrate retrieval and generation steps.
+- Called the Gemini API to summarise event ticketing records into structured notes.
+- Wrote the client in TypeScript with typed API calls.
+
+Local Clinic Platform
+- Automated a weekly report for a local clinic with a Python script.
+- Built a Node.js and Express API for a local clinic.
+- Validated LLM output with Pydantic models and retried on schema errors.
+
+College Fest Assistant
+- Wrote the backend in FastAPI with background tasks for a college fest.

@@ -1,0 +1,19 @@
+AKASH CHAUHAN
+akash.chauhan15@gmail.com | +91 88175 55048 | github.com/akashcha990 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2024 - 2028)
+CGPA: 9.76 / 10
+
+SKILLS
+React, TypeScript, Node.js, PostgreSQL, Git, Twilio, Docker
+
+PROJECTS
+College Fest Assistant
+- Built a Node.js and Express API for a college fest.
+- Containerised the app with Docker and docker-compose.
+- Sent SMS and WhatsApp notifications through Twilio.
+
+Campus Canteen Assistant
+- Designed a PostgreSQL schema with 30 tables and indexes for a campus canteen.
+- Built the React frontend with reusable components for a campus canteen.

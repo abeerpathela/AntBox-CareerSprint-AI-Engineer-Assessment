@@ -1,0 +1,18 @@
+SIMRAN MISHRA
+simran.mishra63@gmail.com | +91 96638 55761 | github.com/simranmis997 | Cuttack
+
+EDUCATION
+BCA, Eastgate University (2024 - 2028)
+CGPA: 7.29 / 10
+
+SKILLS
+Excel, Power BI, Python, scikit-learn, LLM APIs (Gemini/OpenAI), PyTorch
+
+PROJECTS
+Expense Tracking Platform
+- Automated a weekly report for expense tracking with a Python script.
+- Called the Gemini API to summarise expense tracking records into structured notes.
+- Built an Excel model with pivot tables for expense tracking.
+
+Small Retail Shop Tracker
+- Fine-tuned a small PyTorch model and tracked validation loss.

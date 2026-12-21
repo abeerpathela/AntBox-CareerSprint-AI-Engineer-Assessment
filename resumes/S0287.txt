@@ -1,0 +1,14 @@
+GAURAV PRADHAN
+gaurav.pradhan12@gmail.com | +91 78052 31760 | github.com/gauravpra916 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 9.29 / 10
+
+SKILLS
+RAG, LLM evals, Pydantic, tool calling, Excel, Python
+
+PROJECTS
+Expense Tracking Portal
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Built a RAG pipeline over 27 documents with chunking and citation of sources.

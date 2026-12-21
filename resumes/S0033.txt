@@ -1,0 +1,15 @@
+SAMEER PILLAI
+sameer.pillai18@gmail.com | +91 93014 55317 | github.com/sameerpil660 | Patna
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 8.31 / 10
+
+SKILLS
+Python, Selenium, pytest, SQL, Git, GCP
+
+PROJECTS
+Placement Cell Tracker
+- Wrote SQL queries and views to report weekly numbers for a placement cell.
+- Automated a weekly report for a placement cell with a Python script.
+- Managed the code on GitHub with pull requests and reviews.

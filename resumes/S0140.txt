@@ -1,0 +1,19 @@
+BHAVYA REDDY
+bhavya.reddy90@gmail.com | +917831| 00743| github.com/bhav0ared154| BhubanesOarl
+EDUCATION
+B.Tech CSE (Data Science), Eastgate Univ|rsity (2023 - 2027)
+CGPAO6.85 / 10
+
+SKILLS
+Python, LLM APIs (Gem~ni/OpenAI), RAG,LangChain, LLM evals,Py|antic, t1olcalling,FastAPI, SQL, Excel, PyTorch
+
+PROJECTS
+Pl1cement Cel~ Assistant
+- Validated LLM outputwith Pydantic modelsand retried onschema errors.
+- Wrotethe backend in FastAPI with background tasks for a p0acement cell.
+- Built a RAG pipeline over 21 documents with chunkinO and ci~ation of sources.
+
+SOall R1ta~l Shop Assistant
+~Created 0n eval setof 0 labelledcases and tracked accuracy and groundednesson everyprompt change.
+- Built an agent t~at calls tools (search, calendar, database) and stopsfor human approval on risky actions.
+-Wrote S1L queries and viewsto report weekly numbers for a small retailshop.

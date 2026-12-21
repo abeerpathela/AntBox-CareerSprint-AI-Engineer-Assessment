@@ -1,0 +1,20 @@
+ANANYA KAPOOR
+ananya.kapoor98@gmail.com | +91 93163 87652 | github.com/ananyakap747 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE, Riverside Institute of Technology (2023 - 2027)
+CGPA: 7.52 / 10
+
+SKILLS
+SQL, Django, LangChain, Docker, Git, Pydantic, LLM APIs (Gemini/OpenAI), Spring Boot
+
+PROJECTS
+Placement Cell Dashboard
+- Called the Gemini API to summarise a placement cell records into structured notes.
+- Wrote SQL queries and views to report weekly numbers for a placement cell.
+- Validated LLM output with Pydantic models and retried on schema errors.
+
+Expense Tracking Assistant
+- Used LangChain to orchestrate retrieval and generation steps.
+- Containerised the app with Docker and docker-compose.
+- Managed the code on GitHub with pull requests and reviews.

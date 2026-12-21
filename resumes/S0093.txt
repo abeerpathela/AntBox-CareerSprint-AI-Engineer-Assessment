@@ -1,0 +1,19 @@
+KEERTHI ARORA
+keerthi.arora2@gmail.com | +91 96746 56638 | github.com/keerthiaro219 | Bengaluru
+
+EDUCATION
+BCA, Eastgate University (2024 - 2028)
+CGPA: 8.6 / 10
+
+SKILLS
+RAG, Django, LLM APIs (Gemini/OpenAI), React, scikit-learn, LLM evals, Power BI
+
+PROJECTS
+Campus Canteen Tracker
+- Developed a Django app with role-based access for a campus canteen.
+- Called the Gemini API to summarise a campus canteen records into structured notes.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+Expense Tracking Portal
+- Built a RAG pipeline over 24 documents with chunking and citation of sources.
+- Built a Power BI dashboard with DAX measures for expense tracking.

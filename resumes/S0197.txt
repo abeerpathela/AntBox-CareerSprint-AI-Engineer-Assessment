@@ -1,0 +1,20 @@
+SNEHA RATH
+sneha.rath78@gmail.com | +91 74957 66893 | github.com/sneharat481 | Chandigarh
+
+EDUCATION
+B.Tech CSE (AI and ML), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.92 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, Python, scikit-learn, Node.js, Django
+
+PROJECTS
+Library Portal
+- Built an Excel model with pivot tables for a library.
+- Cleaned 16k rows with pandas, handling missing values and duplicates.
+- Wrote the data import and validation scripts in Python for a library.
+
+Student Attendance Platform
+- Developed a Django app with role-based access for student attendance.
+- Built a Power BI dashboard with DAX measures for student attendance.
+- Wrote SQL queries and views to report weekly numbers for student attendance.

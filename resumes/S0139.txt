@@ -1,0 +1,18 @@
+AVNI MENON
+avni.menon44@gmail.com | +91 92588 67716 | github.com/avnimen409 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.78 / 10
+
+SKILLS
+Python, RAG, LangChain, LLM evals, tool calling, FastAPI, Pydantic
+
+PROJECTS
+Coaching Centre Tracker
+- Built a FastAPI service exposing 18 REST endpoints for a coaching centre.
+- Created an eval set of 6 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+Farmers Market Portal
+- Automated a weekly report for a farmers market with a Python script.

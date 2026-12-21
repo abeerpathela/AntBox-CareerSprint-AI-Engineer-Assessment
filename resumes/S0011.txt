@@ -1,0 +1,19 @@
+ESHA VARMA
+esha.varma46@gmail.com | +91 80410 22637 | github.com/eshavar295 | Kolkata
+
+EDUCATION
+B.Tech CSE, Eastgate University (2024 - 2028)
+CGPA: 8.5 / 10
+
+SKILLS
+React, TypeScript, PostgreSQL, Docker, Git, FastAPI, AWS
+
+PROJECTS
+Campus Canteen Tracker
+- Wrote the client in TypeScript with typed API calls.
+- Built a FastAPI service exposing 25 REST endpoints for a campus canteen.
+- Designed a PostgreSQL schema with 30 tables and indexes for a campus canteen.
+
+Expense Tracking Portal
+- Deployed on AWS (EC2 and S3) with environment-based config.
+- Containerised the app with Docker and docker-compose.

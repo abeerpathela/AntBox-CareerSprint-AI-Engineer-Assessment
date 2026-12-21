@@ -1,0 +1,18 @@
+VENKAT MOHANTY
+venkat.mohanty45@gmail.com | +91 71487 18658 | github.com/venkatmoh923 | Chandigarh
+
+EDUCATION
+B.Tech ECE, Eastgate University (2024 - 2028)
+CGPA: 7.72 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, Python, Java, LLM evals
+
+PROJECTS
+Placement Cell Tracker
+- Implemented the core module in Java with unit tests.
+- Built an Excel model with pivot tables for a placement cell.
+- Built a Power BI dashboard with DAX measures for a placement cell.
+
+College Fest Dashboard
+- Automated a weekly report for a college fest with a Python script.

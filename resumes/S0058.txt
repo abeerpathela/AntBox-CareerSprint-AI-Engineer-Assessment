@@ -1,0 +1,19 @@
+SAANVI CHAUHAN
+saanvi.chauhan59@gmail.com | +91 71461 66533 | github.com/saanvicha652 | Delhi
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.78 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, FastAPI, Django, Java
+
+PROJECTS
+Campus Canteen Tracker
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Implemented the core module in Java with unit tests.
+- Developed a Django app with role-based access for a campus canteen.
+
+Coaching Centre Dashboard
+- Built a FastAPI service exposing 34 REST endpoints for a coaching centre.
+- Fine-tuned a small PyTorch model and tracked validation loss.

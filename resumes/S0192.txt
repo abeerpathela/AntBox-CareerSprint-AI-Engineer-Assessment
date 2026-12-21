@@ -1,0 +1,15 @@
+JASPREET MENON
+jaspreet.menon73@gmail.com | +91 83242 72605 | github.com/jaspreetmen878 | Bengaluru
+
+EDUCATION
+B.Tech ECE, Eastgate University (2024 - 2028)
+CGPA: 8.41 / 10
+
+SKILLS
+PostgreSQL, SQL, Docker, Git, Redis, Django, AWS
+
+PROJECTS
+College Fest Assistant
+- Added Redis caching and a job queue for slow requests.
+- Designed a PostgreSQL schema with 12 tables and indexes for a college fest.
+- Managed the code on GitHub with pull requests and reviews.

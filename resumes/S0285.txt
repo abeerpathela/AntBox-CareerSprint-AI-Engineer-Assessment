@@ -1,0 +1,23 @@
+ARJUN KRISHNAN
+arjun.krishnan16@gmail.com | +91 81061 30250 | github.com/arjunkri644 | Bengaluru
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.94 / 10
+
+SKILLS
+React, TypeScript, Node.js, PostgreSQL, Docker, Git, Power BI, Excel
+
+PROJECTS
+Local Clinic Tracker
+- Built a Node.js and Express API for a local clinic.
+- Designed a PostgreSQL schema with 14 tables and indexes for a local clinic.
+- Containerised the app with Docker and docker-compose.
+
+Campus Canteen Tracker
+- Managed the code on GitHub with pull requests and reviews.
+- Built an Excel model with pivot tables for a campus canteen.
+- Built a Power BI dashboard with DAX measures for a campus canteen.
+
+Library Portal
+- Built the React frontend with reusable components for a library.

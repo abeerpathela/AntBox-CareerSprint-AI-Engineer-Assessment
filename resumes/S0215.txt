@@ -1,0 +1,23 @@
+ISHAAN KHAN
+ishaan.khan73@gmail.com | +91 74388 15165 | github.com/ishaankha99 | Hyderabad
+
+EDUCATION
+B.Tech CSE, Eastgate University (2024 - 2028)
+CGPA: 8.39 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, pytest, Redis, Django, Flask, Excel, Selenium
+
+PROJECTS
+Campus Canteen Dashboard
+- Built an Excel model with pivot tables for a campus canteen.
+- Automated a weekly report for a campus canteen with a Python script.
+- Wrote the backend in FastAPI with background tasks for a campus canteen.
+
+Bus Pass System Portal
+- Automated UI tests with Selenium for a bus pass system.
+- Wrote SQL queries and views to report weekly numbers for a bus pass system.
+- Containerised the app with Docker and docker-compose.
+
+Bus Pass System Tracker
+- Developed a Django app with role-based access for a bus pass system.

@@ -1,0 +1,23 @@
+SMRUTI CHAUHAN
+smruti.chauhan23@gmail.com | +91 83151 68593 | github.com/smruticha784 | Cuttack
+
+EDUCATION
+BCA, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.23 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, pytest, Power BI
+
+EXPERIENCE
+Software Intern, a Bhubaneswar startup (Jun-Aug 2026)
+- Cleaned 12k rows with pandas, handling missing values and duplicates.
+
+PROJECTS
+Library Portal
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Wrote 28 pytest tests covering edge cases.
+- Wrote the data import and validation scripts in Python for a library.
+
+Ngo Food Drive Portal
+- Cleaned 19k rows with pandas, handling missing values and duplicates.
+- Built a Power BI dashboard with DAX measures for an NGO food drive.

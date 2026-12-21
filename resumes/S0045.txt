@@ -1,0 +1,23 @@
+HARSH DESAI
+harsh.desai28@gmail.com | +91 73837 57142 | github.com/harshdes693 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2023 - 2027)
+CGPA: 8.79 / 10
+
+SKILLS
+React, TypeScript, Node.js, PostgreSQL, Docker, Git, GCP, AWS
+
+EXPERIENCE
+Backend Intern, the university research lab (Jun-Aug 2026)
+- Built a Node.js and Express API for internal tools.
+
+PROJECTS
+Small Retail Shop Portal
+- Deployed on Google Cloud Run with Cloud SQL.
+- Built the React frontend with reusable components for a small retail shop.
+- Built a Node.js and Express API for a small retail shop.
+
+Bus Pass System Dashboard
+- Containerised the app with Docker and docker-compose.
+- Deployed on AWS (EC2 and S3) with environment-based config.

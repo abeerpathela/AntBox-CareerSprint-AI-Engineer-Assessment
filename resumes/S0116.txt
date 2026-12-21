@@ -1,0 +1,20 @@
+NISHA SINHA
+nisha.sinha62@gmail.com | +91 70027 98549 | github.com/nishasin616 | Pune
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2023 - 2027)
+CGPA: 8.54 / 10
+
+SKILLS
+Python, scikit-learn, pandas, FastAPI, Docker, PyTorch
+
+PROJECTS
+Student Attendance Tracker
+- Containerised the app with Docker and docker-compose.
+- Cleaned 22k rows with pandas, handling missing values and duplicates.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+Coaching Centre Assistant
+- Wrote the backend in FastAPI with background tasks for a coaching centre.
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Wrote the data import and validation scripts in Python for a coaching centre.

@@ -1,0 +1,22 @@
+AKASH SAHOO
+akash.sahoo9@gmail.com | +91 76138 19806 | github.com/akashsah745 | Pune
+
+EDUCATION
+B.Tech CSE, Eastgate University (2024 - 2028)
+CGPA: 9.15 / 10
+
+SKILLS
+Java, SQL, Docker, Redis, PostgreSQL, LLM APIs (Gemini/OpenAI), Power BI
+
+EXPERIENCE
+Research Intern, a Hyderabad SaaS company (Dec 2025-Feb 2026)
+- Built a Power BI dashboard with DAX measures for internal tools.
+
+PROJECTS
+Hostel Complaint System Dashboard
+- Containerised the app with Docker and docker-compose.
+- Added Redis caching and a job queue for slow requests.
+- Called the Gemini API to summarise a hostel complaint system records into structured notes.
+
+Ngo Food Drive Tracker
+- Built a Power BI dashboard with DAX measures for an NGO food drive.

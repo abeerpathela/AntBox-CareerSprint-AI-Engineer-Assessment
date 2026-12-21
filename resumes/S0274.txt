@@ -1,0 +1,19 @@
+ARJUN SETHI
+arjun.sethi45@gmail.com | +91 85273 46777 | github.com/arjunset983 | Chandigarh
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.19 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, tool calling, Twilio, Flask
+
+PROJECTS
+Farmers Market Tracker
+- Created an eval set of 38 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Served the model behind a Flask API for a farmers market.
+- Built a RAG pipeline over 18 documents with chunking and citation of sources.
+
+Farmers Market Assistant
+- Sent SMS and WhatsApp notifications through Twilio.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.

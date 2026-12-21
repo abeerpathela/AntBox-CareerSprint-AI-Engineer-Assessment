@@ -1,0 +1,19 @@
+RIYA VERMA
+riya.verma14@gmail.com | +91 80176 74868 | github.com/riyaver994 | Delhi
+
+EDUCATION
+B.Tech CSE, Riverside Institute of Technology (2023 - 2027)
+CGPA: 7.79 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, Docker, Node.js, Selenium
+
+PROJECTS
+Expense Tracking Platform
+- Automated UI tests with Selenium for expense tracking.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Built a Node.js and Express API for expense tracking.
+
+Campus Canteen Assistant
+- Cleaned 13k rows with pandas, handling missing values and duplicates.
+- Fine-tuned a small PyTorch model and tracked validation loss.

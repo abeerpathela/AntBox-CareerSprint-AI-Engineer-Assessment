@@ -1,0 +1,18 @@
+MOHIT MEHTA
+mohit.mehta62@gmail.com | +91 90386 37071 | github.com/mohitmeh761 | Cuttack
+
+EDUCATION
+B.Tech CSE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.84 / 10
+
+SKILLS
+Power BI, Python, scikit-learn, Git
+
+EXPERIENCE
+Software Intern, a Pune fintech (May-Jul 2026)
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+PROJECTS
+Library Dashboard
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Managed the code on GitHub with pull requests and reviews.

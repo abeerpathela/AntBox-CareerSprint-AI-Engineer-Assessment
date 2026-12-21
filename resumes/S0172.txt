@@ -1,0 +1,28 @@
+SNEHA SAXENA
+sneha.saxena83@gmail.com | +91 90671 61859 | github.com/snehasax541 | Pune
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 7.81 / 10
+
+SKILLS
+Flask, PyTorch, LLM evals, React, LLM APIs (Gemini/OpenAI), pandas, Redis, pytest
+
+EXPERIENCE
+Research Intern, the university research lab (Jun-Aug 2026)
+- Added Redis caching and a job queue for slow requests.
+
+PROJECTS
+Local Clinic Platform
+- Built the React frontend with reusable components for a local clinic.
+- Called the Gemini API to summarise a local clinic records into structured notes.
+- Wrote 20 pytest tests covering edge cases.
+
+Farmers Market Tracker
+- Cleaned 25k rows with pandas, handling missing values and duplicates.
+- Served the model behind a Flask API for a farmers market.
+- Added Redis caching and a job queue for slow requests.
+
+College Fest Portal
+- Created an eval set of 35 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Fine-tuned a small PyTorch model and tracked validation loss.

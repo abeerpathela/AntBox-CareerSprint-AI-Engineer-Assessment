@@ -1,0 +1,23 @@
+ABHISHEK SETHI
+abhishek.sethi57@gmail.com | +91 88580 90499 | github.com/abhishekset349 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Eastgate University (2023 - 2027)
+CGPA: 7.78 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), LangChain, LLM evals, Pydantic, FastAPI, SQL, Flask, Node.js
+
+PROJECTS
+Campus Canteen Dashboard
+- Wrote SQL queries and views to report weekly numbers for a campus canteen.
+- Called the Gemini API to summarise a campus canteen records into structured notes.
+- Created an eval set of 36 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+Expense Tracking Assistant
+- Built a Node.js and Express API for expense tracking.
+- Automated a weekly report for expense tracking with a Python script.
+- Built a FastAPI service exposing 32 REST endpoints for expense tracking.
+
+Campus Canteen Assistant
+- Served the model behind a Flask API for a campus canteen.

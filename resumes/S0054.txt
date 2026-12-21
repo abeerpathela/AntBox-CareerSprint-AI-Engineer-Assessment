@@ -1,0 +1,22 @@
+NANDINI BOSE
+nandini.bose52@gmail.com | +91 86804 28285 | github.com/nandinibos272 | Patna
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.9 / 10
+
+SKILLS
+Spring Boot, SQL, Docker, Redis, Twilio
+
+EXPERIENCE
+Data Intern, a Hyderabad SaaS company (Jun-Aug 2026)
+- Sent SMS and WhatsApp notifications through Twilio.
+
+PROJECTS
+Campus Canteen Assistant
+- Wrote SQL queries and views to report weekly numbers for a campus canteen.
+- Sent SMS and WhatsApp notifications through Twilio.
+- Containerised the app with Docker and docker-compose.
+
+Ngo Food Drive Assistant
+- Added Redis caching and a job queue for slow requests.

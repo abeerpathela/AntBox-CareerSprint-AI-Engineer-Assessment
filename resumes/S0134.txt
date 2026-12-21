@@ -1,0 +1,19 @@
+SIDDHARTH PRADHAN
+siddharth.pradhan71@gmail.com | +91 97522 56885 | github.com/siddharthpra401 | Cuttack
+
+EDUCATION
+B.Tech IT, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.64 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, Pydantic, SQL, Flask, Node.js
+
+PROJECTS
+Event Ticketing Tracker
+- Built a Node.js and Express API for event ticketing.
+- Served the model behind a Flask API for event ticketing.
+- Called the Gemini API to summarise event ticketing records into structured notes.
+
+Bus Pass System Assistant
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Automated a weekly report for a bus pass system with a Python script.

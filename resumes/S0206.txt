@@ -1,0 +1,15 @@
+DEBASISH MISHRA
+debasish.mishra1@gmail.com | +91 70278 23244 | github.com/debasishmis150 | Delhi
+
+EDUCATION
+B.Tech CSE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.77 / 10
+
+SKILLS
+Python, Selenium, pytest, SQL, Git, TypeScript, AWS
+
+PROJECTS
+Student Attendance Tracker
+- Wrote 6 pytest tests covering edge cases.
+- Wrote the client in TypeScript with typed API calls.
+- Managed the code on GitHub with pull requests and reviews.

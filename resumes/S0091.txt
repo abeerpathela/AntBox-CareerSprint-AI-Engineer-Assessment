@@ -1,0 +1,19 @@
+SAI BOSE
+sai.bose69@gmail.com | +91 77754 67644 | github.com/saibos890 | Patna
+
+EDUCATION
+BCA, Eastgate University (2024 - 2028)
+CGPA: 8.4 / 10
+
+SKILLS
+Java, Spring Boot, SQL, Redis, Git, PostgreSQL, Flask, React
+
+PROJECTS
+Campus Canteen Tracker
+- Built the React frontend with reusable components for a campus canteen.
+- Wrote SQL queries and views to report weekly numbers for a campus canteen.
+- Served the model behind a Flask API for a campus canteen.
+
+Library Assistant
+- Managed the code on GitHub with pull requests and reviews.
+- Designed a PostgreSQL schema with 32 tables and indexes for a library.

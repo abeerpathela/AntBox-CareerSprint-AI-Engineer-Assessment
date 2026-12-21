@@ -1,0 +1,28 @@
+KEERTHI JOSHI
+keerthi.joshi43@gmail.com | +91 78935 59590 | github.com/keerthijos379 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Eastgate University (2024 - 2028)
+CGPA: 8.04 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, SQL, Twilio
+
+EXPERIENCE
+Research Intern, the university research lab (May-Jul 2026)
+- Automated a weekly report for internal tools with a Python script.
+
+PROJECTS
+Local Clinic Dashboard
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Wrote the data import and validation scripts in Python for a local clinic.
+- Wrote SQL queries and views to report weekly numbers for a local clinic.
+
+Ngo Food Drive Tracker
+- Used LangChain to orchestrate retrieval and generation steps.
+- Created an eval set of 5 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Called the Gemini API to summarise an NGO food drive records into structured notes.
+
+Student Attendance Assistant
+- Sent SMS and WhatsApp notifications through Twilio.
+- Built a RAG pipeline over 32 documents with chunking and citation of sources.

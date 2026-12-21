@@ -1,0 +1,24 @@
+IMRAN ARORA
+imran.arora21@gmail.com | +91 75519 22801 | github.com/imranaro536 | Phagwara
+
+EDUCATION
+B.Tech IT, Eastgate University (2024 - 2028)
+CGPA: 8.12 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, Python, scikit-learn, React, Twilio
+
+EXPERIENCE
+Backend Intern, the university research lab (Dec 2025-Feb 2026)
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+PROJECTS
+Ngo Food Drive Dashboard
+- Built a Power BI dashboard with DAX measures for an NGO food drive.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Built an Excel model with pivot tables for an NGO food drive.
+
+Student Attendance Assistant
+- Cleaned 17k rows with pandas, handling missing values and duplicates.
+- Automated a weekly report for student attendance with a Python script.
+- Built the React frontend with reusable components for student attendance.

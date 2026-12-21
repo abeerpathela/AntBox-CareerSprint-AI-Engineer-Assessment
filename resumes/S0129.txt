@@ -1,0 +1,22 @@
+LAVANYA PILLAI
+lavanya.pillai63@gmail.com | +91 72502 27630 | github.com/lavanyapil434 | Phagwara
+
+EDUCATION
+B.Tech ECE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.59 / 10
+
+SKILLS
+scikit-learn, PyTorch, FastAPI, tool calling
+
+EXPERIENCE
+Research Intern, the university research lab (Jun-Aug 2026)
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+PROJECTS
+Hostel Complaint System Assistant
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Built a FastAPI service exposing 37 REST endpoints for a hostel complaint system.
+
+Hostel Complaint System Assistant
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).

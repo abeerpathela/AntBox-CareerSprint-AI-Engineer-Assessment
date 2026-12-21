@@ -1,0 +1,18 @@
+ADITYA SETHI
+aditya.sethi30@gmail.com | +91 70032 75395 | github.com/adityaset261 | Pune
+
+EDUCATION
+B.Tech CSE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.41 / 10
+
+SKILLS
+SQL, pandas, Excel, Python, scikit-learn, PyTorch
+
+EXPERIENCE
+Backend Intern, a Pune fintech (May-Jul 2026)
+- Cleaned 20k rows with pandas, handling missing values and duplicates.
+
+PROJECTS
+Campus Canteen Dashboard
+- Wrote SQL queries and views to report weekly numbers for a campus canteen.
+- Cleaned 3k rows with pandas, handling missing values and duplicates.

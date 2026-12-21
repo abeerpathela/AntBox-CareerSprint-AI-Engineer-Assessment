@@ -1,0 +1,25 @@
+VEDIKA YADAV
+vedika.yadav93@gmail.com | +91 81692 48007 | github.com/vedikayad645 | Hyderabad
+
+EDUCATION
+B.Tech IT, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.67 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, Git, Redis, Django, Flask, LLM evals
+
+PROJECTS
+Local Clinic Portal
+- Managed the code on GitHub with pull requests and reviews.
+- Served the model behind a Flask API for a local clinic.
+- Added Redis caching and a job queue for slow requests.
+
+Local Clinic Tracker
+- Developed a Django app with role-based access for a local clinic.
+- Built a FastAPI service exposing 25 REST endpoints for a local clinic.
+- Automated a weekly report for a local clinic with a Python script.
+
+Coaching Centre Assistant
+- Containerised the app with Docker and docker-compose.
+- Wrote SQL queries and views to report weekly numbers for a coaching centre.
+- Designed a PostgreSQL schema with 29 tables and indexes for a coaching centre.

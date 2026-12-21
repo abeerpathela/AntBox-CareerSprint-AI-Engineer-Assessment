@@ -1,0 +1,20 @@
+AYESHA GHOSH
+ayesha.ghosh69@gmail.com | +91 72546 19807 | github.com/ayeshagho420 | Pune
+
+EDUCATION
+BCA, Riverside Institute of Technology (2024 - 2028)
+CGPA: 9.33 / 10
+
+SKILLS
+SQL, pandas, Python, scikit-learn, LangChain, Power BI
+
+PROJECTS
+Student Attendance Platform
+- Cleaned 22k rows with pandas, handling missing values and duplicates.
+- Wrote SQL queries and views to report weekly numbers for student attendance.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+Placement Cell Portal
+- Used LangChain to orchestrate retrieval and generation steps.
+- Wrote the data import and validation scripts in Python for a placement cell.
+- Built a Power BI dashboard with DAX measures for a placement cell.

@@ -1,0 +1,23 @@
+ANIRUDH MENON
+anirudh.menon76@gmail.com | +91 81421 79713 | github.com/anirudhmen858 | Chandigarh
+
+EDUCATION
+B.Tech IT, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.31 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, Python, scikit-learn, TypeScript
+
+EXPERIENCE
+Data Intern, a Bhubaneswar startup (May-Jul 2026)
+- Wrote the client in TypeScript with typed API calls.
+
+PROJECTS
+Hostel Complaint System Assistant
+- Built a Power BI dashboard with DAX measures for a hostel complaint system.
+- Cleaned 33k rows with pandas, handling missing values and duplicates.
+- Wrote the client in TypeScript with typed API calls.
+
+Farmers Market Dashboard
+- Built an Excel model with pivot tables for a farmers market.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).

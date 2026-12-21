@@ -1,0 +1,24 @@
+SAI SAXENA
+sai.saxena19@gmail.com | +91 97147 58366 | github.com/saisax164 | Chandigarh
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2023 - 2027)
+CGPA: 8.09 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, pytest, Git, Flask, LangChain, Spring Boot
+
+PROJECTS
+Student Attendance Dashboard
+- Wrote SQL queries and views to report weekly numbers for student attendance.
+- Designed a PostgreSQL schema with 17 tables and indexes for student attendance.
+- Used LangChain to orchestrate retrieval and generation steps.
+
+Expense Tracking Dashboard
+- Wrote the backend in FastAPI with background tasks for expense tracking.
+- Wrote the data import and validation scripts in Python for expense tracking.
+- Managed the code on GitHub with pull requests and reviews.
+
+Farmers Market Platform
+- Wrote 15 pytest tests covering edge cases.
+- Built a Spring Boot service with JWT auth for a farmers market.

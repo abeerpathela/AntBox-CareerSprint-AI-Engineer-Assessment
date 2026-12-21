@@ -1,0 +1,19 @@
+KAVYA DAS
+kavya.das8@gmail.com | +91 86555 23417 | github.com/kavyadas631 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 8.95 / 10
+
+SKILLS
+React, TypeScript, Node.js, Docker, Git, LangChain
+
+PROJECTS
+Bus Pass System Tracker
+- Managed the code on GitHub with pull requests and reviews.
+- Containerised the app with Docker and docker-compose.
+- Built a Node.js and Express API for a bus pass system.
+
+Ngo Food Drive Portal
+- Built the React frontend with reusable components for an NGO food drive.
+- Used LangChain to orchestrate retrieval and generation steps.

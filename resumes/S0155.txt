@@ -1,0 +1,24 @@
+ROHAN SETHI
+rohan.sethi99@gmail.com | +91 79375 14624 | github.com/rohanset138 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2023 - 2027)
+CGPA: 9.04 / 10
+
+SKILLS
+Java, Spring Boot, SQL, Docker, Redis, Git, PostgreSQL, TypeScript, Node.js
+
+PROJECTS
+Local Clinic Portal
+- Designed a PostgreSQL schema with 33 tables and indexes for a local clinic.
+- Added Redis caching and a job queue for slow requests.
+- Containerised the app with Docker and docker-compose.
+
+Farmers Market Platform
+- Built a Node.js and Express API for a farmers market.
+- Implemented the core module in Java with unit tests.
+- Wrote SQL queries and views to report weekly numbers for a farmers market.
+
+College Fest Dashboard
+- Built a Spring Boot service with JWT auth for a college fest.
+- Wrote the client in TypeScript with typed API calls.

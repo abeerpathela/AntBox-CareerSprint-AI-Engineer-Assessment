@@ -1,0 +1,19 @@
+SNEHA SHARMA
+sneha.sharma34@gmail.com | +91 72836 49610 | github.com/snehasha724 | Delhi
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.0 / 10
+
+SKILLS
+React, Node.js, PostgreSQL, Docker, Git, SQL
+
+PROJECTS
+Event Ticketing Portal
+- Built a Node.js and Express API for event ticketing.
+- Containerised the app with Docker and docker-compose.
+- Built the React frontend with reusable components for event ticketing.
+
+Placement Cell Tracker
+- Wrote SQL queries and views to report weekly numbers for a placement cell.
+- Designed a PostgreSQL schema with 39 tables and indexes for a placement cell.

@@ -1,0 +1,15 @@
+ROHAN RAO
+rohan.rao84@gmail.com | +91 73550 46415 | github.com/rohanrao850 | Bengaluru
+
+EDUCATION
+B.Tech ECE, Sundar Nagar Technical University (2023 - 2027)
+CGPA: 7.78 / 10
+
+SKILLS
+scikit-learn, pandas, FastAPI, Docker, SQL
+
+PROJECTS
+Student Attendance Platform
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Wrote SQL queries and views to report weekly numbers for student attendance.
+- Cleaned 14k rows with pandas, handling missing values and duplicates.

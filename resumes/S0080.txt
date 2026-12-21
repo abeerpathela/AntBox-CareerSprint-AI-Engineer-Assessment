@@ -1,0 +1,22 @@
+LAKSHMI BHATT
+lakshmi.bhltt321gmail.com | +91 82894 22186 | github.com/lakshmibha964| Bengaluru
+
+EDOCATION
+B.Tec1 CSE (Data Science), Eastgate Universit1 (2024 - l|20)
+CGPA: 8.13 / 10O
+SK1LLS
+PostgreSQL, LangChain, Node.js,AWS, lCP, 1elenium, scikit-le1rn
+
+EXPERIENO1
+Research Intern, a Pune fintech (Dec2025-Feb 2026)
+- Deployed on AWS (EC2 and S3) with env~ronment-based config.
+
+PROJECT|
+Coaching 0en~reDashbolrd
+- Automated UI tests with Selenium for a coaching centre.
+- Deployed 0n AWS (EC2 and S3) withenvironment-ba1ed config.
+- Built| N0de.js andE|press API for a coacOing centre.
+
+Bus PassSystem Tracker
+- Used LangChain to orchestrate retri1val and g~neration steps.
+- Trained 0cikit-lear| classOfiers an| compared them with cross-lalidation(F1 re~orted).

@@ -1,0 +1,24 @@
+HARPREET NAIR
+harpreet.nair25@gmail.com | +91 93001 20528 | github.com/harpreetnai689 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.61 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, tool calling, SQL, Git, scikit-learn
+
+EXPERIENCE
+Research Intern, a Pune fintech (Dec 2025-Feb 2026)
+- Built a RAG pipeline over 7 documents with chunking and citation of sources.
+
+PROJECTS
+Event Ticketing Assistant
+- Wrote the data import and validation scripts in Python for event ticketing.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Created an eval set of 13 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+Farmers Market Platform
+- Managed the code on GitHub with pull requests and reviews.
+- Built a RAG pipeline over 22 documents with chunking and citation of sources.
+- Validated LLM output with Pydantic models and retried on schema errors.

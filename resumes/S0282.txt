@@ -1,0 +1,27 @@
+SIDDHARTH DASH
+siddharth.dash38@gmail.com | +91 74054 32335 | github.com/siddharthdas259 | Chandigarh
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.77 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, Python, scikit-learn, tool calling
+
+EXPERIENCE
+Research Intern, the university research lab (May-Jul 2026)
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+PROJECTS
+Expense Tracking Portal
+- Wrote SQL queries and views to report weekly numbers for expense tracking.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Built a Power BI dashboard with DAX measures for expense tracking.
+
+Campus Canteen Dashboard
+- Automated a weekly report for a campus canteen with a Python script.
+- Cleaned 23k rows with pandas, handling missing values and duplicates.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+Bus Pass System Assistant
+- Built an Excel model with pivot tables for a bus pass system.

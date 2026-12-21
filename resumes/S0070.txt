@@ -1,0 +1,23 @@
+VENKAT BHATT
+venkat.bhatt65@gmail.com | +91 92584 32235 | github.com/venkatbha736 | Cuttack
+
+EDUCATION
+B.Tech ECE, Eastgate University (2024 - 2028)
+CGPA: 8.27 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, pytest, Git, Redis, Django, Flask, Power BI
+
+PROJECTS
+Coaching Centre Portal
+- Managed the code on GitHub with pull requests and reviews.
+- Built a Power BI dashboard with DAX measures for a coaching centre.
+- Designed a PostgreSQL schema with 38 tables and indexes for a coaching centre.
+
+Library Platform
+- Served the model behind a Flask API for a library.
+- Automated a weekly report for a library with a Python script.
+- Added Redis caching and a job queue for slow requests.
+
+Campus Canteen Platform
+- Built a FastAPI service exposing 22 REST endpoints for a campus canteen.

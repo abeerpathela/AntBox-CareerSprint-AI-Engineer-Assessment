@@ -1,0 +1,18 @@
+ANIRUDH RATH
+anirudh.rath41@gmail.com | +91 92034 20304 | github.com/anirudhrat418 | Patna
+
+EDUCATION
+BCA, Eastgate University (2024 - 2028)
+CGPA: 8.67 / 10
+
+SKILLS
+pandas, Excel, Power BI, scikit-learn, Pydantic, Python
+
+PROJECTS
+Ngo Food Drive Platform
+- Cleaned 10k rows with pandas, handling missing values and duplicates.
+- Automated a weekly report for an NGO food drive with a Python script.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+Farmers Market Platform
+- Built a Power BI dashboard with DAX measures for a farmers market.

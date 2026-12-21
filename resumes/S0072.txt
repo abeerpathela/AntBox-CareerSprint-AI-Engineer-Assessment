@@ -1,0 +1,23 @@
+DEBASISH KAUR
+debasish.kaur99@gmail.com | +91 98461 58492 | github.com/debasishkau741 | Bhubaneswar
+
+EDUCATION
+BCA, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.49 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, scikit-learn, tool calling, LLM APIs (Gemini/OpenAI)
+
+PROJECTS
+Library Dashboard
+- Called the Gemini API to summarise a library records into structured notes.
+- Built an Excel model with pivot tables for a library.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+Student Attendance Dashboard
+- Wrote SQL queries and views to report weekly numbers for student attendance.
+- Built a Power BI dashboard with DAX measures for student attendance.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+Ngo Food Drive Assistant
+- Cleaned 3k rows with pandas, handling missing values and duplicates.

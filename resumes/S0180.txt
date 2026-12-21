@@ -1,0 +1,28 @@
+SIDDHARTH SETHI
+siddharth.sethi82@gmail.com | +91 80853 27901 | github.com/siddharthset114 | Chandigarh
+
+EDUCATION
+B.Tech CSE, Eastgate University (2024 - 2028)
+CGPA: 8.48 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, SQL, Power BI, pandas
+
+EXPERIENCE
+Research Intern, a Bhubaneswar startup (May-Jul 2026)
+- Automated a weekly report for internal tools with a Python script.
+
+PROJECTS
+Local Clinic Platform
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Called the Gemini API to summarise a local clinic records into structured notes.
+- Built a Power BI dashboard with DAX measures for a local clinic.
+
+Small Retail Shop Platform
+- Created an eval set of 7 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Cleaned 26k rows with pandas, handling missing values and duplicates.
+
+Expense Tracking Assistant
+- Wrote the data import and validation scripts in Python for expense tracking.
+- Used LangChain to orchestrate retrieval and generation steps.

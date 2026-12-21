@@ -1,0 +1,23 @@
+VIHAAN DESAI
+aarav.bansal51@gmail.com | +91 89513 86472 | github.com/aaravban530 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.77 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), LangChain, LLM evals, Pydantic, tool calling, FastAPI, SQL, pytest, Git
+
+EXPERIENCE
+Backend Intern, a Hyderabad SaaS company (May-Jul 2026)
+- Wrote the data import and validation scripts in Python for internal tools.
+
+PROJECTS
+Ngo Food Drive Assistant
+- Automated a weekly report for an NGO food drive with a Python script.
+- Created an eval set of 26 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Managed the code on GitHub with pull requests and reviews.
+
+Farmers Market Dashboard
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Wrote SQL queries and views to report weekly numbers for a farmers market.

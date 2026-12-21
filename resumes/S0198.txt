@@ -1,0 +1,20 @@
+ESHA ARORA
+esha.arora7@gmail.com | +91 86984 51144 | github.com/eshaaro14 | Kolkata
+
+EDUCATION
+BCA, Eastgate University (2024 - 2028)
+CGPA: 8.13 / 10
+
+SKILLS
+scikit-learn, LLM APIs (Gemini/OpenAI), Flask, Git, GCP, tool calling, Pydantic
+
+PROJECTS
+Bus Pass System Dashboard
+- Called the Gemini API to summarise a bus pass system records into structured notes.
+- Deployed on Google Cloud Run with Cloud SQL.
+- Served the model behind a Flask API for a bus pass system.
+
+Hostel Complaint System Platform
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Managed the code on GitHub with pull requests and reviews.

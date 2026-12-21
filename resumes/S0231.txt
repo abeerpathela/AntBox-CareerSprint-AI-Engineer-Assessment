@@ -1,0 +1,19 @@
+ZOYA KAUR
+zoya.kaur78@gmail.com | +91 78620 42768 | github.com/zoyakau898 | Delhi
+
+EDUCATION
+BCA, Riverside Institute of Technology (2023 - 2027)
+CGPA: 7.94 / 10
+
+SKILLS
+Node.js, tool calling, pytest, PostgreSQL, LangChain, scikit-learn, pandas, Git
+
+EXPERIENCE
+Backend Intern, the university research lab (Dec 2025-Feb 2026)
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+PROJECTS
+Campus Canteen Platform
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Managed the code on GitHub with pull requests and reviews.
+- Cleaned 16k rows with pandas, handling missing values and duplicates.

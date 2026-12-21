@@ -1,0 +1,19 @@
+DEVANSH KHAN
+devansh.khan76@gmail.com | +91 99273 34988 | github.com/devanshkha602 | Patna
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.13 / 10
+
+SKILLS
+Java, Docker, Redis, Git, PostgreSQL, Pydantic
+
+PROJECTS
+Coaching Centre Tracker
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Added Redis caching and a job queue for slow requests.
+- Implemented the core module in Java with unit tests.
+
+Library Dashboard
+- Designed a PostgreSQL schema with 6 tables and indexes for a library.
+- Containerised the app with Docker and docker-compose.

@@ -1,0 +1,24 @@
+MEERA KRISHNAN
+meera.krishnan62@gmail.com | +91 78400 29919 | github.com/meerakri197 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 9.33 / 10
+
+SKILLS
+LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, SQL, Docker
+
+PROJECTS
+Library Assistant
+- Used LangChain to orchestrate retrieval and generation steps.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Called the Gemini API to summarise a library records into structured notes.
+
+College Fest Platform
+- Wrote the backend in FastAPI with background tasks for a college fest.
+- Containerised the app with Docker and docker-compose.
+- Built a RAG pipeline over 16 documents with chunking and citation of sources.
+
+Hostel Complaint System Platform
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Created an eval set of 37 labelled cases and tracked accuracy and groundedness on every prompt change.

@@ -1,0 +1,19 @@
+SAKSHI MEHTA
+sakshi.mehta76@gmail.com | +91 94525 25935 | github.com/sakshimeh21 | Delhi
+
+EDUCATION
+B.Tech ECE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.95 / 10
+
+SKILLS
+React, Node.js, PostgreSQL, Docker, Git, Django, Twilio
+
+PROJECTS
+Hostel Complaint System Assistant
+- Built the React frontend with reusable components for a hostel complaint system.
+- Developed a Django app with role-based access for a hostel complaint system.
+- Containerised the app with Docker and docker-compose.
+
+Bus Pass System Platform
+- Managed the code on GitHub with pull requests and reviews.
+- Built a Node.js and Express API for a bus pass system.

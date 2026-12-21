@@ -1,0 +1,15 @@
+BHAVYA SETHI
+bhavya.sethi37@gmail.com | +91 79628 56769 | github.com/bhavyaset701 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE, Eastgate University (2024 - 2028)
+CGPA: 7.39 / 10
+
+SKILLS
+Java, Spring Boot, SQL, Docker, Redis, Git, Power BI, Excel
+
+PROJECTS
+Hostel Complaint System Platform
+- Implemented the core module in Java with unit tests.
+- Built an Excel model with pivot tables for a hostel complaint system.
+- Managed the code on GitHub with pull requests and reviews.

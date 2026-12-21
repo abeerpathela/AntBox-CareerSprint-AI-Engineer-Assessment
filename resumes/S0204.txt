@@ -1,0 +1,19 @@
+HARPREET DAS
+harpreet.das91@gmail.com | +91 89207 86852 | github.com/harpreetdas408 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Eastgate University (2024 - 2028)
+CGPA: 9.21 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, Python, scikit-learn, TypeScript, tool calling
+
+PROJECTS
+Student Attendance Tracker
+- Cleaned 26k rows with pandas, handling missing values and duplicates.
+- Wrote SQL queries and views to report weekly numbers for student attendance.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+Coaching Centre Platform
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Built a Power BI dashboard with DAX measures for a coaching centre.

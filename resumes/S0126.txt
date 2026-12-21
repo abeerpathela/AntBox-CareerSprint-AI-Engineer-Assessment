@@ -1,0 +1,20 @@
+RITIKA BEHERA
+ritika.behera6@gmail.com | +91 95354 56126 | github.com/ritikabeh719 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (AI and ML), Eastgate University (2023 - 2027)
+CGPA: 9.45 / 10
+
+SKILLS
+TypeScript, Node.js, PostgreSQL, Docker, Git, Twilio
+
+PROJECTS
+Student Attendance Portal
+- Containerised the app with Docker and docker-compose.
+- Built a Node.js and Express API for student attendance.
+- Managed the code on GitHub with pull requests and reviews.
+
+Coaching Centre Dashboard
+- Designed a PostgreSQL schema with 25 tables and indexes for a coaching centre.
+- Sent SMS and WhatsApp notifications through Twilio.
+- Wrote the client in TypeScript with typed API calls.

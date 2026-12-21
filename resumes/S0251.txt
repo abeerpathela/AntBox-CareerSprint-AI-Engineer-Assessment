@@ -1,0 +1,22 @@
+AVNI BEHERA
+avni.behera92@gmail.com | +91 95861 57614 | github.com/avnibeh766 | Patna
+
+EDUCATION
+B.Tech CSE, Riverside Institute of Technology (2023 - 2027)
+CGPA: 9.51 / 10
+
+SKILLS
+pandas, Excel, Power BI, Python, scikit-learn, LLM APIs (Gemini/OpenAI), PostgreSQL
+
+EXPERIENCE
+Research Intern, a Hyderabad SaaS company (Dec 2025-Feb 2026)
+- Designed a PostgreSQL schema with 6 tables and indexes for internal tools.
+
+PROJECTS
+Local Clinic Assistant
+- Cleaned 6k rows with pandas, handling missing values and duplicates.
+- Called the Gemini API to summarise a local clinic records into structured notes.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+Event Ticketing Assistant
+- Designed a PostgreSQL schema with 38 tables and indexes for event ticketing.

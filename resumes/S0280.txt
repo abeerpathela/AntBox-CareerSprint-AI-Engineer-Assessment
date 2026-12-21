@@ -1,0 +1,19 @@
+AKASH NAIR
+akash.nair55@gmail.com | +91 75044 88351 | github.com/akashnai286 | Kolkata
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.97 / 10
+
+SKILLS
+TypeScript, Node.js, PostgreSQL, Docker, Flask, Spring Boot
+
+PROJECTS
+College Fest Tracker
+- Designed a PostgreSQL schema with 22 tables and indexes for a college fest.
+- Wrote the client in TypeScript with typed API calls.
+- Served the model behind a Flask API for a college fest.
+
+Expense Tracking Platform
+- Built a Spring Boot service with JWT auth for expense tracking.
+- Built a Node.js and Express API for expense tracking.

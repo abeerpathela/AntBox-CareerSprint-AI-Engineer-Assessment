@@ -1,0 +1,19 @@
+SAHIL KAPOOR
+sahil.kapoor72@gmail.com | +91 77842 87494 | github.com/sahilkap867 | Kolkata
+
+EDUCATION
+B.Tech ECE, Eastgate University (2024 - 2028)
+CGPA: 6.53 / 10
+
+SKILLS
+scikit-learn, pandas, PyTorch, FastAPI, Docker, Java, Selenium
+
+EXPERIENCE
+Software Intern, a Hyderabad SaaS company (Jun-Aug 2026)
+- Cleaned 22k rows with pandas, handling missing values and duplicates.
+
+PROJECTS
+Farmers Market Dashboard
+- Cleaned 38k rows with pandas, handling missing values and duplicates.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Automated UI tests with Selenium for a farmers market.

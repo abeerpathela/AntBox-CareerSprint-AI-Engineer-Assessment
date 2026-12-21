@@ -1,0 +1,19 @@
+ARJUN JAIN
+arjun.jain78@gmail.com | +91 99917 62789 | github.com/arjunjai546 | Phagwara
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.23 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, Python, scikit-learn, Pydantic
+
+PROJECTS
+Coaching Centre Portal
+- Wrote SQL queries and views to report weekly numbers for a coaching centre.
+- Built an Excel model with pivot tables for a coaching centre.
+- Automated a weekly report for a coaching centre with a Python script.
+
+Library Assistant
+- Built a Power BI dashboard with DAX measures for a library.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).

@@ -1,0 +1,24 @@
+PALLAVI DAS
+pallavi.das40@gmail.com | +91 89728 70838 | github.com/pallavidas533 | Phagwara
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.55 / 10
+
+SKILLS
+LLM APIs (Gemini/OpenAI), RAG, LLM evals, Pydantic, tool calling, FastAPI, SQL, pandas
+
+PROJECTS
+Library Tracker
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Cleaned 19k rows with pandas, handling missing values and duplicates.
+- Created an eval set of 19 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+Small Retail Shop Platform
+- Built a RAG pipeline over 30 documents with chunking and citation of sources.
+- Wrote the backend in FastAPI with background tasks for a small retail shop.
+- Called the Gemini API to summarise a small retail shop records into structured notes.
+
+Campus Canteen Assistant
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Wrote SQL queries and views to report weekly numbers for a campus canteen.

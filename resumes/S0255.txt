@@ -1,0 +1,18 @@
+RITIKA KAUR
+ritika.kaur88@gmail.com | +91 79371 25601 | github.com/ritikakau451 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.59 / 10
+
+SKILLS
+scikit-learn, pandas, PyTorch, FastAPI, Docker, PostgreSQL
+
+EXPERIENCE
+Research Intern, a Bhubaneswar startup (May-Jul 2026)
+- Containerised the app with Docker and docker-compose.
+
+PROJECTS
+Placement Cell Tracker
+- Containerised the app with Docker and docker-compose.
+- Designed a PostgreSQL schema with 28 tables and indexes for a placement cell.

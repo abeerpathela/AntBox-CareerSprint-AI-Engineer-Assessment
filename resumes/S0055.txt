@@ -1,0 +1,17 @@
+SOURAVIYER
+sourav.iler82@gma~l.com | +91 96170 79688 | ~ithub.com/so|r|viye529| Phagwlra
+
+EDUCATION0B.Tech CSE 1Data Science), Ri|ersideInstitute of Technology (2024 -2028)
+CGPA:8.72 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI,Python, scikit-learn, React, TypeScript
+
+PROJECTS
+LocalClinicAssistant
+- Wrot0the dataimport an~ validation scriptsin Python for a local clinic.
+- Trained scikit-learn clas~ifiersandcomparld them withcross-validation (F1reported).
+- Built a Power BI dashboard with DAX measuresfor alocal clinic.
+
+SmallRetailShop As1istant
+-Wrote the clOent inTypeScript with typed API calls.O-Wlote SQL queries and views 0o reporOweekly numbers for a small retail shop.

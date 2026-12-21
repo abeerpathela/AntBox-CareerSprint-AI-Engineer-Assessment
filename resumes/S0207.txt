@@ -1,0 +1,20 @@
+TANYA REDDY
+tanya.reddy41@gmail.com | +91 73072 92150 | github.com/tanyared988 | Pune
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2024 - 2028)
+CGPA: 6.92 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), LangChain, LLM evals, Pydantic, FastAPI, Flask
+
+PROJECTS
+Campus Canteen Portal
+- Wrote the backend in FastAPI with background tasks for a campus canteen.
+- Called the Gemini API to summarise a campus canteen records into structured notes.
+- Created an eval set of 6 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+Ngo Food Drive Assistant
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Used LangChain to orchestrate retrieval and generation steps.
+- Served the model behind a Flask API for an NGO food drive.

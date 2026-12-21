@@ -1,0 +1,19 @@
+FARHAN CHAUHAN
+farhan.chauhan1@gmail.com | +91 70864 65583 | github.com/farhancha992 | Chandigarh
+
+EDUCATION
+B.Tech ECE, Eastgate University (2023 - 2027)
+CGPA: 8.32 / 10
+
+SKILLS
+Python, scikit-learn, PyTorch, Node.js, LangChain
+
+PROJECTS
+College Fest Tracker
+- Built a Node.js and Express API for a college fest.
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+Library Portal
+- Used LangChain to orchestrate retrieval and generation steps.
+- Automated a weekly report for a library with a Python script.

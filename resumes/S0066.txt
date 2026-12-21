@@ -1,0 +1,23 @@
+RITIKA TIWARI
+aryan.kapoor9@gmail.com | +91 87230 36897 | github.com/aryankap910 | Cuttack
+
+EDUCATION
+B.Tech IT, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.6 / 10
+
+SKILLS
+Python, RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, Selenium
+
+PROJECTS
+Ngo Food Drive Portal
+- Created an eval set of 3 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Used LangChain to orchestrate retrieval and generation steps.
+- Automated UI tests with Selenium for an NGO food drive.
+
+Campus Canteen Platform
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Wrote the data import and validation scripts in Python for a campus canteen.
+- Built a RAG pipeline over 14 documents with chunking and citation of sources.
+
+Small Retail Shop Tracker
+- Built a FastAPI service exposing 24 REST endpoints for a small retail shop.

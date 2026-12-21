@@ -1,0 +1,19 @@
+SANA DAS
+sana.das42@gmail.com | +91 76527 23379 | github.com/sanadas550 | Patna
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.99 / 10
+
+SKILLS
+RAG, Django, React, SQL, FastAPI, PostgreSQL, AWS, Twilio
+
+PROJECTS
+Small Retail Shop Tracker
+- Deployed on AWS (EC2 and S3) with environment-based config.
+- Designed a PostgreSQL schema with 18 tables and indexes for a small retail shop.
+- Wrote SQL queries and views to report weekly numbers for a small retail shop.
+
+Expense Tracking Tracker
+- Developed a Django app with role-based access for expense tracking.
+- Built a RAG pipeline over 17 documents with chunking and citation of sources.

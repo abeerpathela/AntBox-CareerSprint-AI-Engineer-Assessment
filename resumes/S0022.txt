@@ -1,0 +1,24 @@
+MANSI PILLAI
+gurpreet.sinha42@gmail.com | +91 71572 21909 | github.com/gurpreetsin790 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.89 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, pytest, Git, Redis, Django, Flask, Pydantic, Spring Boot
+
+PROJECTS
+Campus Canteen Assistant
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Wrote SQL queries and views to report weekly numbers for a campus canteen.
+- Developed a Django app with role-based access for a campus canteen.
+
+College Fest Tracker
+- Containerised the app with Docker and docker-compose.
+- Added Redis caching and a job queue for slow requests.
+- Wrote 22 pytest tests covering edge cases.
+
+Small Retail Shop Portal
+- Designed a PostgreSQL schema with 35 tables and indexes for a small retail shop.
+- Built a Spring Boot service with JWT auth for a small retail shop.

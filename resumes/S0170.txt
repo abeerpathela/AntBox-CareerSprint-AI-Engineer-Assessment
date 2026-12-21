@@ -1,0 +1,27 @@
+NIKHIL SETHI
+nikhil.sethi7@gmail.com | +91 74313 57395 | github.com/nikhilset989 | Kolkata
+
+EDUCATION
+B.Tech CSE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.84 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, Pydantic, tool calling, Excel
+
+EXPERIENCE
+Data Intern, a Pune fintech (May-Jul 2026)
+- Used LangChain to orchestrate retrieval and generation steps.
+
+PROJECTS
+College Fest Portal
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Built an Excel model with pivot tables for a college fest.
+- Wrote the data import and validation scripts in Python for a college fest.
+
+Hostel Complaint System Assistant
+- Used LangChain to orchestrate retrieval and generation steps.
+- Called the Gemini API to summarise a hostel complaint system records into structured notes.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+Farmers Market Portal
+- Built a RAG pipeline over 23 documents with chunking and citation of sources.

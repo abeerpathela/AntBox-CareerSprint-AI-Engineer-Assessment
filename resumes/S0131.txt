@@ -1,0 +1,15 @@
+MANSI RAO
+mansi.rao62@gmail.com | +91 92567 51635 | github.com/mansirao484 | Delhi
+
+EDUCATION
+B.Tech CSE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.4 / 10
+
+SKILLS
+React, TypeScript, Docker, Git, Flask, PyTorch
+
+PROJECTS
+Student Attendance Portal
+- Managed the code on GitHub with pull requests and reviews.
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Wrote the client in TypeScript with typed API calls.

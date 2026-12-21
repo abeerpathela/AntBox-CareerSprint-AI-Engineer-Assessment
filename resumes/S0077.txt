@@ -1,0 +1,23 @@
+KEERTHI KHAN
+keerthi.khan70@gmail.com | +91 79192 45863 | github.com/keerthikha763 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.2 / 10
+
+SKILLS
+Python, SQL, Docker, Git, Redis, Django, Flask, pandas
+
+EXPERIENCE
+Data Intern, a Pune fintech (Jun-Aug 2026)
+- Containerised the app with Docker and docker-compose.
+
+PROJECTS
+Bus Pass System Portal
+- Served the model behind a Flask API for a bus pass system.
+- Wrote SQL queries and views to report weekly numbers for a bus pass system.
+- Developed a Django app with role-based access for a bus pass system.
+
+Hostel Complaint System Dashboard
+- Containerised the app with Docker and docker-compose.
+- Wrote the data import and validation scripts in Python for a hostel complaint system.

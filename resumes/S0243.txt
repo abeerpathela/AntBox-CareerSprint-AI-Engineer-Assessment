@@ -1,0 +1,23 @@
+HARPREET PILLAI
+harpreet.pillai26@gmail.com | +91 82487 56050 | github.com/harpreetpil906 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 8.59 / 10
+
+SKILLS
+Python, LLM evals, Pydantic, tool calling, FastAPI, SQL, Spring Boot, TypeScript
+
+PROJECTS
+Ngo Food Drive Platform
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Wrote the backend in FastAPI with background tasks for an NGO food drive.
+- Validated LLM output with Pydantic models and retried on schema errors.
+
+Student Attendance Tracker
+- Built a Spring Boot service with JWT auth for student attendance.
+- Created an eval set of 9 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Automated a weekly report for student attendance with a Python script.
+
+Library Portal
+- Wrote SQL queries and views to report weekly numbers for a library.

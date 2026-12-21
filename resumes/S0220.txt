@@ -1,0 +1,15 @@
+SIMRAN NAIDU
+simran.naidu6@gmail.com | +91 99022 35830 | github.com/simrannai601 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.12 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, FastAPI, Django, Git
+
+PROJECTS
+Expense Tracking Portal
+- Automated a weekly report for expense tracking with a Python script.
+- Developed a Django app with role-based access for expense tracking.
+- Managed the code on GitHub with pull requests and reviews.

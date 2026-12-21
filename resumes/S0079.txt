@@ -1,0 +1,20 @@
+VENKAT GHOSH
+venkat.ghosh32@gmail.com | +91 70926 38476 | github.com/venkatgho423 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.8 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, Python, scikit-learn, Selenium
+
+PROJECTS
+Placement Cell Dashboard
+- Built an Excel model with pivot tables for a placement cell.
+- Automated a weekly report for a placement cell with a Python script.
+- Wrote SQL queries and views to report weekly numbers for a placement cell.
+
+Bus Pass System Tracker
+- Cleaned 4k rows with pandas, handling missing values and duplicates.
+- Automated UI tests with Selenium for a bus pass system.
+- Built a Power BI dashboard with DAX measures for a bus pass system.

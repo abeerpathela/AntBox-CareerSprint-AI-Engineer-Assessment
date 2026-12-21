@@ -1,0 +1,15 @@
+MANSI DAS
+mansi.das92@gmail.com | +91 94853 98769 | github.com/mansidas590 | Bengaluru
+
+EDUCATION
+B.Tech ECE, Eastgate University (2024 - 2028)
+CGPA: 7.68 / 10
+
+SKILLS
+SQL, pandas, Power BI, Python, scikit-learn, TypeScript, Node.js
+
+PROJECTS
+Bus Pass System Portal
+- Wrote SQL queries and views to report weekly numbers for a bus pass system.
+- Wrote the client in TypeScript with typed API calls.
+- Built a Power BI dashboard with DAX measures for a bus pass system.

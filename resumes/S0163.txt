@@ -1,0 +1,27 @@
+LAKSHMI SWAIN
+lakshmi.swain7@gmail.com | +91 99954 69445 | github.com/lakshmiswa968 | Cuttack
+
+EDUCATION
+BCA, Riverside Institute of Technology (2023 - 2027)
+CGPA: 8.51 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, Git, Redis, scikit-learn, LLM APIs (Gemini/OpenAI)
+
+EXPERIENCE
+Research Intern, the university research lab (Jun-Aug 2026)
+- Added Redis caching and a job queue for slow requests.
+
+PROJECTS
+Local Clinic Portal
+- Wrote SQL queries and views to report weekly numbers for a local clinic.
+- Containerised the app with Docker and docker-compose.
+- Added Redis caching and a job queue for slow requests.
+
+Library Dashboard
+- Called the Gemini API to summarise a library records into structured notes.
+- Automated a weekly report for a library with a Python script.
+- Built a FastAPI service exposing 24 REST endpoints for a library.
+
+Campus Canteen Assistant
+- Designed a PostgreSQL schema with 7 tables and indexes for a campus canteen.

@@ -1,0 +1,19 @@
+DEBASISH BHATT
+debasish.bhatt41@gmail.com | +91 86146 72646 | github.com/debasishbha569 | Kolkata
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2024 - 2028)
+CGPA: 6.9 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, Node.js, SQL
+
+PROJECTS
+Bus Pass System Tracker
+- Wrote SQL queries and views to report weekly numbers for a bus pass system.
+- Cleaned 9k rows with pandas, handling missing values and duplicates.
+- Wrote the data import and validation scripts in Python for a bus pass system.
+
+Student Attendance Dashboard
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Built a Node.js and Express API for student attendance.

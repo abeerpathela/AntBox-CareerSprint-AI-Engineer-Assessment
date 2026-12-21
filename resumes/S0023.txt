@@ -1,0 +1,24 @@
+ANIKA IYER
+anika.iyer92@gmail.com | +91 82277 71204 | github.com/anikaiye710 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 7.91 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, SQL, React, Power BI
+
+EXPERIENCE
+Backend Intern, the university research lab (May-Jul 2026)
+- Built a RAG pipeline over 34 documents with chunking and citation of sources.
+
+PROJECTS
+Event Ticketing Tracker
+- Built a RAG pipeline over 38 documents with chunking and citation of sources.
+- Used LangChain to orchestrate retrieval and generation steps.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+Ngo Food Drive Assistant
+- Wrote SQL queries and views to report weekly numbers for an NGO food drive.
+- Built a Power BI dashboard with DAX measures for an NGO food drive.
+- Called the Gemini API to summarise an NGO food drive records into structured notes.

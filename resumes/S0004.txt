@@ -1,0 +1,19 @@
+AYUSH AGARWAL
+ayush.agarwal20@gmail.com | +91 82048 44544 | github.com/ayushaga903 | Cuttack
+
+EDUCATION
+BCA, Eastgate University (2024 - 2028)
+CGPA: 8.15 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), LangChain, LLM evals, Pydantic, tool calling, SQL, PostgreSQL, Power BI
+
+PROJECTS
+Student Attendance Platform
+- Used LangChain to orchestrate retrieval and generation steps.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Built a Power BI dashboard with DAX measures for student attendance.
+
+Coaching Centre Assistant
+- Called the Gemini API to summarise a coaching centre records into structured notes.
+- Created an eval set of 33 labelled cases and tracked accuracy and groundedness on every prompt change.

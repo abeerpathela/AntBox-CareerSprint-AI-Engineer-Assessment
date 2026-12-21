@@ -1,0 +1,24 @@
+ROHAN IYER
+rohan.iyer71@gmail.com | +91 89233 48753 | github.com/rohaniye8 | Bengaluru
+
+EDUCATION
+BCA, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.7 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, FastAPI, SQL, AWS, pytest
+
+PROJECTS
+Hostel Complaint System Tracker
+- Wrote the data import and validation scripts in Python for a hostel complaint system.
+- Called the Gemini API to summarise a hostel complaint system records into structured notes.
+- Deployed on AWS (EC2 and S3) with environment-based config.
+
+Coaching Centre Portal
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Wrote SQL queries and views to report weekly numbers for a coaching centre.
+- Created an eval set of 18 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+Farmers Market Dashboard
+- Wrote 34 pytest tests covering edge cases.
+- Built a RAG pipeline over 4 documents with chunking and citation of sources.

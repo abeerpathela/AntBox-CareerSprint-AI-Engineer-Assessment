@@ -1,0 +1,24 @@
+ANKIT NAIR
+ankit.nair78@gmail.com | +91 76260 40501 | github.com/ankitnai578 | Pune
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 8.17 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, pytest, Git, Redis, Django, Flask, tool calling
+
+PROJECTS
+Event Ticketing Tracker
+- Added Redis caching and a job queue for slow requests.
+- Designed a PostgreSQL schema with 34 tables and indexes for event ticketing.
+- Built a FastAPI service exposing 21 REST endpoints for event ticketing.
+
+Bus Pass System Assistant
+- Automated a weekly report for a bus pass system with a Python script.
+- Wrote 13 pytest tests covering edge cases.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+Hostel Complaint System Tracker
+- Served the model behind a Flask API for a hostel complaint system.
+- Developed a Django app with role-based access for a hostel complaint system.

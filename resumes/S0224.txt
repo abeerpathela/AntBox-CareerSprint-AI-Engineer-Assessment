@@ -1,0 +1,18 @@
+NAINA BEHERA
+naina.behera79@gmail.com | +91 70556 17153 | github.com/nainabeh720 | Chandigarh
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.99 / 10
+
+SKILLS
+Python, pytest, SQL, Git, FastAPI
+
+PROJECTS
+Local Clinic Platform
+- Wrote SQL queries and views to report weekly numbers for a local clinic.
+- Managed the code on GitHub with pull requests and reviews.
+- Wrote the backend in FastAPI with background tasks for a local clinic.
+
+Expense Tracking Assistant
+- Wrote 5 pytest tests covering edge cases.

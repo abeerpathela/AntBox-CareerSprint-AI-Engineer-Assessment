@@ -1,0 +1,27 @@
+SAHIL PRADHAN
+sai.patel43@gmail.com | +91 83481 56295 | github.com/saipat6 | Cuttack
+
+EDUCATION
+B.Tech CSE, Eastgate University (2024 - 2028)
+CGPA: 7.63 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, Docker, Pydantic, Selenium
+
+EXPERIENCE
+Data Intern, a Bhubaneswar startup (Jun-Aug 2026)
+- Automated a weekly report for internal tools with a Python script.
+
+PROJECTS
+Ngo Food Drive Assistant
+- Containerised the app with Docker and docker-compose.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Automated UI tests with Selenium for an NGO food drive.
+
+Bus Pass System Platform
+- Automated a weekly report for a bus pass system with a Python script.
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Cleaned 7k rows with pandas, handling missing values and duplicates.
+
+Hostel Complaint System Tracker
+- Validated LLM output with Pydantic models and retried on schema errors.

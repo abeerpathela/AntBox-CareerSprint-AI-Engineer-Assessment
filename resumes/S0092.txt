@@ -1,0 +1,24 @@
+SHREYA MISHRA
+harsh.desai28@gmail.com | +91 80091 16772 | github.com/harshdes693 | Hyderabad
+
+EDUCATION
+B.Tech CSE (AI and ML), Eastgate University (2024 - 2028)
+CGPA: 7.83 / 10
+
+SKILLS
+Python, RAG, LangChain, LLM evals, Pydantic, FastAPI, SQL, Power BI, PyTorch
+
+PROJECTS
+Small Retail Shop Tracker
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Wrote the backend in FastAPI with background tasks for a small retail shop.
+- Created an eval set of 33 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+Coaching Centre Assistant
+- Used LangChain to orchestrate retrieval and generation steps.
+- Built a RAG pipeline over 6 documents with chunking and citation of sources.
+- Built a Power BI dashboard with DAX measures for a coaching centre.
+
+Ngo Food Drive Dashboard
+- Automated a weekly report for an NGO food drive with a Python script.
+- Fine-tuned a small PyTorch model and tracked validation loss.

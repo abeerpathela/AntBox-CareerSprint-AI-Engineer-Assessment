@@ -1,0 +1,20 @@
+ANIKA SINHA
+anika.sinha24@gmail.com | +91 90129 40103 | github.com/anikasin441 | Hyderabad
+
+EDUCATION
+B.Tech IT, Sundar Nagar Technical University (2023 - 2027)
+CGPA: 8.89 / 10
+
+SKILLS
+React, TypeScript, PostgreSQL, Docker, Git, LangChain, GCP
+
+PROJECTS
+Farmers Market Dashboard
+- Wrote the client in TypeScript with typed API calls.
+- Built the React frontend with reusable components for a farmers market.
+- Managed the code on GitHub with pull requests and reviews.
+
+Bus Pass System Dashboard
+- Used LangChain to orchestrate retrieval and generation steps.
+- Deployed on Google Cloud Run with Cloud SQL.
+- Containerised the app with Docker and docker-compose.

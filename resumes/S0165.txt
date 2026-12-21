@@ -1,0 +1,18 @@
+VENKAT DASH
+venkat.dash20@gmail.com | +91 74845 46259 | github.com/venkatdas421 | Hyderabad
+
+EDUCATION
+B.Tech ECE, Sundar Nagar Technical University (2023 - 2027)
+CGPA: 7.56 / 10
+
+SKILLS
+FastAPI, PostgreSQL, Docker, pytest, Redis, Django, Flask, Node.js
+
+PROJECTS
+Farmers Market Portal
+- Designed a PostgreSQL schema with 31 tables and indexes for a farmers market.
+- Added Redis caching and a job queue for slow requests.
+- Built a Node.js and Express API for a farmers market.
+
+Placement Cell Tracker
+- Served the model behind a Flask API for a placement cell.

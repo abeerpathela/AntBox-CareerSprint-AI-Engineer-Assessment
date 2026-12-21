@@ -1,0 +1,19 @@
+SHREYA DASH
+shreya.dash64@gmail.com | +91 94228 22968 | github.com/shreyadas770 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.15 / 10
+
+SKILLS
+React, Node.js, PostgreSQL, Docker, Git, Redis
+
+PROJECTS
+Student Attendance Platform
+- Built a Node.js and Express API for student attendance.
+- Added Redis caching and a job queue for slow requests.
+- Managed the code on GitHub with pull requests and reviews.
+
+Bus Pass System Platform
+- Designed a PostgreSQL schema with 20 tables and indexes for a bus pass system.
+- Containerised the app with Docker and docker-compose.

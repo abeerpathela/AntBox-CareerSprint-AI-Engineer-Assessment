@@ -1,0 +1,9 @@
+#partner-alpha  (Slack export)
+
+[09:12] partner-lead: hey, quick one. we need a ml engineer intern for the jan cohort
+[09:13] partner-lead: core stuff: Python, scikit-learn, pandas
+[09:13] partner-lead: bonus if PyTorch, FastAPI, Docker
+[09:15] antbox-am: got it. batch and cgpa?
+[09:16] partner-lead: 2028, cgpa 8.0+
+[09:16] partner-lead: remote ok, start 11 Jan
+[09:17] antbox-am: perfect, will send a shortlist

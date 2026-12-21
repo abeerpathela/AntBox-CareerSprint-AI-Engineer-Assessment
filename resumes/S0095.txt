@@ -1,0 +1,24 @@
+SAMEER DASH
+sameer.dash21@gmail.com | +91 86107 23740 | github.com/sameerdas770 | Chandigarh
+
+EDUCATION
+B.Tech ECE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.88 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, pytest, Git, Redis, Flask, LangChain, Excel
+
+PROJECTS
+Student Attendance Dashboard
+- Served the model behind a Flask API for student attendance.
+- Designed a PostgreSQL schema with 17 tables and indexes for student attendance.
+- Wrote 7 pytest tests covering edge cases.
+
+Campus Canteen Portal
+- Managed the code on GitHub with pull requests and reviews.
+- Used LangChain to orchestrate retrieval and generation steps.
+- Wrote SQL queries and views to report weekly numbers for a campus canteen.
+
+Library Assistant
+- Wrote the backend in FastAPI with background tasks for a library.
+- Built an Excel model with pivot tables for a library.

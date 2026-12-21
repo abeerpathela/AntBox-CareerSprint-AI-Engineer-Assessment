@@ -1,0 +1,23 @@
+SNEHA NAIR
+sneha.nair85@gmail.com | +91 88302 25828 | github.com/snehanai982 | Bengaluru
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 8.68 / 10
+
+SKILLS
+AWS, Python, Twilio, Django, RAG, LLM APIs (Gemini/OpenAI), Power BI, Node.js, Excel
+
+PROJECTS
+Ngo Food Drive Portal
+- Built a Power BI dashboard with DAX measures for an NGO food drive.
+- Deployed on AWS (EC2 and S3) with environment-based config.
+- Built a Node.js and Express API for an NGO food drive.
+
+Student Attendance Assistant
+- Built an Excel model with pivot tables for student attendance.
+- Sent SMS and WhatsApp notifications through Twilio.
+- Developed a Django app with role-based access for student attendance.
+
+Student Attendance Dashboard
+- Automated a weekly report for student attendance with a Python script.

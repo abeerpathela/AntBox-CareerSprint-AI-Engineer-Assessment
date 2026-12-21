@@ -1,0 +1,18 @@
+GURPREET DASH
+gurpreet.dash57@gmail.com | +91 71438 39844 | github.com/gurpreetdas215 | Phagwara
+
+EDUCATION
+B.Tech ECE, Riverside Institute of Technology (2023 - 2027)
+CGPA: 9.11 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, FastAPI, Docker, Git, Django
+
+PROJECTS
+Campus Canteen Assistant
+- Automated a weekly report for a campus canteen with a Python script.
+- Managed the code on GitHub with pull requests and reviews.
+- Cleaned 13k rows with pandas, handling missing values and duplicates.
+
+Coaching Centre Platform
+- Fine-tuned a small PyTorch model and tracked validation loss.

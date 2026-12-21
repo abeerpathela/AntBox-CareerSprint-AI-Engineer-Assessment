@@ -1,0 +1,19 @@
+ESHA DASH
+esha.dash84@gmail.com | +91 88284 47095 | github.com/eshadas201 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 8.78 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, Git, Redis, Django, Flask, Power BI
+
+PROJECTS
+Event Ticketing Tracker
+- Served the model behind a Flask API for event ticketing.
+- Wrote the data import and validation scripts in Python for event ticketing.
+- Added Redis caching and a job queue for slow requests.
+
+Campus Canteen Platform
+- Wrote the backend in FastAPI with background tasks for a campus canteen.
+- Containerised the app with Docker and docker-compose.

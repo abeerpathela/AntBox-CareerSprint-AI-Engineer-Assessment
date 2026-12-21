@@ -1,0 +1,18 @@
+ESHA NAIR
+esha.nair26@gmail.com | +91 79131 46331 | github.com/eshanai911 | Phagwara
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.18 / 10
+
+SKILLS
+Java, Spring Boot, Docker, Git, Redis, GCP
+
+PROJECTS
+Hostel Complaint System Portal
+- Deployed on Google Cloud Run with Cloud SQL.
+- Managed the code on GitHub with pull requests and reviews.
+- Built a Spring Boot service with JWT auth for a hostel complaint system.
+
+Hostel Complaint System Dashboard
+- Added Redis caching and a job queue for slow requests.

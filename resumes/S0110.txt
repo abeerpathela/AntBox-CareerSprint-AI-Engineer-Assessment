@@ -1,0 +1,18 @@
+PRANAV SINHA
+pranav.sinha22@gmail.com | +91 72608 98554 | github.com/pranavsin283 | Cuttack
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.26 / 10
+
+SKILLS
+SQL, Power BI, Python, scikit-learn, Git, GCP
+
+PROJECTS
+College Fest Portal
+- Managed the code on GitHub with pull requests and reviews.
+- Deployed on Google Cloud Run with Cloud SQL.
+- Wrote SQL queries and views to report weekly numbers for a college fest.
+
+Campus Canteen Assistant
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).

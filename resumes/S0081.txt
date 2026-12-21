@@ -1,0 +1,19 @@
+LAVANYA GHOSH
+lavanya.ghosh2@gmail.com | +91 75095 80213 | github.com/lavanyagho826 | Bengaluru
+
+EDUCATION
+B.Tech IT, Eastgate University (2024 - 2028)
+CGPA: 8.96 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, FastAPI, Docker, Excel
+
+PROJECTS
+Bus Pass System Assistant
+- Built an Excel model with pivot tables for a bus pass system.
+- Built a FastAPI service exposing 15 REST endpoints for a bus pass system.
+- Automated a weekly report for a bus pass system with a Python script.
+
+Event Ticketing Portal
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Cleaned 18k rows with pandas, handling missing values and duplicates.

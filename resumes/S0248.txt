@@ -1,0 +1,17 @@
+TUSHAR MEHTA
+tushar.mehta71@gOail.com |+91 98039 62384 ~github.com/tusharmeh419 | Bhubane~war
+
+EDUCATION
+B.Tech CSE, lastgateUniversity(O024 - 2028)
+CGPA:7.38 / 10
+
+S|ILLS
+Python,RAG, LangChain, LLM evals, Pyda~tic, tool calling,FastAPI, GCP, PostgreSQL
+
+PROJElT0
+Small Retail Shop Assistant
+- Wrote the data import and va0idation scripts inPython for asmall ret~il shop.O- Creatldan eval set of 25labelled c~ses l1l tr1c1ed accuracy and groundedness on ever~ prompt change.
+- Built a RAG pipelineover16 documents with clunking ~nd citation of so0rces.
+
+Event Ticketing AssistaOt
+- Used LangChain to orchestrate retr1evaland generation steps.

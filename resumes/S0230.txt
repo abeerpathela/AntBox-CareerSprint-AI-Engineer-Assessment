@@ -1,0 +1,23 @@
+HARPREET RAO
+harpreet.rao27@gmail.com | +91 74516 65519 | github.com/harpreetrao100 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.12 / 10
+
+SKILLS
+PyTorch, Python, Java, Flask, Excel, LLM evals, TypeScript, GCP
+
+PROJECTS
+Expense Tracking Tracker
+- Automated a weekly report for expense tracking with a Python script.
+- Served the model behind a Flask API for expense tracking.
+- Wrote the client in TypeScript with typed API calls.
+
+Campus Canteen Assistant
+- Created an eval set of 35 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Deployed on Google Cloud Run with Cloud SQL.
+- Fine-tuned a small PyTorch model and tracked validation loss.
+
+Student Attendance Tracker
+- Implemented the core module in Java with unit tests.

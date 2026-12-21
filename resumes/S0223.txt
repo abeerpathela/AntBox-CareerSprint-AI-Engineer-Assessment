@@ -1,0 +1,23 @@
+ADITI KAUR
+aditi.kaur28@gmail.com | +91 82734 51281 | github.com/aditikau341 | Pune
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.82 / 10
+
+SKILLS
+Node.js, React, Python, Flask, PostgreSQL, scikit-learn, pytest, TypeScript, Twilio
+
+PROJECTS
+Farmers Market Portal
+- Wrote the client in TypeScript with typed API calls.
+- Designed a PostgreSQL schema with 27 tables and indexes for a farmers market.
+- Wrote 36 pytest tests covering edge cases.
+
+Expense Tracking Platform
+- Built a Node.js and Express API for expense tracking.
+- Served the model behind a Flask API for expense tracking.
+- Sent SMS and WhatsApp notifications through Twilio.
+
+Library Assistant
+- Built the React frontend with reusable components for a library.

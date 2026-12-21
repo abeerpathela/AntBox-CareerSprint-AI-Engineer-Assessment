@@ -1,0 +1,23 @@
+TUSHAR KAPOOR
+tushar.kapoor55@gmail.com | +91 81187 51363 | github.com/tusharkap85 | Chandigarh
+
+EDUCATION
+BCA, Riverside Institute of Technology (2024 - 2028)
+CGPA: 9.38 / 10
+
+SKILLS
+PyTorch, Node.js, Pydantic, Selenium, FastAPI, AWS, LLM evals
+
+EXPERIENCE
+Software Intern, the university research lab (Dec 2025-Feb 2026)
+- Automated UI tests with Selenium for internal tools.
+
+PROJECTS
+Library Platform
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Created an eval set of 14 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Automated UI tests with Selenium for a library.
+
+Small Retail Shop Tracker
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Built a Node.js and Express API for a small retail shop.

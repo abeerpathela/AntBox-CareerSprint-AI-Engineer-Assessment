@@ -1,0 +1,20 @@
+SAHIL SAXENA
+sahil.saxena69@gmail.com | +91 70682 53658 | github.com/sahilsax582 | Hyderabad
+
+EDUCATION
+BCA, Eastgate University (2024 - 2028)
+CGPA: 6.73 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, FastAPI, SQL, PyTorch
+
+PROJECTS
+Coaching Centre Assistant
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Called the Gemini API to summarise a coaching centre records into structured notes.
+- Wrote SQL queries and views to report weekly numbers for a coaching centre.
+
+Library Dashboard
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Built a RAG pipeline over 30 documents with chunking and citation of sources.
+- Wrote the data import and validation scripts in Python for a library.

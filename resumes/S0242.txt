@@ -1,0 +1,15 @@
+ADITI KUMAR
+aditi.kumar11@gmail.com | +91 99460 56033 | github.com/aditikum265 | Phagwara
+
+EDUCATION
+BCA, Eastgate University (2023 - 2027)
+CGPA: 7.88 / 10
+
+SKILLS
+SQL, pandas, Power BI, Python, Docker
+
+PROJECTS
+Farmers Market Platform
+- Cleaned 23k rows with pandas, handling missing values and duplicates.
+- Containerised the app with Docker and docker-compose.
+- Wrote SQL queries and views to report weekly numbers for a farmers market.

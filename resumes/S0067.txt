@@ -1,0 +1,27 @@
+MEERA DASH
+meera.dash74@gmail.com | +91 70200 90106 | github.com/meeradas773 | Patna
+
+EDUCATION
+B.Tech IT, Eastgate University (2023 - 2027)
+CGPA: 7.69 / 10
+
+SKILLS
+TypeScript, LangChain, Twilio, Git, Flask, GCP, Node.js, Selenium, LLM APIs (Gemini/OpenAI), AWS
+
+EXPERIENCE
+Research Intern, a Hyderabad SaaS company (Dec 2025-Feb 2026)
+- Managed the code on GitHub with pull requests and reviews.
+
+PROJECTS
+Expense Tracking Portal
+- Built a Node.js and Express API for expense tracking.
+- Deployed on AWS (EC2 and S3) with environment-based config.
+- Wrote the client in TypeScript with typed API calls.
+
+Small Retail Shop Assistant
+- Served the model behind a Flask API for a small retail shop.
+- Used LangChain to orchestrate retrieval and generation steps.
+- Managed the code on GitHub with pull requests and reviews.
+
+Expense Tracking Dashboard
+- Sent SMS and WhatsApp notifications through Twilio.

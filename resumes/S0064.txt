@@ -1,0 +1,19 @@
+TUSHAR JAIN
+tushar.jain49@gmail.com | +91 95872 84119 | github.com/tusharjai134 | Hyderabad
+
+EDUCATION
+BCA, Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.19 / 10
+
+SKILLS
+Java, SQL, Docker, Git, PostgreSQL, FastAPI
+
+EXPERIENCE
+Research Intern, a Pune fintech (Jun-Aug 2026)
+- Designed a PostgreSQL schema with 24 tables and indexes for internal tools.
+
+PROJECTS
+Ngo Food Drive Tracker
+- Designed a PostgreSQL schema with 40 tables and indexes for an NGO food drive.
+- Built a FastAPI service exposing 22 REST endpoints for an NGO food drive.
+- Managed the code on GitHub with pull requests and reviews.

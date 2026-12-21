@@ -1,0 +1,18 @@
+ANIRUDH KRISHNAN
+anirudh.krishnan40@gmail.com | +91 77736 97998 | github.com/anirudhkri953 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2024 - 2028)
+CGPA: 9.8 / 10
+
+SKILLS
+Python, Selenium, SQL, Git, React, pytest
+
+PROJECTS
+Farmers Market Tracker
+- Built the React frontend with reusable components for a farmers market.
+- Wrote 38 pytest tests covering edge cases.
+- Automated UI tests with Selenium for a farmers market.
+
+Expense Tracking Dashboard
+- Automated a weekly report for expense tracking with a Python script.

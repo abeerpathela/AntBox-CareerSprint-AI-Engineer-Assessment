@@ -1,0 +1,24 @@
+SAANVI AGARWAL
+saanvi.agarwal34@gmail.com | +91 89951 52723 | github.com/saanviaga107 | Bengaluru
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.84 / 10
+
+SKILLS
+RAG, SQL, Git, LLM evals, AWS, Node.js, LLM APIs (Gemini/OpenAI), React
+
+PROJECTS
+Coaching Centre Platform
+- Called the Gemini API to summarise a coaching centre records into structured notes.
+- Wrote SQL queries and views to report weekly numbers for a coaching centre.
+- Deployed on AWS (EC2 and S3) with environment-based config.
+
+Placement Cell Platform
+- Built a Node.js and Express API for a placement cell.
+- Built a RAG pipeline over 23 documents with chunking and citation of sources.
+- Managed the code on GitHub with pull requests and reviews.
+
+Placement Cell Tracker
+- Built the React frontend with reusable components for a placement cell.
+- Created an eval set of 31 labelled cases and tracked accuracy and groundedness on every prompt change.

@@ -1,0 +1,23 @@
+IMRAN BANSAL
+imran.bansal31@gmail.com | +91 97996 99520 | github.com/imranban174 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.34 / 10
+
+SKILLS
+Python, LangChain, LLM evals, Pydantic, tool calling, FastAPI, PostgreSQL, AWS
+
+PROJECTS
+Farmers Market Platform
+- Deployed on AWS (EC2 and S3) with environment-based config.
+- Designed a PostgreSQL schema with 15 tables and indexes for a farmers market.
+- Created an eval set of 11 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+Ngo Food Drive Portal
+- Used LangChain to orchestrate retrieval and generation steps.
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Built a FastAPI service exposing 21 REST endpoints for an NGO food drive.
+
+Bus Pass System Assistant
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.

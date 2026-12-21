@@ -1,0 +1,25 @@
+AARAV DAS
+aarav.das78@gmail.com | +91 74308 23398 | github.com/aaravdas386 | Phagwara
+
+EDUCATION
+B.Tech IT, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.51 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, pytest, Git, Redis, Django, Flask, tool calling
+
+PROJECTS
+Bus Pass System Assistant
+- Wrote SQL queries and views to report weekly numbers for a bus pass system.
+- Added Redis caching and a job queue for slow requests.
+- Automated a weekly report for a bus pass system with a Python script.
+
+Ngo Food Drive Platform
+- Wrote the backend in FastAPI with background tasks for an NGO food drive.
+- Managed the code on GitHub with pull requests and reviews.
+- Designed a PostgreSQL schema with 11 tables and indexes for an NGO food drive.
+
+Small Retail Shop Assistant
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Wrote 39 pytest tests covering edge cases.
+- Served the model behind a Flask API for a small retail shop.

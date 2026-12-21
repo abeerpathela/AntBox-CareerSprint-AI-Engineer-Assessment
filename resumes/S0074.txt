@@ -1,0 +1,23 @@
+SNEHA VARMA
+sneha.varma3@gmail.com | +91 94661 53598 | github.com/snehavar545 | Pune
+
+EDUCATION
+B.Tech CSE, Eastgate University (2024 - 2028)
+CGPA: 7.74 / 10
+
+SKILLS
+SQL, Pydantic, LangChain, RAG, TypeScript, LLM evals, Docker, pandas, Excel
+
+PROJECTS
+Coaching Centre Tracker
+- Wrote the client in TypeScript with typed API calls.
+- Built an Excel model with pivot tables for a coaching centre.
+- Containerised the app with Docker and docker-compose.
+
+Expense Tracking Tracker
+- Used LangChain to orchestrate retrieval and generation steps.
+- Wrote SQL queries and views to report weekly numbers for expense tracking.
+- Built a RAG pipeline over 6 documents with chunking and citation of sources.
+
+Coaching Centre Dashboard
+- Validated LLM output with Pydantic models and retried on schema errors.

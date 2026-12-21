@@ -1,0 +1,23 @@
+ROHAN BEHERA
+rohan.behera97@gmail.com | +91 96714 98293 | github.com/rohanbeh215 | Kolkata
+
+EDUCATION
+B.Tech IT, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.1 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, FastAPI, Docker, Excel, tool calling
+
+PROJECTS
+Expense Tracking Tracker
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Containerised the app with Docker and docker-compose.
+- Wrote the backend in FastAPI with background tasks for expense tracking.
+
+Campus Canteen Tracker
+- Cleaned 21k rows with pandas, handling missing values and duplicates.
+- Automated a weekly report for a campus canteen with a Python script.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+Placement Cell Platform
+- Built an Excel model with pivot tables for a placement cell.

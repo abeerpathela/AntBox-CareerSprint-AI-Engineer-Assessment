@@ -1,0 +1,23 @@
+PRANAV GHOSH
+pranav.ghosh72@gmail.com | +91 73444 21500 | github.com/pranavgho440 | Phagwara
+
+EDUCATION
+B.Tech CSE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.42 / 10
+
+SKILLS
+Java, Spring Boot, SQL, Docker, Redis, PostgreSQL, Twilio
+
+EXPERIENCE
+Software Intern, the university research lab (Dec 2025-Feb 2026)
+- Wrote SQL queries and views to report weekly numbers for internal tools.
+
+PROJECTS
+Expense Tracking Portal
+- Containerised the app with Docker and docker-compose.
+- Sent SMS and WhatsApp notifications through Twilio.
+- Implemented the core module in Java with unit tests.
+
+Student Attendance Dashboard
+- Wrote SQL queries and views to report weekly numbers for student attendance.
+- Built a Spring Boot service with JWT auth for student attendance.

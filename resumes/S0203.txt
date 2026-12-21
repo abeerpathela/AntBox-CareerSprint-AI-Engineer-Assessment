@@ -1,0 +1,20 @@
+PRANAV MOHANTY
+pranav.mohanty11@gmail.com | +91 85794 78202 | github.com/pranavmoh688 | Bhubaneswar
+
+EDUCATION
+BCA, Eastgate University (2024 - 2028)
+CGPA: 8.1 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, Docker, Spring Boot, LangChain
+
+PROJECTS
+Local Clinic Platform
+- Wrote the data import and validation scripts in Python for a local clinic.
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Cleaned 17k rows with pandas, handling missing values and duplicates.
+
+Local Clinic Portal
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Used LangChain to orchestrate retrieval and generation steps.
+- Built a Spring Boot service with JWT auth for a local clinic.

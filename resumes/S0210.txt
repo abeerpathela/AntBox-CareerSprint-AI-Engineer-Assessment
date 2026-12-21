@@ -1,0 +1,19 @@
+AVNI RAO
+avni.rao91@gmail.com | +91 74989 40843 | github.com/avnirao783 | Phagwara
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.75 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, FastAPI, Docker, PostgreSQL
+
+EXPERIENCE
+Software Intern, the university research lab (Dec 2025-Feb 2026)
+- Automated a weekly report for internal tools with a Python script.
+
+PROJECTS
+Placement Cell Dashboard
+- Wrote the data import and validation scripts in Python for a placement cell.
+- Built a FastAPI service exposing 40 REST endpoints for a placement cell.
+- Designed a PostgreSQL schema with 17 tables and indexes for a placement cell.

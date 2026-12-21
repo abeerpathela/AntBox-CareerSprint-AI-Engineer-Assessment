@@ -1,0 +1,23 @@
+ABHISHEK SETHI
+abhishek.sethi21@gmail.com | +91 95062 81177 | github.com/abhishekset241 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Eastgate University (2024 - 2028)
+CGPA: 7.9 / 10
+
+SKILLS
+Python, Selenium, pytest, Git, Java, Flask
+
+EXPERIENCE
+Data Intern, a Pune fintech (Dec 2025-Feb 2026)
+- Served the model behind a Flask API for internal tools.
+
+PROJECTS
+Placement Cell Portal
+- Managed the code on GitHub with pull requests and reviews.
+- Served the model behind a Flask API for a placement cell.
+- Wrote 26 pytest tests covering edge cases.
+
+Library Platform
+- Automated UI tests with Selenium for a library.
+- Implemented the core module in Java with unit tests.

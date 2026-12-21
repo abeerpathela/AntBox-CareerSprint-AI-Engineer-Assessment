@@ -1,0 +1,19 @@
+PRANAV CHAUHAN
+pranav.chauhan29@gmail.com | +91 98418 25061 | github.com/pranavcha794 | Chandigarh
+
+EDUCATION
+B.Tech ECE, Eastgate University (2024 - 2028)
+CGPA: 7.81 / 10
+
+SKILLS
+Java, Spring Boot, SQL, Docker, Git, PostgreSQL, tool calling
+
+PROJECTS
+Farmers Market Assistant
+- Implemented the core module in Java with unit tests.
+- Built a Spring Boot service with JWT auth for a farmers market.
+- Wrote SQL queries and views to report weekly numbers for a farmers market.
+
+Library Tracker
+- Containerised the app with Docker and docker-compose.
+- Managed the code on GitHub with pull requests and reviews.

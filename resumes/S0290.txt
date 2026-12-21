@@ -1,0 +1,25 @@
+HARPREET VARMA
+harpreet.varma84@gmail.com | +91 75840 42617 | github.com/harpreetvar965 | Phagwara
+
+EDUCATION
+B.Tech CSE, Riverside Institute of Technology (2023 - 2027)
+CGPA: 7.84 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, pytest, Git, Redis, Django, Flask, PyTorch, GCP
+
+PROJECTS
+Ngo Food Drive Platform
+- Managed the code on GitHub with pull requests and reviews.
+- Wrote the data import and validation scripts in Python for an NGO food drive.
+- Fine-tuned a small PyTorch model and tracked validation loss.
+
+Campus Canteen Portal
+- Served the model behind a Flask API for a campus canteen.
+- Added Redis caching and a job queue for slow requests.
+- Designed a PostgreSQL schema with 35 tables and indexes for a campus canteen.
+
+Campus Canteen Portal
+- Built a FastAPI service exposing 28 REST endpoints for a campus canteen.
+- Developed a Django app with role-based access for a campus canteen.
+- Wrote SQL queries and views to report weekly numbers for a campus canteen.

@@ -1,0 +1,20 @@
+ZOYA IYER
+zoya.iyer43@gmail.com | +91 76533 51324 | github.com/zoyaiye474 | Phagwara
+
+EDUCATION
+B.Tech CSE (AI and ML), Eastgate University (2024 - 2028)
+CGPA: 7.34 / 10
+
+SKILLS
+React, TypeScript, Docker, Git, Twilio, Flask
+
+PROJECTS
+Farmers Market Assistant
+- Wrote the client in TypeScript with typed API calls.
+- Built the React frontend with reusable components for a farmers market.
+- Sent SMS and WhatsApp notifications through Twilio.
+
+Coaching Centre Tracker
+- Managed the code on GitHub with pull requests and reviews.
+- Served the model behind a Flask API for a coaching centre.
+- Containerised the app with Docker and docker-compose.

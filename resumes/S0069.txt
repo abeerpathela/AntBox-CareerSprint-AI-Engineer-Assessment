@@ -1,0 +1,23 @@
+NANDINI PATNAIK
+nandini.patnaik48@gmail.com | +91 91928 95832 | github.com/nandinipat833 | Bhubaneswar
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.63 / 10
+
+SKILLS
+Python, PostgreSQL, SQL, Docker, pytest, Git, Redis, Flask, Power BI
+
+PROJECTS
+Local Clinic Assistant
+- Containerised the app with Docker and docker-compose.
+- Wrote the data import and validation scripts in Python for a local clinic.
+- Wrote SQL queries and views to report weekly numbers for a local clinic.
+
+Ngo Food Drive Tracker
+- Built a Power BI dashboard with DAX measures for an NGO food drive.
+- Managed the code on GitHub with pull requests and reviews.
+- Wrote 32 pytest tests covering edge cases.
+
+Bus Pass System Portal
+- Added Redis caching and a job queue for slow requests.

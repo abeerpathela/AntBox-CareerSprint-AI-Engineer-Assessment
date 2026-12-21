@@ -1,0 +1,19 @@
+NANDINI JOSHI
+nandini.joshi57@gmail.com | +91 97669 60345 | github.com/nandinijos276 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.8 / 10
+
+SKILLS
+React, TypeScript, Node.js, PostgreSQL, Docker, Git, SQL
+
+PROJECTS
+Ngo Food Drive Platform
+- Containerised the app with Docker and docker-compose.
+- Wrote the client in TypeScript with typed API calls.
+- Designed a PostgreSQL schema with 23 tables and indexes for an NGO food drive.
+
+Expense Tracking Platform
+- Built a Node.js and Express API for expense tracking.
+- Managed the code on GitHub with pull requests and reviews.

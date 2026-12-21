@@ -1,0 +1,18 @@
+ROHAN KAUR
+rohan.kaur29@gmail.com | +91 79961 41490 | github.com/rohankau399 | Kolkata
+
+EDUCATION
+B.Tech ECE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.98 / 10
+
+SKILLS
+Python, pandas, PyTorch, FastAPI, GCP, SQL
+
+PROJECTS
+Bus Pass System Assistant
+- Cleaned 30k rows with pandas, handling missing values and duplicates.
+- Deployed on Google Cloud Run with Cloud SQL.
+- Wrote the data import and validation scripts in Python for a bus pass system.
+
+Small Retail Shop Portal
+- Built a FastAPI service exposing 25 REST endpoints for a small retail shop.

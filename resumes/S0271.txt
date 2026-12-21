@@ -1,0 +1,19 @@
+SOURAV KUMAR
+sourav.kumar69@gmail.com | +91 98200 94835 | github.com/souravkum144 | Phagwara
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2023 - 2027)
+CGPA: 8.68 / 10
+
+SKILLS
+scikit-learn, pytest, RAG, TypeScript, SQL, Docker, FastAPI
+
+PROJECTS
+Local Clinic Assistant
+- Wrote SQL queries and views to report weekly numbers for a local clinic.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Wrote the backend in FastAPI with background tasks for a local clinic.
+
+Event Ticketing Assistant
+- Wrote 17 pytest tests covering edge cases.
+- Containerised the app with Docker and docker-compose.

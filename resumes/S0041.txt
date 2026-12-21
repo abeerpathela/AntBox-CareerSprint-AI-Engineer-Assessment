@@ -1,0 +1,15 @@
+AARAV BEHERA
+aarav.behera18@gmail.com | +91 81524 63391 | github.com/aaravbeh282 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (AI and ML), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.8 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, Docker, Twilio, PostgreSQL
+
+PROJECTS
+Expense Tracking Assistant
+- Wrote the data import and validation scripts in Python for expense tracking.
+- Designed a PostgreSQL schema with 31 tables and indexes for expense tracking.
+- Fine-tuned a small PyTorch model and tracked validation loss.

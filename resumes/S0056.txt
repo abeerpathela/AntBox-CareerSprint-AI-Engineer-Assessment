@@ -1,0 +1,24 @@
+ISHITA GUPTA
+ishita.gupta29@gmail.com | +91 97087 30662 | github.com/ishitagup898 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Eastgate University (2024 - 2028)
+CGPA: 8.47 / 10
+
+SKILLS
+Spring Boot, SQL, Docker, Redis, Git, PostgreSQL, AWS, Flask
+
+EXPERIENCE
+Research Intern, the university research lab (Dec 2025-Feb 2026)
+- Added Redis caching and a job queue for slow requests.
+
+PROJECTS
+Event Ticketing Assistant
+- Wrote SQL queries and views to report weekly numbers for event ticketing.
+- Designed a PostgreSQL schema with 23 tables and indexes for event ticketing.
+- Added Redis caching and a job queue for slow requests.
+
+College Fest Tracker
+- Deployed on AWS (EC2 and S3) with environment-based config.
+- Managed the code on GitHub with pull requests and reviews.
+- Served the model behind a Flask API for a college fest.

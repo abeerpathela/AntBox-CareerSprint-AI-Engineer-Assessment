@@ -1,0 +1,18 @@
+SNEHA SHAH
+sneha.shah51@gmail.com | +91 98591 22914 | github.com/snehasha549 | Hyderabad
+
+EDUCATION
+B.Tech IT, Eastgate University (2024 - 2028)
+CGPA: 8.56 / 10
+
+SKILLS
+React, TypeScript, Node.js, Docker, Git, scikit-learn, tool calling
+
+PROJECTS
+Placement Cell Tracker
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Containerised the app with Docker and docker-compose.
+- Wrote the client in TypeScript with typed API calls.
+
+Bus Pass System Portal
+- Managed the code on GitHub with pull requests and reviews.

@@ -1,0 +1,18 @@
+MANSI SHARMA
+mansi.sharma28@gmail.com | +91 94292 47683 | github.com/mansisha942 | Phagwara
+
+EDUCATION
+B.Tech CSE (AI and ML), Sundar Nagar Technical University (2023 - 2027)
+CGPA: 7.46 / 10
+
+SKILLS
+SQL, pandas, Excel, Python, scikit-learn, PostgreSQL
+
+PROJECTS
+Hostel Complaint System Tracker
+- Built an Excel model with pivot tables for a hostel complaint system.
+- Automated a weekly report for a hostel complaint system with a Python script.
+- Wrote SQL queries and views to report weekly numbers for a hostel complaint system.
+
+Ngo Food Drive Dashboard
+- Designed a PostgreSQL schema with 21 tables and indexes for an NGO food drive.

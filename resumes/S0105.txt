@@ -1,0 +1,18 @@
+SWATI BHATT
+swati.bhatt44@gmail.com | +91 71765 34039 | github.com/swatibha576 | Bhubaneswar
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.34 / 10
+
+SKILLS
+Python, Selenium, pytest, SQL, Git, Docker, Flask
+
+PROJECTS
+College Fest Dashboard
+- Automated UI tests with Selenium for a college fest.
+- Wrote SQL queries and views to report weekly numbers for a college fest.
+- Managed the code on GitHub with pull requests and reviews.
+
+Event Ticketing Tracker
+- Automated a weekly report for event ticketing with a Python script.

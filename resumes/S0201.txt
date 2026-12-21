@@ -1,0 +1,29 @@
+BHAVYA DASH
+bhavya.dash9@gmail.com | +91 85927 29696 | github.com/bhavyadas787 | Chandigarh
+
+EDUCATION
+B.Tech ECE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 9.12 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, pytest, Git, Django, Flask, LangChain, AWS
+
+EXPERIENCE
+Data Intern, a Bhubaneswar startup (Jun-Aug 2026)
+- Managed the code on GitHub with pull requests and reviews.
+
+PROJECTS
+Farmers Market Tracker
+- Wrote 35 pytest tests covering edge cases.
+- Managed the code on GitHub with pull requests and reviews.
+- Built a FastAPI service exposing 40 REST endpoints for a farmers market.
+
+Small Retail Shop Tracker
+- Designed a PostgreSQL schema with 29 tables and indexes for a small retail shop.
+- Wrote SQL queries and views to report weekly numbers for a small retail shop.
+- Served the model behind a Flask API for a small retail shop.
+
+Library Platform
+- Containerised the app with Docker and docker-compose.
+- Developed a Django app with role-based access for a library.
+- Deployed on AWS (EC2 and S3) with environment-based config.

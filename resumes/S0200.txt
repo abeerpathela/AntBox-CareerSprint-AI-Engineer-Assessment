@@ -1,0 +1,24 @@
+DEBASISH TIWARI
+debasish.tiwari78@gmail.com | +91 92054 79618 | github.com/debasishtiw764 | Cuttack
+
+EDUCATION
+B.Tech CSE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.93 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LLM evals, tool calling, FastAPI, SQL, PostgreSQL, Flask
+
+PROJECTS
+Expense Tracking Portal
+- Created an eval set of 12 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Served the model behind a Flask API for expense tracking.
+- Built a RAG pipeline over 28 documents with chunking and citation of sources.
+
+Local Clinic Assistant
+- Wrote SQL queries and views to report weekly numbers for a local clinic.
+- Built a FastAPI service exposing 9 REST endpoints for a local clinic.
+- Wrote the data import and validation scripts in Python for a local clinic.
+
+Library Assistant
+- Designed a PostgreSQL schema with 21 tables and indexes for a library.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.

@@ -1,0 +1,20 @@
+KRISH BANSAL
+krish.bansal72@gmail.com | +91 72820 73815 | github.com/krishban556 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2023 - 2027)
+CGPA: 8.39 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, FastAPI, SQL, scikit-learn
+
+PROJECTS
+Event Ticketing Portal
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Wrote SQL queries and views to report weekly numbers for event ticketing.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+Ngo Food Drive Platform
+- Called the Gemini API to summarise an NGO food drive records into structured notes.
+- Built a FastAPI service exposing 37 REST endpoints for an NGO food drive.
+- Created an eval set of 13 labelled cases and tracked accuracy and groundedness on every prompt change.

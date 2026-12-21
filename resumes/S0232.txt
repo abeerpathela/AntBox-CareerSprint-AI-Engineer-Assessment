@@ -1,0 +1,24 @@
+HARSH NAIR
+harsh.nair84@gmail.com | +91 77745 19311 | github.com/harshnai770 | Bhubaneswar
+
+EDUCATION
+BCA, Eastgate University (2023 - 2027)
+CGPA: 8.81 / 10
+
+SKILLS
+Python, Selenium, pytest, SQL, Git, Redis, Flask
+
+EXPERIENCE
+Software Intern, a Hyderabad SaaS company (Jun-Aug 2026)
+- Automated a weekly report for internal tools with a Python script.
+
+PROJECTS
+Local Clinic Tracker
+- Automated UI tests with Selenium for a local clinic.
+- Wrote the data import and validation scripts in Python for a local clinic.
+- Managed the code on GitHub with pull requests and reviews.
+
+Placement Cell Platform
+- Wrote 37 pytest tests covering edge cases.
+- Wrote SQL queries and views to report weekly numbers for a placement cell.
+- Served the model behind a Flask API for a placement cell.

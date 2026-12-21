@@ -1,0 +1,20 @@
+DEVANSH SAHOO
+devansh.sahoo61@gmail.com | +91 92497 16371 | github.com/devanshsah954 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Eastgate University (2023 - 2027)
+CGPA: 8.08 / 10
+
+SKILLS
+React, TypeScript, Node.js, PostgreSQL, Docker, Git, Selenium, Java
+
+PROJECTS
+Campus Canteen Platform
+- Designed a PostgreSQL schema with 9 tables and indexes for a campus canteen.
+- Implemented the core module in Java with unit tests.
+- Wrote the client in TypeScript with typed API calls.
+
+Small Retail Shop Dashboard
+- Built the React frontend with reusable components for a small retail shop.
+- Built a Node.js and Express API for a small retail shop.
+- Managed the code on GitHub with pull requests and reviews.

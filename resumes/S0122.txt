@@ -1,0 +1,19 @@
+AVNI PRADHAN
+avni.pradhan28@gmail.com | +91 76286 29160 | github.com/avnipra427 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE, Eastgate University (2023 - 2027)
+CGPA: 8.88 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), LangChain, LLM evals, tool calling, FastAPI, pandas, pytest
+
+PROJECTS
+Farmers Market Dashboard
+- Wrote 29 pytest tests covering edge cases.
+- Cleaned 8k rows with pandas, handling missing values and duplicates.
+- Created an eval set of 39 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+Coaching Centre Platform
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Called the Gemini API to summarise a coaching centre records into structured notes.

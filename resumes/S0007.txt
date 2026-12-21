@@ -1,0 +1,22 @@
+ANKIT SINGH
+ankit.singh66@gmail.com | +91 78809 37027 | github.com/ankitsin399 | Bengaluru
+
+EDUCATION
+B.Tech CSE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.65 / 10
+
+SKILLS
+React, Node.js, PostgreSQL, Docker, Excel
+
+EXPERIENCE
+Research Intern, the university research lab (Jun-Aug 2026)
+- Built an Excel model with pivot tables for internal tools.
+
+PROJECTS
+Local Clinic Tracker
+- Containerised the app with Docker and docker-compose.
+- Built the React frontend with reusable components for a local clinic.
+- Designed a PostgreSQL schema with 7 tables and indexes for a local clinic.
+
+Bus Pass System Portal
+- Built an Excel model with pivot tables for a bus pass system.

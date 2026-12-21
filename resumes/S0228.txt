@@ -1,0 +1,24 @@
+ARJUN MALHOTRA
+arjun.malhotra72@gmail.com | +91 80224 87130 | github.com/arjunmal902 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Eastgate University (2023 - 2027)
+CGPA: 8.79 / 10
+
+SKILLS
+SQL, pandas, Power BI, Python, scikit-learn, Selenium, Excel
+
+EXPERIENCE
+Research Intern, a Pune fintech (Dec 2025-Feb 2026)
+- Built an Excel model with pivot tables for internal tools.
+
+PROJECTS
+Student Attendance Tracker
+- Built a Power BI dashboard with DAX measures for student attendance.
+- Cleaned 34k rows with pandas, handling missing values and duplicates.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+Library Portal
+- Built an Excel model with pivot tables for a library.
+- Wrote the data import and validation scripts in Python for a library.
+- Automated UI tests with Selenium for a library.

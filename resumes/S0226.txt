@@ -1,0 +1,23 @@
+JATIN AGARWAL
+jatin.agarwal44@gmail.com | +91 72221 63903 | github.com/jatinaga548 | Kolkata
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2024 - 2028)
+CGPA: 9.12 / 10
+
+SKILLS
+Python, RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, SQL, Selenium
+
+PROJECTS
+College Fest Assistant
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Built a FastAPI service exposing 8 REST endpoints for a college fest.
+
+Student Attendance Portal
+- Automated UI tests with Selenium for student attendance.
+- Wrote SQL queries and views to report weekly numbers for student attendance.
+- Used LangChain to orchestrate retrieval and generation steps.
+
+Hostel Complaint System Dashboard
+- Built a RAG pipeline over 35 documents with chunking and citation of sources.

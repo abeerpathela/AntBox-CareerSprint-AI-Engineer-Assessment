@@ -1,0 +1,19 @@
+ISHITA GUPTA
+ishita.gupta33@gmail.com | +91 85609 39936 | github.com/ishitagup151 | Cuttack
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2023 - 2027)
+CGPA: 8.58 / 10
+
+SKILLS
+Java, Spring Boot, SQL, Docker, Redis, Git, PostgreSQL, tool calling, TypeScript
+
+PROJECTS
+College Fest Assistant
+- Implemented the core module in Java with unit tests.
+- Wrote SQL queries and views to report weekly numbers for a college fest.
+- Wrote the client in TypeScript with typed API calls.
+
+Event Ticketing Assistant
+- Containerised the app with Docker and docker-compose.
+- Managed the code on GitHub with pull requests and reviews.

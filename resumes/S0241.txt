@@ -1,0 +1,23 @@
+SAKSHI KAPOOR
+sakshi.kapoor70@gmail.com | +91 80943 64347 | github.com/sakshikap258 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2023 - 2027)
+CGPA: 7.66 / 10
+
+SKILLS
+Python, Selenium, pytest, SQL, Git, React, FastAPI
+
+EXPERIENCE
+Data Intern, a Hyderabad SaaS company (Jun-Aug 2026)
+- Wrote the backend in FastAPI with background tasks for internal tools.
+
+PROJECTS
+Small Retail Shop Portal
+- Wrote 17 pytest tests covering edge cases.
+- Wrote the backend in FastAPI with background tasks for a small retail shop.
+- Automated a weekly report for a small retail shop with a Python script.
+
+College Fest Dashboard
+- Wrote SQL queries and views to report weekly numbers for a college fest.
+- Automated UI tests with Selenium for a college fest.

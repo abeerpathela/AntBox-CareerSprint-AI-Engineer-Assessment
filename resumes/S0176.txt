@@ -1,0 +1,19 @@
+ESHA GILL
+esha.gill36@gmail.com | +91 78151 44495 | github.com/eshagil241 | Chandigarh
+
+EDUCATION
+B.Tech CSE (AI and ML), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.34 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Git, Django, Flask, tool calling, Docker
+
+PROJECTS
+Small Retail Shop Platform
+- Developed a Django app with role-based access for a small retail shop.
+- Wrote SQL queries and views to report weekly numbers for a small retail shop.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+Farmers Market Dashboard
+- Designed a PostgreSQL schema with 40 tables and indexes for a farmers market.
+- Wrote the data import and validation scripts in Python for a farmers market.

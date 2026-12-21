@@ -1,0 +1,20 @@
+NANDINI VERMA
+nandini.verma87@gmail.com | +91 94866 56977 | github.com/nandiniver881 | Bengaluru
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.58 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, Python, scikit-learn, Git, LLM evals
+
+PROJECTS
+Small Retail Shop Portal
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Wrote SQL queries and views to report weekly numbers for a small retail shop.
+- Managed the code on GitHub with pull requests and reviews.
+
+Coaching Centre Platform
+- Created an eval set of 17 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Built a Power BI dashboard with DAX measures for a coaching centre.
+- Cleaned 37k rows with pandas, handling missing values and duplicates.

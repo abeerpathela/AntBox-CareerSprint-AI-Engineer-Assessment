@@ -1,0 +1,28 @@
+ARYAN KAPOOR
+aryan.kapoor9@gmail.com | +91 79193 13281 | github.com/aryankap910 | Phagwara
+
+EDUCATION
+B.Tech ECE, Sundar Nagar Technical University (2023 - 2027)
+CGPA: 7.72 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, FastAPI, SQL, GCP, scikit-learn
+
+EXPERIENCE
+Research Intern, a Hyderabad SaaS company (Dec 2025-Feb 2026)
+- Deployed on Google Cloud Run with Cloud SQL.
+
+PROJECTS
+Farmers Market Dashboard
+- Built a RAG pipeline over 16 documents with chunking and citation of sources.
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Called the Gemini API to summarise a farmers market records into structured notes.
+
+Placement Cell Dashboard
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Wrote SQL queries and views to report weekly numbers for a placement cell.
+- Created an eval set of 25 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+Ngo Food Drive Dashboard
+- Automated a weekly report for an NGO food drive with a Python script.
+- Deployed on Google Cloud Run with Cloud SQL.

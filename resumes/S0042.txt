@@ -1,0 +1,19 @@
+ESHA GUPTA
+esha.gupta2@gmail.com | +91 81276 60650 | github.com/eshagup543 | Bengaluru
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 8.29 / 10
+
+SKILLS
+React, Node.js, PostgreSQL, Docker, Git, GCP, LangChain
+
+PROJECTS
+Bus Pass System Platform
+- Built a Node.js and Express API for a bus pass system.
+- Managed the code on GitHub with pull requests and reviews.
+- Containerised the app with Docker and docker-compose.
+
+Placement Cell Assistant
+- Deployed on Google Cloud Run with Cloud SQL.
+- Used LangChain to orchestrate retrieval and generation steps.

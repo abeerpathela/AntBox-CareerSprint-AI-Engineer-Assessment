@@ -1,0 +1,23 @@
+AKASH NAIR
+akash.nair30@gmail.com | +91 99597 51002 | github.com/akashnai227 | Patna
+
+EDUCATION
+B.Tech ECE, Eastgate University (2024 - 2028)
+CGPA: 8.18 / 10
+
+SKILLS
+AWS, Spring Boot, Excel, Redis, pandas, Pydantic, LangChain, GCP, Node.js
+
+PROJECTS
+Placement Cell Dashboard
+- Built a Node.js and Express API for a placement cell.
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Used LangChain to orchestrate retrieval and generation steps.
+
+Farmers Market Platform
+- Built a Spring Boot service with JWT auth for a farmers market.
+- Deployed on AWS (EC2 and S3) with environment-based config.
+- Deployed on Google Cloud Run with Cloud SQL.
+
+Coaching Centre Tracker
+- Built an Excel model with pivot tables for a coaching centre.

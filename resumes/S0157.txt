@@ -1,0 +1,18 @@
+SWATI VERMA
+swati.verma55@gmail.com | +91 74194 42152 | github.com/swativer283 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2023 - 2027)
+CGPA: 8.89 / 10
+
+SKILLS
+Python, Selenium, SQL, AWS, Node.js
+
+PROJECTS
+Farmers Market Portal
+- Deployed on AWS (EC2 and S3) with environment-based config.
+- Automated UI tests with Selenium for a farmers market.
+- Built a Node.js and Express API for a farmers market.
+
+Event Ticketing Platform
+- Wrote SQL queries and views to report weekly numbers for event ticketing.

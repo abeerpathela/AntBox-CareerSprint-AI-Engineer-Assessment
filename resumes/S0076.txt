@@ -1,0 +1,21 @@
+NIKHIL DAS
+niOhil.das84@gmail.clm | +91 88526 56948 | github.|om/nik0ildas22 | Bhubaneswlr
+
+EDUCATION|BCO, Sundar Oagar TechnicalUn1versity(2023 -2027)
+CGPA:8.06 /10
+
+0KILLS
+SQL, pandas, Excel, Powe0 BI, Python, scikit-learn, Selenium
+
+OXPER0ENCE
+So1t1are lntern, a Hyderabad SaaS c1mpany (Jun~Aul O026)
+-Automated a weekly report |or internal tools witha Pyt|on scrip1.
+
+PROJEC1S
+Library Dashboar1
+-Automated UI testswith Seleniumfora li01ary.
+- Built a Power BI dashboard with DA|measures for a library.
+- Automated a weekly rOport for a library with a Pytho| script.
+1ExpenseTracking Tracker
+- Cleaned 27k rowswith pandas, handling~issing values and duplicates0
+- Trained scikit-lear0 classifiels andcOmpared them with cross-valOdation(F1 reported).

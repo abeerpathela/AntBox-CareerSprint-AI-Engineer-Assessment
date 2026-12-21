@@ -1,0 +1,28 @@
+ISHAAN BOSE
+ishaan.bose21@gmail.com | +91 85305 38650 | github.com/ishaanbos107 | Phagwara
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 8.88 / 10
+
+SKILLS
+TypeScript, Selenium, Twilio, Spring Boot, Django, SQL, LLM evals, Git
+
+EXPERIENCE
+Data Intern, a Bhubaneswar startup (Dec 2025-Feb 2026)
+- Developed a Django app with role-based access for internal tools.
+
+PROJECTS
+Expense Tracking Tracker
+- Wrote the client in TypeScript with typed API calls.
+- Developed a Django app with role-based access for expense tracking.
+- Sent SMS and WhatsApp notifications through Twilio.
+
+Campus Canteen Dashboard
+- Wrote SQL queries and views to report weekly numbers for a campus canteen.
+- Managed the code on GitHub with pull requests and reviews.
+- Created an eval set of 24 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+College Fest Assistant
+- Built a Spring Boot service with JWT auth for a college fest.
+- Automated UI tests with Selenium for a college fest.

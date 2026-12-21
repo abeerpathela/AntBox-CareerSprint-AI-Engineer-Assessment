@@ -1,0 +1,18 @@
+UDAY KUMAR
+uday.kumar35@gmail.com | +91 86801 20626 | github.com/udaykum713 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 7.64 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, FastAPI, Docker, TypeScript
+
+PROJECTS
+Ngo Food Drive Tracker
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Wrote the backend in FastAPI with background tasks for an NGO food drive.
+- Cleaned 23k rows with pandas, handling missing values and duplicates.
+
+Farmers Market Tracker
+- Wrote the client in TypeScript with typed API calls.

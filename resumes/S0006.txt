@@ -1,0 +1,18 @@
+SIMRAN JOSHI
+simran.joshi63@gmail.com | +91 86872 63585 | github.com/simranjos971 | Phagwara
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 9.2 / 10
+
+SKILLS
+Spring Boot, SQL, Redis, PostgreSQL, Power BI, FastAPI
+
+EXPERIENCE
+Software Intern, a Hyderabad SaaS company (Dec 2025-Feb 2026)
+- Built a Spring Boot service with JWT auth for internal tools.
+
+PROJECTS
+Ngo Food Drive Assistant
+- Built a Spring Boot service with JWT auth for an NGO food drive.
+- Wrote SQL queries and views to report weekly numbers for an NGO food drive.

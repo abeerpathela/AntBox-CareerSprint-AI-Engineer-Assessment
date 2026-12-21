@@ -1,0 +1,19 @@
+RITIKA BEHERA
+ritika.behera23@gmail.com | +91 81283 62223 | github.com/ritikabeh284 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.61 / 10
+
+SKILLS
+pandas, Excel, Power BI, Python, pytest, Flask
+
+PROJECTS
+Placement Cell Tracker
+- Automated a weekly report for a placement cell with a Python script.
+- Built a Power BI dashboard with DAX measures for a placement cell.
+- Served the model behind a Flask API for a placement cell.
+
+Bus Pass System Tracker
+- Wrote 33 pytest tests covering edge cases.
+- Built an Excel model with pivot tables for a bus pass system.

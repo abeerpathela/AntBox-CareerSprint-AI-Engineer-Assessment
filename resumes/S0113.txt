@@ -1,0 +1,19 @@
+KEERTHI AGARWAL
+keerthi.agarwal51@gmail.com | +91 70664 65855 | github.com/keerthiaga315 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2023 - 2027)
+CGPA: 7.36 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, Python, scikit-learn, React
+
+PROJECTS
+Local Clinic Portal
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Built a Power BI dashboard with DAX measures for a local clinic.
+- Built the React frontend with reusable components for a local clinic.
+
+Library Assistant
+- Wrote the data import and validation scripts in Python for a library.
+- Wrote SQL queries and views to report weekly numbers for a library.

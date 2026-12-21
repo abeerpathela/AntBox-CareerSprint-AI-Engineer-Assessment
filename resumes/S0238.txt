@@ -1,0 +1,23 @@
+ARJUN SINHA
+arjun.sinha95@gmail.com | +91 82984 29173 | github.com/arjunsin960 | Chandigarh
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.62 / 10
+
+SKILLS
+React, TypeScript, Node.js, PostgreSQL, Docker, scikit-learn, Twilio
+
+EXPERIENCE
+Data Intern, the university research lab (May-Jul 2026)
+- Built a Node.js and Express API for internal tools.
+
+PROJECTS
+Student Attendance Dashboard
+- Built a Node.js and Express API for student attendance.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Designed a PostgreSQL schema with 6 tables and indexes for student attendance.
+
+Campus Canteen Tracker
+- Sent SMS and WhatsApp notifications through Twilio.
+- Containerised the app with Docker and docker-compose.

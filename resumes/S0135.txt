@@ -1,0 +1,18 @@
+BHAVYA GILL
+bhavya.gill42@gmail.com | +91 82700 47534 | github.com/bhavyagil524 | Patna
+
+EDUCATION
+B.Tech ECE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.25 / 10
+
+SKILLS
+Python, LLM evals, pytest, pandas, Selenium, FastAPI, Spring Boot
+
+PROJECTS
+Expense Tracking Dashboard
+- Wrote 21 pytest tests covering edge cases.
+- Wrote the data import and validation scripts in Python for expense tracking.
+- Created an eval set of 14 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+Local Clinic Portal
+- Built a Spring Boot service with JWT auth for a local clinic.

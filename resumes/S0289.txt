@@ -1,0 +1,28 @@
+VARUN SAXENA
+varun.saxena53@gmail.com | +91 94862 77006 | github.com/varunsax604 | Hyderabad
+
+EDUCATION
+B.Tech CSE (AI and ML), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.56 / 10
+
+SKILLS
+FastAPI, SQL, Docker, pytest, Git, Redis, Django, Flask, scikit-learn
+
+EXPERIENCE
+Backend Intern, a Hyderabad SaaS company (Jun-Aug 2026)
+- Wrote 11 pytest tests covering edge cases.
+
+PROJECTS
+Local Clinic Platform
+- Managed the code on GitHub with pull requests and reviews.
+- Containerised the app with Docker and docker-compose.
+- Wrote 20 pytest tests covering edge cases.
+
+Library Portal
+- Developed a Django app with role-based access for a library.
+- Wrote the backend in FastAPI with background tasks for a library.
+- Wrote SQL queries and views to report weekly numbers for a library.
+
+Library Dashboard
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Served the model behind a Flask API for a library.

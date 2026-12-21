@@ -1,0 +1,24 @@
+HARPREET CHOPRA
+harpreet.chopra87@gmail.com | +91 88441 13330 | github.com/harpreetcho327 | Bengaluru
+
+EDUCATION
+B.Tech CSE (AI and ML), Eastgate University (2024 - 2028)
+CGPA: 8.93 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, Python, scikit-learn, AWS, RAG
+
+EXPERIENCE
+Backend Intern, a Pune fintech (Dec 2025-Feb 2026)
+- Cleaned 32k rows with pandas, handling missing values and duplicates.
+
+PROJECTS
+Placement Cell Assistant
+- Built a RAG pipeline over 24 documents with chunking and citation of sources.
+- Cleaned 39k rows with pandas, handling missing values and duplicates.
+- Built an Excel model with pivot tables for a placement cell.
+
+Library Platform
+- Wrote SQL queries and views to report weekly numbers for a library.
+- Automated a weekly report for a library with a Python script.
+- Deployed on AWS (EC2 and S3) with environment-based config.

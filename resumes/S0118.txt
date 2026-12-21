@@ -1,0 +1,20 @@
+POOJA VARMA
+pooja.varma62@gmail.com | +91 96344 82246 | github.com/poojavar92 | Delhi
+
+EDUCATION
+BCA, Eastgate University (2023 - 2027)
+CGPA: 7.86 / 10
+
+SKILLS
+FastAPI, PostgreSQL, SQL, Docker, Git, Redis, Flask, PyTorch, Selenium
+
+PROJECTS
+Expense Tracking Assistant
+- Wrote SQL queries and views to report weekly numbers for expense tracking.
+- Managed the code on GitHub with pull requests and reviews.
+- Wrote the backend in FastAPI with background tasks for expense tracking.
+
+Bus Pass System Platform
+- Served the model behind a Flask API for a bus pass system.
+- Containerised the app with Docker and docker-compose.
+- Designed a PostgreSQL schema with 24 tables and indexes for a bus pass system.

@@ -1,0 +1,25 @@
+SMRUTI YADAV
+smruti.yadav95@gmail.com | +91 72666 48802 | github.com/smrutiyad640 | Phagwara
+
+EDUCATION
+B.Tech ECE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.32 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, pytest, Git, Redis, Django, Flask, TypeScript, RAG
+
+PROJECTS
+Farmers Market Dashboard
+- Designed a PostgreSQL schema with 25 tables and indexes for a farmers market.
+- Wrote 27 pytest tests covering edge cases.
+- Managed the code on GitHub with pull requests and reviews.
+
+Library Tracker
+- Automated a weekly report for a library with a Python script.
+- Built a FastAPI service exposing 11 REST endpoints for a library.
+- Wrote the client in TypeScript with typed API calls.
+
+College Fest Assistant
+- Developed a Django app with role-based access for a college fest.
+- Added Redis caching and a job queue for slow requests.
+- Wrote SQL queries and views to report weekly numbers for a college fest.

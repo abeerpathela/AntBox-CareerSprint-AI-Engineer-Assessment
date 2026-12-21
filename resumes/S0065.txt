@@ -1,0 +1,23 @@
+POOJA TIWARI
+pooja.tiwari52@gmail.com | +91 76673 90712 | github.com/poojatiw750 | Cuttack
+
+EDUCATION
+BCA, Eastgate University (2024 - 2028)
+CGPA: 8.67 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, SQL, pytest
+
+PROJECTS
+Library Dashboard
+- Wrote SQL queries and views to report weekly numbers for a library.
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Built a RAG pipeline over 13 documents with chunking and citation of sources.
+
+Bus Pass System Tracker
+- Created an eval set of 20 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Wrote the backend in FastAPI with background tasks for a bus pass system.
+- Called the Gemini API to summarise a bus pass system records into structured notes.
+
+College Fest Dashboard
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.

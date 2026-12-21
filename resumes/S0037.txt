@@ -1,0 +1,18 @@
+ADITYA JAIN
+aditya.jain62@gmail.com | +91 86623 16397 | github.com/adityajai703 | Phagwara
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.56 / 10
+
+SKILLS
+Python, scikit-learn, PyTorch, FastAPI, Docker
+
+PROJECTS
+Campus Canteen Portal
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Containerised the app with Docker and docker-compose.
+- Wrote the backend in FastAPI with background tasks for a campus canteen.
+
+Farmers Market Dashboard
+- Automated a weekly report for a farmers market with a Python script.

@@ -1,0 +1,22 @@
+OM NAIR
+om.nair11@gmail.com | +91 89268 13426 | github.com/omnai195 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.91 / 10
+
+SKILLS
+React, Java, Power BI, PostgreSQL, Twilio, tool calling, GCP
+
+EXPERIENCE
+Research Intern, a Hyderabad SaaS company (May-Jul 2026)
+- Built a Power BI dashboard with DAX measures for internal tools.
+
+PROJECTS
+Campus Canteen Portal
+- Built the React frontend with reusable components for a campus canteen.
+- Designed a PostgreSQL schema with 31 tables and indexes for a campus canteen.
+- Built a Power BI dashboard with DAX measures for a campus canteen.
+
+College Fest Platform
+- Sent SMS and WhatsApp notifications through Twilio.

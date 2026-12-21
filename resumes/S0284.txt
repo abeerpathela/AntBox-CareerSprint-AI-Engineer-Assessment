@@ -1,0 +1,25 @@
+POOJA SHARMA
+pooja.sharma41@gmail.com | +91 94339 63560 | github.com/poojasha989 | Bengaluru
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.45 / 10
+
+SKILLS
+PostgreSQL, SQL, Docker, pytest, Git, Redis, Django, Flask, scikit-learn
+
+PROJECTS
+Event Ticketing Tracker
+- Wrote SQL queries and views to report weekly numbers for event ticketing.
+- Served the model behind a Flask API for event ticketing.
+- Wrote 18 pytest tests covering edge cases.
+
+Farmers Market Assistant
+- Added Redis caching and a job queue for slow requests.
+- Designed a PostgreSQL schema with 24 tables and indexes for a farmers market.
+- Managed the code on GitHub with pull requests and reviews.
+
+Bus Pass System Platform
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Developed a Django app with role-based access for a bus pass system.
+- Containerised the app with Docker and docker-compose.

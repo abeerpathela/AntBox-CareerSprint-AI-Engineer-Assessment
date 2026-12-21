@@ -1,0 +1,19 @@
+PALLAVI KRISHNAN
+pallavi.krishnan51@gmail.com | +91 82720 92395 | github.com/pallavikri588 | Pune
+
+EDUCATION
+BCA, Eastgate University (2023 - 2027)
+CGPA: 8.39 / 10
+
+SKILLS
+Java, Spring Boot, SQL, Docker, Redis, Git, PostgreSQL
+
+PROJECTS
+Small Retail Shop Assistant
+- Added Redis caching and a job queue for slow requests.
+- Built a Spring Boot service with JWT auth for a small retail shop.
+- Wrote SQL queries and views to report weekly numbers for a small retail shop.
+
+Student Attendance Tracker
+- Designed a PostgreSQL schema with 39 tables and indexes for student attendance.
+- Implemented the core module in Java with unit tests.

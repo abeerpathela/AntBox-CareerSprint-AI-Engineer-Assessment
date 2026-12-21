@@ -1,0 +1,27 @@
+IMRAN MISHRA
+imran.mishra63@gmail.com | +91 70494 24509 | github.com/imranmis325 | Bhubaneswar
+
+EDUCATION
+BCA, Riverside Institute of Technology (2024 - 2028)
+CGPA: 9.19 / 10
+
+SKILLS
+Java, Spring Boot, SQL, Docker, Redis, Git, PostgreSQL, AWS, FastAPI
+
+EXPERIENCE
+Backend Intern, a Pune fintech (Dec 2025-Feb 2026)
+- Implemented the core module in Java with unit tests.
+
+PROJECTS
+Coaching Centre Tracker
+- Containerised the app with Docker and docker-compose.
+- Wrote SQL queries and views to report weekly numbers for a coaching centre.
+- Implemented the core module in Java with unit tests.
+
+Library Platform
+- Built a Spring Boot service with JWT auth for a library.
+- Deployed on AWS (EC2 and S3) with environment-based config.
+- Designed a PostgreSQL schema with 38 tables and indexes for a library.
+
+Library Dashboard
+- Built a FastAPI service exposing 26 REST endpoints for a library.

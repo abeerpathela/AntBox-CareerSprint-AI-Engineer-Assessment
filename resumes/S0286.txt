@@ -1,0 +1,18 @@
+CHIRAG RAO
+chirag.rao56@gmail.com | +91 78933 57262 | github.com/chiragrao63 | Bengaluru
+
+EDUCATION
+BCA, Riverside Institute of Technology (2024 - 2028)
+CGPA: 9.7 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, pytest, Redis, Flask, scikit-learn, Power BI
+
+PROJECTS
+Small Retail Shop Assistant
+- Automated a weekly report for a small retail shop with a Python script.
+- Containerised the app with Docker and docker-compose.
+- Wrote 35 pytest tests covering edge cases.
+
+Ngo Food Drive Dashboard
+- Built a Power BI dashboard with DAX measures for an NGO food drive.

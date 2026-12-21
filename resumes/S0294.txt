@@ -1,0 +1,19 @@
+SANA PATNAIK
+sana.patnaik94@gmail.com | +91 83921 42908 | github.com/sanapat921 | Chandigarh
+
+EDUCATION
+BCA, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.71 / 10
+
+SKILLS
+Python, RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, Flask, Excel
+
+PROJECTS
+Library Assistant
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Served the model behind a Flask API for a library.
+- Built a RAG pipeline over 5 documents with chunking and citation of sources.
+
+Student Attendance Tracker
+- Used LangChain to orchestrate retrieval and generation steps.
+- Automated a weekly report for student attendance with a Python script.

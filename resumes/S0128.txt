@@ -1,0 +1,20 @@
+GURPREET SINHA
+gurpreet.sinha42@gmail.com | +91 78507 90176 | github.com/gurpreetsin790 | Bhubaneswar
+
+EDUCATION
+BCA, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.67 / 10
+
+SKILLS
+Java, Spring Boot, SQL, Docker, Redis, Git, PostgreSQL, PyTorch, pytest
+
+PROJECTS
+Library Portal
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Designed a PostgreSQL schema with 30 tables and indexes for a library.
+- Implemented the core module in Java with unit tests.
+
+Placement Cell Platform
+- Wrote 26 pytest tests covering edge cases.
+- Built a Spring Boot service with JWT auth for a placement cell.
+- Wrote SQL queries and views to report weekly numbers for a placement cell.

@@ -1,0 +1,15 @@
+TUSHAR CHAUHAN
+tushar.chauhan40@gmail.com | +91 77194 68780 | github.com/tusharcha807 | Hyderabad
+
+EDUCATION
+B.Tech CSE (AI and ML), Eastgate University (2024 - 2028)
+CGPA: 6.86 / 10
+
+SKILLS
+SQL, pandas, Power BI, scikit-learn, Twilio, Excel
+
+PROJECTS
+Small Retail Shop Platform
+- Sent SMS and WhatsApp notifications through Twilio.
+- Built an Excel model with pivot tables for a small retail shop.
+- Cleaned 3k rows with pandas, handling missing values and duplicates.

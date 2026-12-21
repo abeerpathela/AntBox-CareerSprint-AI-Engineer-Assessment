@@ -1,0 +1,19 @@
+SAI GILL
+sai.gill68@gmail.com | +91 88572 49921 | github.com/saigil440 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Eastgate University (2023 - 2027)
+CGPA: 7.91 / 10
+
+SKILLS
+SQL, Excel, Python, scikit-learn, PyTorch
+
+EXPERIENCE
+Data Intern, a Bhubaneswar startup (Jun-Aug 2026)
+- Built an Excel model with pivot tables for internal tools.
+
+PROJECTS
+Local Clinic Dashboard
+- Wrote the data import and validation scripts in Python for a local clinic.
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Built an Excel model with pivot tables for a local clinic.

@@ -1,0 +1,23 @@
+DIYA NAIDU
+diya.naidu98@gmail.com | +91 84412 87409 | github.com/diyanai941 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.08 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, pytest, Git, Redis, Django, Flask, Power BI
+
+EXPERIENCE
+Data Intern, the university research lab (May-Jul 2026)
+- Wrote SQL queries and views to report weekly numbers for internal tools.
+
+PROJECTS
+Farmers Market Assistant
+- Built a FastAPI service exposing 6 REST endpoints for a farmers market.
+- Managed the code on GitHub with pull requests and reviews.
+- Wrote the data import and validation scripts in Python for a farmers market.
+
+Local Clinic Assistant
+- Wrote SQL queries and views to report weekly numbers for a local clinic.
+- Designed a PostgreSQL schema with 30 tables and indexes for a local clinic.

@@ -1,0 +1,18 @@
+ISHITA RATH
+ishita.rath44@gmail.com | +91 93706 57221 | github.com/ishitarat429 | Cuttack
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.7 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, Python, scikit-learn, Flask
+
+PROJECTS
+Campus Canteen Tracker
+- Wrote SQL queries and views to report weekly numbers for a campus canteen.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Served the model behind a Flask API for a campus canteen.
+
+Small Retail Shop Platform
+- Cleaned 27k rows with pandas, handling missing values and duplicates.

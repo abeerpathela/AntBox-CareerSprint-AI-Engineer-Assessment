@@ -1,0 +1,20 @@
+PARTH DESAI
+parth.desai4@gmail.com | +91 73505 96837 | github.com/parthdes710 | Kolkata
+
+EDUCATION
+B.Tech ECE, Sundar Nagar Technical University (2023 - 2027)
+CGPA: 8.16 / 10
+
+SKILLS
+Java, Spring Boot, Docker, Redis, Git, PostgreSQL, LLM APIs (Gemini/OpenAI)
+
+PROJECTS
+Expense Tracking Assistant
+- Built a Spring Boot service with JWT auth for expense tracking.
+- Designed a PostgreSQL schema with 30 tables and indexes for expense tracking.
+- Managed the code on GitHub with pull requests and reviews.
+
+Campus Canteen Dashboard
+- Implemented the core module in Java with unit tests.
+- Containerised the app with Docker and docker-compose.
+- Added Redis caching and a job queue for slow requests.

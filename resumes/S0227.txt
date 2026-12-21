@@ -1,0 +1,14 @@
+UDAY PATEL
+uday.patel49@gmail.com | +91 98352 45684 | github.com/udaypat132 | Chandigarh
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.13 / 10
+
+SKILLS
+SQL, Excel, Power BI, Python, LangChain, Git
+
+PROJECTS
+College Fest Portal
+- Wrote the data import and validation scripts in Python for a college fest.
+- Built an Excel model with pivot tables for a college fest.

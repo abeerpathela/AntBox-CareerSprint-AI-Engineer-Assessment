@@ -1,0 +1,25 @@
+MOHIT BOSE
+mohit.bose73@gmail.com | +91 92198 88602 | github.com/mohitbos181 | Cuttack
+
+EDUCATION
+B.Tech CSE, Sundar Nagar Technical University (2023 - 2027)
+CGPA: 9.9 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, Git, Redis, Django, Flask, Excel
+
+PROJECTS
+College Fest Tracker
+- Served the model behind a Flask API for a college fest.
+- Wrote SQL queries and views to report weekly numbers for a college fest.
+- Managed the code on GitHub with pull requests and reviews.
+
+Campus Canteen Platform
+- Designed a PostgreSQL schema with 6 tables and indexes for a campus canteen.
+- Added Redis caching and a job queue for slow requests.
+- Developed a Django app with role-based access for a campus canteen.
+
+Farmers Market Tracker
+- Containerised the app with Docker and docker-compose.
+- Built a FastAPI service exposing 33 REST endpoints for a farmers market.
+- Built an Excel model with pivot tables for a farmers market.

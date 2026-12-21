@@ -1,0 +1,20 @@
+SMRUTI TIWARI
+harsh.iyer52@gmail.com | +91 84613 12876 | github.com/harshiye310 | Patna
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.39 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, SQL, Flask, pandas
+
+PROJECTS
+Campus Canteen Portal
+- Cleaned 3k rows with pandas, handling missing values and duplicates.
+- Served the model behind a Flask API for a campus canteen.
+- Called the Gemini API to summarise a campus canteen records into structured notes.
+
+Placement Cell Dashboard
+- Used LangChain to orchestrate retrieval and generation steps.
+- Wrote SQL queries and views to report weekly numbers for a placement cell.
+- Wrote the data import and validation scripts in Python for a placement cell.

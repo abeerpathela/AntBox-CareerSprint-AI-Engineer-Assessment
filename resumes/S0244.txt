@@ -1,0 +1,24 @@
+IMRAN NAIR
+imran.nair15@gmail.com | +91 70867 82355 | github.com/imrannai111 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2023 - 2027)
+CGPA: 9.03 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, pytest, Git, Redis, Django, Flask, Power BI, tool calling
+
+PROJECTS
+Event Ticketing Portal
+- Added Redis caching and a job queue for slow requests.
+- Managed the code on GitHub with pull requests and reviews.
+- Designed a PostgreSQL schema with 37 tables and indexes for event ticketing.
+
+Placement Cell Portal
+- Wrote the backend in FastAPI with background tasks for a placement cell.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Developed a Django app with role-based access for a placement cell.
+
+Farmers Market Portal
+- Wrote SQL queries and views to report weekly numbers for a farmers market.
+- Containerised the app with Docker and docker-compose.

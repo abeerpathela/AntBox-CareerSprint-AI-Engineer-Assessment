@@ -1,0 +1,20 @@
+VIHAAN PILLAI
+vihaan.pillai81@gmail.com | +91 91399 92613 | github.com/vihaanpil459 | Kolkata
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.02 / 10
+
+SKILLS
+Python, PostgreSQL, SQL, Docker, pytest, Git, Redis, Flask, scikit-learn
+
+PROJECTS
+Placement Cell Portal
+- Wrote 13 pytest tests covering edge cases.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Added Redis caching and a job queue for slow requests.
+
+Student Attendance Dashboard
+- Served the model behind a Flask API for student attendance.
+- Wrote SQL queries and views to report weekly numbers for student attendance.
+- Containerised the app with Docker and docker-compose.

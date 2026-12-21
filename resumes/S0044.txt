@@ -1,0 +1,19 @@
+RIYA RAO
+riya.rao9@gmail.com | +91 76664 91227 | github.com/riyarao465 | Kolkata
+
+EDUCATION
+BCA, Eastgate University (2024 - 2028)
+CGPA: 8.81 / 10
+
+SKILLS
+Git, LLM APIs (Gemini/OpenAI), Flask, LangChain, pandas, RAG, scikit-learn, Power BI
+
+PROJECTS
+College Fest Platform
+- Used LangChain to orchestrate retrieval and generation steps.
+- Built a Power BI dashboard with DAX measures for a college fest.
+- Called the Gemini API to summarise a college fest records into structured notes.
+
+Small Retail Shop Tracker
+- Managed the code on GitHub with pull requests and reviews.
+- Cleaned 33k rows with pandas, handling missing values and duplicates.

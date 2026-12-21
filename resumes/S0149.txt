@@ -1,0 +1,23 @@
+IMRAN IYER
+imran.iyer5@gmail.com | +91 75938 23450 | github.com/imraniye578 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Eastgate University (2024 - 2028)
+CGPA: 7.76 / 10
+
+SKILLS
+Redis, LLM evals, scikit-learn, LLM APIs (Gemini/OpenAI), React, Docker, Django, tool calling, pytest
+
+EXPERIENCE
+Software Intern, the university research lab (Jun-Aug 2026)
+- Added Redis caching and a job queue for slow requests.
+
+PROJECTS
+Ngo Food Drive Assistant
+- Built the React frontend with reusable components for an NGO food drive.
+- Added Redis caching and a job queue for slow requests.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+Coaching Centre Portal
+- Containerised the app with Docker and docker-compose.
+- Developed a Django app with role-based access for a coaching centre.

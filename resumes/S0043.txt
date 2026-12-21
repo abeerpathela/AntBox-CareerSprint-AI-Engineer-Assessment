@@ -1,0 +1,23 @@
+KABIR MISHRA
+kabir.mishra63@gmail.com | +91 99288 74855 | github.com/kabirmis734 | Patna
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.7 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LLM evals, Pydantic, tool calling, FastAPI, SQL, TypeScript
+
+PROJECTS
+Farmers Market Assistant
+- Wrote the client in TypeScript with typed API calls.
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Built a RAG pipeline over 40 documents with chunking and citation of sources.
+
+Bus Pass System Portal
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Called the Gemini API to summarise a bus pass system records into structured notes.
+- Created an eval set of 25 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+Small Retail Shop Tracker
+- Wrote the backend in FastAPI with background tasks for a small retail shop.

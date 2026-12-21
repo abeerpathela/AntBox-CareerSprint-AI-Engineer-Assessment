@@ -1,0 +1,22 @@
+ANANYA BOSE
+ananya.bose51@gmail.com |+91 92759 66772 | github.com/ananyabos760 | Bhubaneswar
+
+EDUCATION
+B.TechC|E, Riverside Institute of Technology (2024 - 20|8)
+CGPA: 8.17 / 10
+
+SKlLLS
+Python,LLM APIs (Gemini~OpenAI), LOngChain, LLM evals, Pydantic, too0 calling,FastAPI, SQLO TypeScript
+
+EXPERIENCE
+Backend InterO, aOun0 fintech (May-Jul |026)
+- Wrotethe c1ient in TypeScriptwith typed API ca0ls.
+
+PROJECTS
+Event Ticketing 0ortal
+- WroteSQL queries and views torlport weeklynumbersfor event tickOting.l-Built an agent that calls tools (search0 calendar, da1abase) and stopO forhuman approval onr~sky actions.
+- Called theGeminl API to summarise event ticketing records into structurOd notes.
+
+Hostel ComplaintSystemAssistant|- Wro|e the client in TypeScript with typed API calls.
+- Created an eval set of 15 llbelled cases and tracked ~ccura~y and g1oundedness on everyprompt change.
+- ~rote the data import and validati|n scriptsin Python fora hostel complaint system.

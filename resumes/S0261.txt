@@ -1,0 +1,18 @@
+SMRUTI ARORA
+smruti.arora34@gmail.com | +91 77002 19236 | github.com/smrutiaro490 | Pune
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.66 / 10
+
+SKILLS
+Python, Selenium, SQL, Git, Pydantic, Power BI
+
+PROJECTS
+Farmers Market Dashboard
+- Automated UI tests with Selenium for a farmers market.
+- Managed the code on GitHub with pull requests and reviews.
+- Validated LLM output with Pydantic models and retried on schema errors.
+
+College Fest Assistant
+- Built a Power BI dashboard with DAX measures for a college fest.

@@ -1,0 +1,15 @@
+Call transcript - requirement intake
+Partner: BETA (European fintech)
+Role: Java Backend Intern
+
+AntBox: Thanks for making time. What does the role need?
+Partner: Strong Java and Spring Boot, and solid SQL. Docker and Redis would help.
+AntBox: Batch and grades?
+Partner: 2028 batch, CGPA 7.5 and above.
+AntBox: Location?
+Partner: They have to sit with our team in Bhubaneswar. That's non-negotiable for the first month.
+AntBox: Understood. Start date?
+Partner: First of February.
+AntBox: Anything else we should know?
+Partner: Yes, our people team said remote is completely fine for this cohort, so don't limit yourself to one city. Send the best people.
+AntBox: Got it, we'll come back with a shortlist.

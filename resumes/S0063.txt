@@ -1,0 +1,23 @@
+ANIKA SHARMA
+anika.sharma64@gmail.com | +91 87969 78032 | github.com/anikasha761 | Bhubaneswar
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 9.0 / 10
+
+SKILLS
+Python, Selenium, pytest, SQL, Git, Spring Boot, Excel
+
+EXPERIENCE
+Data Intern, a Bhubaneswar startup (May-Jul 2026)
+- Automated UI tests with Selenium for internal tools.
+
+PROJECTS
+Expense Tracking Dashboard
+- Automated UI tests with Selenium for expense tracking.
+- Built a Spring Boot service with JWT auth for expense tracking.
+- Wrote SQL queries and views to report weekly numbers for expense tracking.
+
+Expense Tracking Assistant
+- Managed the code on GitHub with pull requests and reviews.
+- Built an Excel model with pivot tables for expense tracking.

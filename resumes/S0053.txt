@@ -1,0 +1,15 @@
+AYUSH RATH
+ayush.rath68@gmail.com | +91 83992 80004 | github.com/ayushrat749 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.84 / 10
+
+SKILLS
+SQL, pandas, Excel, Python, scikit-learn, RAG, Git
+
+PROJECTS
+Bus Pass System Dashboard
+- Built an Excel model with pivot tables for a bus pass system.
+- Wrote SQL queries and views to report weekly numbers for a bus pass system.
+- Built a RAG pipeline over 24 documents with chunking and citation of sources.

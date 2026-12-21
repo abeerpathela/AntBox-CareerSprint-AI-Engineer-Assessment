@@ -1,0 +1,22 @@
+NIKHIL KHAN
+nikhil.khan19@gmail.com | +91 78734 40874 | github.com/nikhilkha116 | Hyderabad
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.62 / 10
+
+SKILLS
+React, TypeScript, Node.js, PostgreSQL, Docker, Git, Python, FastAPI
+
+EXPERIENCE
+Software Intern, the university research lab (Jun-Aug 2026)
+- Built a FastAPI service exposing 5 REST endpoints for internal tools.
+
+PROJECTS
+Hostel Complaint System Platform
+- Wrote the backend in FastAPI with background tasks for a hostel complaint system.
+- Designed a PostgreSQL schema with 12 tables and indexes for a hostel complaint system.
+- Managed the code on GitHub with pull requests and reviews.
+
+College Fest Tracker
+- Built the React frontend with reusable components for a college fest.

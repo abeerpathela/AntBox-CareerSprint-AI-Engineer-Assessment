@@ -1,0 +1,27 @@
+RIYA BANSAL
+riya.bansal49@gmail.com | +91 93967 16962 | github.com/riyaban879 | Patna
+
+EDUCATION
+B.Tech CSE, Eastgate University (2024 - 2028)
+CGPA: 8.01 / 10
+
+SKILLS
+Python, PostgreSQL, Docker, Git, Django, Flask, LLM evals, Selenium
+
+EXPERIENCE
+Research Intern, the university research lab (Dec 2025-Feb 2026)
+- Served the model behind a Flask API for internal tools.
+
+PROJECTS
+Farmers Market Assistant
+- Designed a PostgreSQL schema with 29 tables and indexes for a farmers market.
+- Managed the code on GitHub with pull requests and reviews.
+- Containerised the app with Docker and docker-compose.
+
+Library Portal
+- Created an eval set of 26 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Automated a weekly report for a library with a Python script.
+- Developed a Django app with role-based access for a library.
+
+Local Clinic Tracker
+- Served the model behind a Flask API for a local clinic.

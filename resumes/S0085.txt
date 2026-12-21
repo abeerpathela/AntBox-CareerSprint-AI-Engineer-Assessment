@@ -1,0 +1,18 @@
+AYESHA DASH
+ayesha.dash71@gmail.com | +91 82360 94320 | github.com/ayeshadas806 | Bhubaneswar
+
+EDUCATION
+BCA, Eastgate University (2024 - 2028)
+CGPA: 8.56 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, Docker, pytest, Django, Flask, Twilio
+
+PROJECTS
+Event Ticketing Portal
+- Served the model behind a Flask API for event ticketing.
+- Sent SMS and WhatsApp notifications through Twilio.
+- Built a FastAPI service exposing 11 REST endpoints for event ticketing.
+
+Event Ticketing Assistant
+- Designed a PostgreSQL schema with 5 tables and indexes for event ticketing.

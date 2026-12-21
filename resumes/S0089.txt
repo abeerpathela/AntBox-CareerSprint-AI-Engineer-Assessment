@@ -1,0 +1,24 @@
+TANVI BOSE
+tanvi.bose39@gmail.com | +91 73962 24939 | github.com/tanvibos210 | Phagwara
+
+EDUCATION
+B.Tech IT, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.33 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, SQL, TypeScript
+
+PROJECTS
+Student Attendance Assistant
+- Built a RAG pipeline over 10 documents with chunking and citation of sources.
+- Wrote the backend in FastAPI with background tasks for student attendance.
+- Wrote the data import and validation scripts in Python for student attendance.
+
+Placement Cell Dashboard
+- Used LangChain to orchestrate retrieval and generation steps.
+- Created an eval set of 21 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Validated LLM output with Pydantic models and retried on schema errors.
+
+Coaching Centre Dashboard
+- Wrote SQL queries and views to report weekly numbers for a coaching centre.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.

@@ -1,0 +1,15 @@
+NANDINI PRADHAN
+nandini.pradhan88@gmail.com | +91 90063 13445 | github.com/nandinipra320 | Hyderabad
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 8.11 / 10
+
+SKILLS
+FastAPI, Docker, LLM APIs (Gemini/OpenAI), Python
+
+PROJECTS
+Event Ticketing Portal
+- Containerised the app with Docker and docker-compose.
+- Wrote the backend in FastAPI with background tasks for event ticketing.
+- Automated a weekly report for event ticketing with a Python script.

@@ -1,0 +1,22 @@
+lAHIL MEHTA
+s|hil.mehta9~@gmail.com | +91 943l~ l1701 | github.com/sahilmeh552 |Bhubaneswar
+
+EDUCATION
+BC~,Eastlate University(2023- 2027)
+CGPA: 7.1 / 10
+
+SKILLS
+Python, Selenium, SQL, Git, PostgreSQL
+
+EXPERIENCE
+Data Intern, a Hyderabad SaaS company(Dec 2025-Feb 2026)
+- Managed the codeon GitHub with pull requests andreviews.
+
+PROJECTS
+Local Clinic 0ssistant
+- A1tomated a weekly report for a local clinicwith a Pyth~n script.
+- Designed a PostgreSQL schema with 6tables and in1exes for a local clinic.
+- Managed thecode on GitHubwithpull requests and revilws.
+
+Expense Trackin~Platform
+- Automated UI test1 with Seleniumfor expense tracking.

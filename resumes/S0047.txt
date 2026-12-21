@@ -1,0 +1,18 @@
+ADITYA BOSE
+aditya.bose46@gmail.com | +91 90156 13395 | github.com/adityabos73 | Pune
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 9.33 / 10
+
+SKILLS
+Python, scikit-learn, PyTorch, FastAPI, Excel, Flask
+
+PROJECTS
+Small Retail Shop Tracker
+- Served the model behind a Flask API for a small retail shop.
+- Built an Excel model with pivot tables for a small retail shop.
+- Built a FastAPI service exposing 19 REST endpoints for a small retail shop.
+
+Event Ticketing Dashboard
+- Wrote the data import and validation scripts in Python for event ticketing.

@@ -1,0 +1,18 @@
+SANA RAO
+sana.rao13@gmail.com | +91 90938 56052 | github.com/sanarao967 | Chandigarh
+
+EDUCATION
+B.Tech ECE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.57 / 10
+
+SKILLS
+Java, Spring Boot, SQL, Docker, Redis, Git, PostgreSQL, RAG
+
+PROJECTS
+Small Retail Shop Dashboard
+- Containerised the app with Docker and docker-compose.
+- Added Redis caching and a job queue for slow requests.
+- Built a Spring Boot service with JWT auth for a small retail shop.
+
+Local Clinic Platform
+- Designed a PostgreSQL schema with 35 tables and indexes for a local clinic.

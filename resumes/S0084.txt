@@ -1,0 +1,19 @@
+NANDINI PRADHAN
+nandini.pradhan58@gmail.com | +91 72397 15988 | github.com/nandinipra685 | Delhi
+
+EDUCATION
+B.Tech CSE (AI and ML), Sundar Nagar Technical University (2023 - 2027)
+CGPA: 7.28 / 10
+
+SKILLS
+SQL, pandas, Excel, scikit-learn, FastAPI, LLM evals
+
+PROJECTS
+Bus Pass System Assistant
+- Cleaned 19k rows with pandas, handling missing values and duplicates.
+- Wrote SQL queries and views to report weekly numbers for a bus pass system.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+Expense Tracking Platform
+- Created an eval set of 33 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Built a FastAPI service exposing 3 REST endpoints for expense tracking.

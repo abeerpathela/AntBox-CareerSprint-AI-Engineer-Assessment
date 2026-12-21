@@ -1,0 +1,23 @@
+DEEPAK BHATT
+deepak.bhatt51@gmail.com | +91 80654 53357 | github.com/deepakbha968 | Phagwara
+
+EDUCATION
+BCA, Eastgate University (2023 - 2027)
+CGPA: 7.03 / 10
+
+SKILLS
+Python, pytest, SQL, Git, Django, Java
+
+EXPERIENCE
+Research Intern, a Pune fintech (Dec 2025-Feb 2026)
+- Wrote 13 pytest tests covering edge cases.
+
+PROJECTS
+Event Ticketing Assistant
+- Developed a Django app with role-based access for event ticketing.
+- Wrote SQL queries and views to report weekly numbers for event ticketing.
+- Managed the code on GitHub with pull requests and reviews.
+
+College Fest Dashboard
+- Wrote 38 pytest tests covering edge cases.
+- Implemented the core module in Java with unit tests.

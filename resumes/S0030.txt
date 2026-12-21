@@ -1,0 +1,18 @@
+PALLAVI DAS
+harpreet.varma84@gmail.com | +91 92270 15322 | github.com/harpreetvar965 | Hyderabad
+
+EDUCATION
+B.Tech CSE (AI and ML), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.32 / 10
+
+SKILLS
+Java, Spring Boot, SQL, Docker, Git, PostgreSQL, GCP, RAG
+
+PROJECTS
+Expense Tracking Dashboard
+- Built a RAG pipeline over 31 documents with chunking and citation of sources.
+- Wrote SQL queries and views to report weekly numbers for expense tracking.
+- Designed a PostgreSQL schema with 14 tables and indexes for expense tracking.
+
+Local Clinic Portal
+- Built a Spring Boot service with JWT auth for a local clinic.

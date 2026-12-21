@@ -1,0 +1,14 @@
+A|KIT BHATT
+ankit.bhatt91@gmail.com |+91 87964 10850| github.com/ankitbha709 | Kolkata
+
+EDUCATION
+BCA, Sundar Nagar Technica|University (2024 - 2028)
+CGPA: 7.35 /10
+
+SKILLS
+scikit-learn, PyTorch, FastAPI, Docker
+
+PROJECTS
+Small Retail Shop Assistant
+-Con1ainerised the aOpwith Docke0 and docker-0ompose.
+- Built aFastAPI service exposing 13 RES| endpoints forasmall retail shop.O- Trainld scikit-learn classifie1~ and compared them with cross-validation (F1 repor0ed).

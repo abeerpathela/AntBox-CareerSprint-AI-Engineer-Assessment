@@ -1,0 +1,19 @@
+ANKIT NAIDU
+ankit.naidu88@gmail.com | +91 97041 95063 | github.com/ankitnai609 | Kolkata
+
+EDUCATION
+B.Tech ECE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 9.17 / 10
+
+SKILLS
+Java, Spring Boot, Docker, Git, PostgreSQL, Pydantic
+
+PROJECTS
+Library Platform
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Implemented the core module in Java with unit tests.
+- Containerised the app with Docker and docker-compose.
+
+Ngo Food Drive Platform
+- Designed a PostgreSQL schema with 35 tables and indexes for an NGO food drive.
+- Managed the code on GitHub with pull requests and reviews.

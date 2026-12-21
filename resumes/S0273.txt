@@ -1,0 +1,18 @@
+KAVYA GUPTA
+kavya.gupta40@gmail.com | +91 75923 22218 | github.com/kavyagup690 | Cuttack
+
+EDUCATION
+BCA, Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.07 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, Python, Twilio, Pydantic
+
+PROJECTS
+Campus Canteen Dashboard
+- Sent SMS and WhatsApp notifications through Twilio.
+- Automated a weekly report for a campus canteen with a Python script.
+- Wrote SQL queries and views to report weekly numbers for a campus canteen.
+
+Placement Cell Assistant
+- Cleaned 38k rows with pandas, handling missing values and duplicates.

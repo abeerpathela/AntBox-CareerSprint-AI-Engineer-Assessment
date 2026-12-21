@@ -1,0 +1,18 @@
+JASPREET AGARWAL
+jaspreet.agarwal59@gmail.com | +91 89200 75541 | github.com/jaspreetaga216 | Cuttack
+
+EDUCATION
+B.Tech ECE, Eastgate University (2024 - 2028)
+CGPA: 8.02 / 10
+
+SKILLS
+pandas, Excel, Power BI, scikit-learn, React, Django
+
+PROJECTS
+College Fest Dashboard
+- Built a Power BI dashboard with DAX measures for a college fest.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Built an Excel model with pivot tables for a college fest.
+
+Hostel Complaint System Portal
+- Developed a Django app with role-based access for a hostel complaint system.

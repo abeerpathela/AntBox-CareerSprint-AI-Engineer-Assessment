@@ -1,0 +1,19 @@
+HARPREET GILL
+harpreet.gill32@gmail.com | +91 96399 49644 | github.com/harpreetgil686 | Bengaluru
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.92 / 10
+
+SKILLS
+Spring Boot, SQL, Redis, Git, PostgreSQL, Java, LangChain
+
+PROJECTS
+Small Retail Shop Tracker
+- Managed the code on GitHub with pull requests and reviews.
+- Wrote SQL queries and views to report weekly numbers for a small retail shop.
+- Added Redis caching and a job queue for slow requests.
+
+Ngo Food Drive Tracker
+- Implemented the core module in Java with unit tests.
+- Built a Spring Boot service with JWT auth for an NGO food drive.

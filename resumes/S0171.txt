@@ -1,0 +1,27 @@
+GAURAV GHOSH
+gaurav.ghosh47@gmail.com | +91 84973 90460 | github.com/gauravgho898 | Chandigarh
+
+EDUCATION
+B.Tech CSE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 9.11 / 10
+
+SKILLS
+Git, PostgreSQL, Node.js, Twilio, RAG, GCP, Excel, Python
+
+EXPERIENCE
+Backend Intern, a Hyderabad SaaS company (Jun-Aug 2026)
+- Built a RAG pipeline over 29 documents with chunking and citation of sources.
+
+PROJECTS
+Farmers Market Portal
+- Built an Excel model with pivot tables for a farmers market.
+- Sent SMS and WhatsApp notifications through Twilio.
+- Deployed on Google Cloud Run with Cloud SQL.
+
+Coaching Centre Tracker
+- Built a Node.js and Express API for a coaching centre.
+- Wrote the data import and validation scripts in Python for a coaching centre.
+- Built a RAG pipeline over 40 documents with chunking and citation of sources.
+
+Coaching Centre Tracker
+- Managed the code on GitHub with pull requests and reviews.

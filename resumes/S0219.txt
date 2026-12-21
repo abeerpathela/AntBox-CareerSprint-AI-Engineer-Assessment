@@ -1,0 +1,18 @@
+VIKRAM SINGH
+vikram.singh95@gmail.com | +91 75235 95747 | github.com/vikramsin221 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.53 / 10
+
+SKILLS
+Java, Spring Boot, Redis, Git, pytest, AWS
+
+PROJECTS
+Coaching Centre Platform
+- Deployed on AWS (EC2 and S3) with environment-based config.
+- Added Redis caching and a job queue for slow requests.
+- Managed the code on GitHub with pull requests and reviews.
+
+Hostel Complaint System Assistant
+- Wrote 17 pytest tests covering edge cases.

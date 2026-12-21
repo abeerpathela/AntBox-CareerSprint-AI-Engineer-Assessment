@@ -1,0 +1,15 @@
+KAVYA TIWARI
+kavya.tiwari49@gmail.com | +91 74466 76676 | github.com/kavyatiw510 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.15 / 10
+
+SKILLS
+Python, pandas, PyTorch, FastAPI, Docker, AWS
+
+PROJECTS
+Farmers Market Dashboard
+- Deployed on AWS (EC2 and S3) with environment-based config.
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Cleaned 19k rows with pandas, handling missing values and duplicates.

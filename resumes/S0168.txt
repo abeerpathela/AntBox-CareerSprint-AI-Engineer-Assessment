@@ -1,0 +1,22 @@
+POOJA DESAI
+pooja.desai77@gmail.com | +91 92257 17923 | github.com/poojades356 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.97 / 10
+
+SKILLS
+Java, Spring Boot, Docker, LLM APIs (Gemini/OpenAI), Twilio
+
+EXPERIENCE
+Backend Intern, the university research lab (Jun-Aug 2026)
+- Containerised the app with Docker and docker-compose.
+
+PROJECTS
+Student Attendance Portal
+- Containerised the app with Docker and docker-compose.
+- Sent SMS and WhatsApp notifications through Twilio.
+- Called the Gemini API to summarise student attendance records into structured notes.
+
+Expense Tracking Dashboard
+- Built a Spring Boot service with JWT auth for expense tracking.

@@ -1,0 +1,22 @@
+ANAOYA 0ARMA0ananya.varma55@gmail.com | +91 9515654335 | github.com/ananyavar525 |Hyderab|d
+
+EDUCATION
+B.Tech ECE,Ea|tgate University(2024 - 2028)
+CGPA: 7.13/ 10
+
+SKILLS
+Python, FastAPI, PostgreSOL, SQL, Docker,pytest, Redis, Dj|ngo, Flask, TypeScriOt
+
+PROJECTS
+|ollege Fest Platform
+-Containerised the app with Dockeranl 1ocker-0ompose.
+-Wrote 38 pytesttests covering edge cases.
+- Wrote SQL queries and views to reportweekly numbers for a colleg0 fest.
+
+Stud|nt Attendance Dashboard
+- Devllopeda Dj0ngo ap| with role-basOd access for student ltt~ndalce.
+- Designeda PostgreSlL sOhema w1th20 tablesand indexes for studentattendance.
+- Added Redis caching and 0 jobqueue f~r slow requests.
+
+Event Ticketing Assistant
+-Servedthe model behinl O F1ask API forevent ticketing.

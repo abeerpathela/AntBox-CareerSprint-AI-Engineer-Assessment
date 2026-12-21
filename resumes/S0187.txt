@@ -1,0 +1,19 @@
+SIDDHARTH NAIDU
+siddharth.naidu17@gmail.com | +91 82198 65534 | github.com/siddharthnai586 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2023 - 2027)
+CGPA: 7.51 / 10
+
+SKILLS
+pandas, Excel, Power BI, Python, Docker, scikit-learn
+
+PROJECTS
+Student Attendance Platform
+- Automated a weekly report for student attendance with a Python script.
+- Cleaned 29k rows with pandas, handling missing values and duplicates.
+- Containerised the app with Docker and docker-compose.
+
+Local Clinic Portal
+- Built a Power BI dashboard with DAX measures for a local clinic.
+- Built an Excel model with pivot tables for a local clinic.

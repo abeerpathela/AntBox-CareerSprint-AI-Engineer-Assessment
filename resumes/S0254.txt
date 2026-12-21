@@ -1,0 +1,18 @@
+SAANVI GHOSH
+saanvi.ghosh5@gmail.com | +91 72103 28603 | github.com/saanvigho879 | Chandigarh
+
+EDUCATION
+B.Tech CSE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.42 / 10
+
+SKILLS
+Python, Selenium, pytest, SQL, Git, Node.js, FastAPI
+
+PROJECTS
+Placement Cell Tracker
+- Wrote the data import and validation scripts in Python for a placement cell.
+- Wrote SQL queries and views to report weekly numbers for a placement cell.
+- Managed the code on GitHub with pull requests and reviews.
+
+Bus Pass System Tracker
+- Built a FastAPI service exposing 28 REST endpoints for a bus pass system.

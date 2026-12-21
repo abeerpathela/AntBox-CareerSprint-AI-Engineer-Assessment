@@ -1,0 +1,23 @@
+ISHITA BANSAL
+ishita.bansal23@gmail.com | +91 88146 15195 | github.com/ishitaban440 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.64 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, FastAPI, Docker, Twilio, Django
+
+PROJECTS
+Placement Cell Tracker
+- Built a FastAPI service exposing 11 REST endpoints for a placement cell.
+- Cleaned 23k rows with pandas, handling missing values and duplicates.
+- Containerised the app with Docker and docker-compose.
+
+Event Ticketing Platform
+- Sent SMS and WhatsApp notifications through Twilio.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Fine-tuned a small PyTorch model and tracked validation loss.
+
+Coaching Centre Assistant
+- Wrote the data import and validation scripts in Python for a coaching centre.

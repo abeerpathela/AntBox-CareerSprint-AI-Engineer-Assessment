@@ -1,0 +1,23 @@
+JASPREET DASH
+jaspreet.dash99@gmail.com | +91 79133 56997 | github.com/jaspreetdas568 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.47 / 10
+
+SKILLS
+tool calling, LangChain, RAG, Flask, Node.js, pandas, Power BI, SQL
+
+EXPERIENCE
+Software Intern, the university research lab (May-Jul 2026)
+- Built a RAG pipeline over 5 documents with chunking and citation of sources.
+
+PROJECTS
+Ngo Food Drive Portal
+- Cleaned 22k rows with pandas, handling missing values and duplicates.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Built a Power BI dashboard with DAX measures for an NGO food drive.
+
+College Fest Tracker
+- Built a Node.js and Express API for a college fest.
+- Built a RAG pipeline over 13 documents with chunking and citation of sources.

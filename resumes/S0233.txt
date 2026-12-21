@@ -1,0 +1,19 @@
+AVNI JAIN
+avni.jain76@gmail.com | +91 99686 28635 | github.com/avnijai287 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 7.81 / 10
+
+SKILLS
+Python, RAG, LangChain, tool calling, FastAPI, SQL, Flask
+
+PROJECTS
+Local Clinic Tracker
+- Wrote SQL queries and views to report weekly numbers for a local clinic.
+- Built a RAG pipeline over 23 documents with chunking and citation of sources.
+- Wrote the backend in FastAPI with background tasks for a local clinic.
+
+College Fest Platform
+- Served the model behind a Flask API for a college fest.
+- Automated a weekly report for a college fest with a Python script.

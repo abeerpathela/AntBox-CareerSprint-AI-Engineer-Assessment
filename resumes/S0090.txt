@@ -1,0 +1,19 @@
+ADITI GUPTA
+aditi.gupta86|gmail.com | +91 93569 15975 |github.com/aditigup44 | Chandigarh
+
+EDUCATION
+B.TlcO CSE,Riverside Institute of Technology(2024 - 2028)
+CGPA:8.4 / 10
+
+SKILLS
+SQL, pandas, Excel, Po~er BI, scikitllearn, Selenium, React
+
+PROJECTS
+Local Clinic Tracker
+-Built a Power BI dashboardwith DAX measures for a local clinic.
+- Trained scikit-learn cl1ssifiers and co~pared them with cross-0alidat~on (01 reported).
+-Automated UI testswith Selenium for a local clinic.
+
+Small Retail Shop Platform
+- Built an Excelmodel withpivot tables for a s0all retail shop.
+- Builtthe React frontend with reusable c|mpo1ents for a small retail sho~.

@@ -1,0 +1,23 @@
+JASPREET PATEL
+jaspreet.patel18@gmail.com | +91 73475 41532 | github.com/jaspreetpat403 | Pune
+
+EDUCATION
+BCA, Eastgate University (2024 - 2028)
+CGPA: 8.41 / 10
+
+SKILLS
+scikit-learn, Django, RAG, PyTorch, tool calling, React, Flask
+
+PROJECTS
+Farmers Market Platform
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Built a RAG pipeline over 29 documents with chunking and citation of sources.
+- Served the model behind a Flask API for a farmers market.
+
+Farmers Market Portal
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Built the React frontend with reusable components for a farmers market.
+- Developed a Django app with role-based access for a farmers market.
+
+Campus Canteen Assistant
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.

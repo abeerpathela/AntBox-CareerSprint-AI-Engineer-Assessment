@@ -1,0 +1,23 @@
+TANYA YADAV
+sourav.kumar69@gmail.com | +91 73449 97172 | github.com/souravkum144 | Bengaluru
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2023 - 2027)
+CGPA: 8.49 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, SQL, TypeScript
+
+PROJECTS
+Library Portal
+- Called the Gemini API to summarise a library records into structured notes.
+- Wrote the client in TypeScript with typed API calls.
+- Validated LLM output with Pydantic models and retried on schema errors.
+
+Ngo Food Drive Tracker
+- Created an eval set of 34 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Used LangChain to orchestrate retrieval and generation steps.
+
+Event Ticketing Portal
+- Automated a weekly report for event ticketing with a Python script.

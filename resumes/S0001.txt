@@ -1,0 +1,15 @@
+ISHITA REDDY
+ishita.reddy89@gmail.com | +91 73704 29112 | github.com/ishitared119 | Patna
+
+EDUCATION
+B.Tech CSE (AI and ML), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.46 / 10
+
+SKILLS
+pandas, Excel, Power BI, scikit-learn, Spring Boot
+
+PROJECTS
+Expense Tracking Portal
+- Built a Spring Boot service with JWT auth for expense tracking.
+- Built a Power BI dashboard with DAX measures for expense tracking.
+- Built an Excel model with pivot tables for expense tracking.

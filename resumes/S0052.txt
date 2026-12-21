@@ -1,0 +1,20 @@
+SAKSHI GILL
+sakshi.gill14@gmail.com | +91 95006 96000 | github.com/sakshigil761 | Phagwara
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.6 / 10
+
+SKILLS
+Python, RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, SQL, pandas, Git
+
+PROJECTS
+Expense Tracking Tracker
+- Managed the code on GitHub with pull requests and reviews.
+- Built a RAG pipeline over 25 documents with chunking and citation of sources.
+- Created an eval set of 31 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+Placement Cell Assistant
+- Used LangChain to orchestrate retrieval and generation steps.
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Built a FastAPI service exposing 16 REST endpoints for a placement cell.

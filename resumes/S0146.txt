@@ -1,0 +1,28 @@
+ABHISHEK VARMA
+abhishek.varma14@gmail.com | +91 95711 98448 | github.com/abhishekvar99 | Bengaluru
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 6.95 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, tool calling, pandas, pytest
+
+EXPERIENCE
+Data Intern, a Bhubaneswar startup (Dec 2025-Feb 2026)
+- Wrote 37 pytest tests covering edge cases.
+
+PROJECTS
+Library Dashboard
+- Created an eval set of 24 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Wrote the data import and validation scripts in Python for a library.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+Coaching Centre Assistant
+- Cleaned 35k rows with pandas, handling missing values and duplicates.
+- Wrote 14 pytest tests covering edge cases.
+- Validated LLM output with Pydantic models and retried on schema errors.
+
+Student Attendance Dashboard
+- Used LangChain to orchestrate retrieval and generation steps.
+- Built a RAG pipeline over 5 documents with chunking and citation of sources.

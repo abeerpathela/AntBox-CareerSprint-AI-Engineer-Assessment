@@ -1,0 +1,20 @@
+VIKRAM BEHERA
+vikram.behera2@gmail.com | +91 74112 68238 | github.com/vikrambeh884 | Patna
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2023 - 2027)
+CGPA: 7.25 / 10
+
+SKILLS
+Python, Selenium, pytest, SQL, Git, Docker, Redis
+
+PROJECTS
+Hostel Complaint System Platform
+- Automated UI tests with Selenium for a hostel complaint system.
+- Wrote SQL queries and views to report weekly numbers for a hostel complaint system.
+- Automated a weekly report for a hostel complaint system with a Python script.
+
+Hostel Complaint System Dashboard
+- Containerised the app with Docker and docker-compose.
+- Wrote 32 pytest tests covering edge cases.
+- Managed the code on GitHub with pull requests and reviews.

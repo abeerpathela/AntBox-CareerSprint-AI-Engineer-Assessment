@@ -1,0 +1,25 @@
+ARJUN DASH
+pallavi.das40@gmail.com | +91 80488 42853 | github.com/pallavidas533 | Chandigarh
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.62 / 10
+
+SKILLS
+FastAPI, PostgreSQL, SQL, Docker, pytest, Git, Redis, Django, Flask, GCP, React
+
+PROJECTS
+Event Ticketing Tracker
+- Wrote SQL queries and views to report weekly numbers for event ticketing.
+- Added Redis caching and a job queue for slow requests.
+- Managed the code on GitHub with pull requests and reviews.
+
+Library Portal
+- Served the model behind a Flask API for a library.
+- Developed a Django app with role-based access for a library.
+- Built a FastAPI service exposing 31 REST endpoints for a library.
+
+Student Attendance Assistant
+- Wrote 32 pytest tests covering edge cases.
+- Containerised the app with Docker and docker-compose.
+- Deployed on Google Cloud Run with Cloud SQL.

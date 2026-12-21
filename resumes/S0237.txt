@@ -1,0 +1,23 @@
+ZOYA SAXENA
+zoya.saxena91@gmail.com | +91 74852 39023 | github.com/zoyasax239 | Phagwara
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.06 / 10
+
+SKILLS
+Pydantic, Flask, Twilio, PyTorch, Python, Git, GCP, LLM evals
+
+PROJECTS
+Hostel Complaint System Platform
+- Sent SMS and WhatsApp notifications through Twilio.
+- Deployed on Google Cloud Run with Cloud SQL.
+- Created an eval set of 16 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+Expense Tracking Portal
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Served the model behind a Flask API for expense tracking.
+- Automated a weekly report for expense tracking with a Python script.
+
+College Fest Dashboard
+- Validated LLM output with Pydantic models and retried on schema errors.

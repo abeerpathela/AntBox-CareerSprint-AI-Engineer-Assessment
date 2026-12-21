@@ -1,0 +1,23 @@
+UDAY VERMA
+uday.verma19@gmail.com | +91 72813 18975 | github.com/udayver913 | Kolkata
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.26 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LLM evals, Pydantic, tool calling, FastAPI, SQL, Spring Boot, pytest
+
+PROJECTS
+Placement Cell Tracker
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Built a Spring Boot service with JWT auth for a placement cell.
+- Built a RAG pipeline over 18 documents with chunking and citation of sources.
+
+Hostel Complaint System Dashboard
+- Built a FastAPI service exposing 18 REST endpoints for a hostel complaint system.
+- Wrote 22 pytest tests covering edge cases.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+Placement Cell Tracker
+- Wrote SQL queries and views to report weekly numbers for a placement cell.

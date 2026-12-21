@@ -1,0 +1,20 @@
+ANIRUDH VARMA
+anirudh.varma45@gmail.com | +91 90531 74848 | github.com/anirudhvar554 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.63 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, SQL, TypeScript, AWS
+
+PROJECTS
+Event Ticketing Portal
+- Deployed on AWS (EC2 and S3) with environment-based config.
+- Wrote the client in TypeScript with typed API calls.
+- Created an eval set of 23 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+Campus Canteen Dashboard
+- Built a RAG pipeline over 19 documents with chunking and citation of sources.
+- Called the Gemini API to summarise a campus canteen records into structured notes.
+- Validated LLM output with Pydantic models and retried on schema errors.

@@ -1,0 +1,18 @@
+SANA CHAUHAN
+sana.chauhan35@gmail.com | +91 84869 76117 | github.com/sanacha509 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2023 - 2027)
+CGPA: 7.76 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, FastAPI, AWS, Power BI
+
+PROJECTS
+Expense Tracking Assistant
+- Built a Power BI dashboard with DAX measures for expense tracking.
+- Built a FastAPI service exposing 36 REST endpoints for expense tracking.
+- Cleaned 21k rows with pandas, handling missing values and duplicates.
+
+Bus Pass System Dashboard
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).

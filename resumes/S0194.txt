@@ -1,0 +1,15 @@
+SNEHA SAHOO
+sneha.sahoo70@gmail.com | +91 84572 33766 | github.com/snehasah930 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Eastgate University (2024 - 2028)
+CGPA: 8.67 / 10
+
+SKILLS
+Python, scikit-learn, FastAPI, Docker, LLM APIs (Gemini/OpenAI)
+
+PROJECTS
+Student Attendance Portal
+- Called the Gemini API to summarise student attendance records into structured notes.
+- Automated a weekly report for student attendance with a Python script.
+- Built a FastAPI service exposing 10 REST endpoints for student attendance.

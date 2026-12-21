@@ -1,0 +1,18 @@
+ABHISHEK BHATT
+abhishek.bhatt96@gmail.com | +91 86219 23117 | github.com/abhishekbha619 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 8.21 / 10
+
+SKILLS
+Excel, Power BI, Python, GCP, Spring Boot
+
+EXPERIENCE
+Data Intern, a Hyderabad SaaS company (Jun-Aug 2026)
+- Automated a weekly report for internal tools with a Python script.
+
+PROJECTS
+Coaching Centre Assistant
+- Built a Spring Boot service with JWT auth for a coaching centre.
+- Automated a weekly report for a coaching centre with a Python script.

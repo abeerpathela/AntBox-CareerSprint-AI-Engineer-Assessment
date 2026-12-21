@@ -1,0 +1,24 @@
+AARAV CHAUHAN
+aarav.chauhan12@gmail.com | +91 78999 83321 | github.com/aaravcha615 | Bengaluru
+
+EDUCATION
+B.Tech CSE (AI and ML), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.56 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, pytest, Git, Redis, Flask, scikit-learn
+
+PROJECTS
+Bus Pass System Dashboard
+- Wrote 37 pytest tests covering edge cases.
+- Automated a weekly report for a bus pass system with a Python script.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+Expense Tracking Dashboard
+- Served the model behind a Flask API for expense tracking.
+- Added Redis caching and a job queue for slow requests.
+- Wrote SQL queries and views to report weekly numbers for expense tracking.
+
+Expense Tracking Platform
+- Containerised the app with Docker and docker-compose.
+- Designed a PostgreSQL schema with 18 tables and indexes for expense tracking.

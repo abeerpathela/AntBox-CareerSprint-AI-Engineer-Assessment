@@ -1,0 +1,19 @@
+PRANAV SINHA
+pranav.sinha41@gmail.com | +91 75797 37211 | github.com/pranavsin295 | Chandigarh
+
+EDUCATION
+B.Tech IT, Eastgate University (2024 - 2028)
+CGPA: 7.53 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, Git, Django, Flask, LLM APIs (Gemini/OpenAI)
+
+PROJECTS
+Event Ticketing Dashboard
+- Containerised the app with Docker and docker-compose.
+- Wrote the backend in FastAPI with background tasks for event ticketing.
+- Wrote SQL queries and views to report weekly numbers for event ticketing.
+
+Ngo Food Drive Tracker
+- Designed a PostgreSQL schema with 19 tables and indexes for an NGO food drive.
+- Automated a weekly report for an NGO food drive with a Python script.

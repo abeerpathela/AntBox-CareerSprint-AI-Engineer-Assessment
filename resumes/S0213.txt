@@ -1,0 +1,23 @@
+SANA ARORA
+sana.arora1@gmail.com | +91 92876 63338 | github.com/sanaaro215 | Patna
+
+EDUCATION
+B.Tech IT, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.85 / 10
+
+SKILLS
+SQL, pandas, Excel, Power BI, Python, PyTorch
+
+EXPERIENCE
+Software Intern, a Pune fintech (Dec 2025-Feb 2026)
+- Wrote SQL queries and views to report weekly numbers for internal tools.
+
+PROJECTS
+Bus Pass System Tracker
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Built an Excel model with pivot tables for a bus pass system.
+- Wrote the data import and validation scripts in Python for a bus pass system.
+
+College Fest Tracker
+- Built a Power BI dashboard with DAX measures for a college fest.
+- Wrote SQL queries and views to report weekly numbers for a college fest.

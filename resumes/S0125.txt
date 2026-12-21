@@ -1,0 +1,18 @@
+MANAV MALHOTRA
+manav.malhotra85@gmail.com | +91 83791 64560 | github.com/manavmal757 | Pune
+
+EDUCATION
+B.Tech CSE, Sundar Nagar Technical University (2023 - 2027)
+CGPA: 7.92 / 10
+
+SKILLS
+React, TypeScript, Node.js, PostgreSQL, Docker, LLM APIs (Gemini/OpenAI)
+
+PROJECTS
+Small Retail Shop Dashboard
+- Containerised the app with Docker and docker-compose.
+- Designed a PostgreSQL schema with 5 tables and indexes for a small retail shop.
+- Called the Gemini API to summarise a small retail shop records into structured notes.
+
+Coaching Centre Dashboard
+- Built a Node.js and Express API for a coaching centre.

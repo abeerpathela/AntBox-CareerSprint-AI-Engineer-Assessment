@@ -1,0 +1,22 @@
+DEBASISH KRISHNAN
+sana.arora1@gmail.com | +91 82234 20635 | github.com/sanaaro215 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.14 / 10
+
+SKILLS
+Java, Spring Boot, SQL, Git, PostgreSQL, RAG
+
+EXPERIENCE
+Data Intern, a Hyderabad SaaS company (May-Jul 2026)
+- Built a RAG pipeline over 8 documents with chunking and citation of sources.
+
+PROJECTS
+Coaching Centre Portal
+- Built a RAG pipeline over 39 documents with chunking and citation of sources.
+- Wrote SQL queries and views to report weekly numbers for a coaching centre.
+- Built a Spring Boot service with JWT auth for a coaching centre.
+
+Placement Cell Platform
+- Implemented the core module in Java with unit tests.

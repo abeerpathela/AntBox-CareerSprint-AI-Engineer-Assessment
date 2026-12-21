@@ -1,0 +1,14 @@
+PRANAV GHOSH
+pranav.ghosh1@gmail.com | +91 84708 85475 | github.com/pranavgho538 | Phagwara
+
+EDUCATION
+B.Tech CSE, Eastgate University (2024 - 2028)
+CGPA: 8.17 / 10
+
+SKILLS
+scikit-learn, pandas, PyTorch, FastAPI, Docker, Excel
+
+PROJECTS
+Bus Pass System Tracker
+- Containerised the app with Docker and docker-compose.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).

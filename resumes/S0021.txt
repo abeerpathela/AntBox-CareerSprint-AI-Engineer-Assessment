@@ -1,0 +1,18 @@
+AVNI CHAUHAN
+avni.chauhan56@gmail.com | +91 70906 94575 | github.com/avnicha390 | Phagwara
+
+EDUCATION
+B.Tech CSE (AI and ML), Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.82 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, pytest, Java
+
+PROJECTS
+Hostel Complaint System Assistant
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Implemented the core module in Java with unit tests.
+- Cleaned 5k rows with pandas, handling missing values and duplicates.
+
+Campus Canteen Platform
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).

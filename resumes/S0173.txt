@@ -1,0 +1,23 @@
+SIMRAN KAPOOR
+simran.kapoor94@gmail.com | +91 73223 17652 | github.com/simrankap381 | Bhubaneswar
+
+EDUCATION
+BCA, Riverside Institute of Technology (2023 - 2027)
+CGPA: 8.77 / 10
+
+SKILLS
+Docker, tool calling, Redis, TypeScript, Node.js, Excel, scikit-learn, AWS, FastAPI
+
+EXPERIENCE
+Software Intern, a Pune fintech (Dec 2025-Feb 2026)
+- Deployed on AWS (EC2 and S3) with environment-based config.
+
+PROJECTS
+College Fest Dashboard
+- Deployed on AWS (EC2 and S3) with environment-based config.
+- Added Redis caching and a job queue for slow requests.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+Hostel Complaint System Tracker
+- Built a FastAPI service exposing 15 REST endpoints for a hostel complaint system.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.

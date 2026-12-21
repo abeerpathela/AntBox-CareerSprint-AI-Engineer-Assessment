@@ -1,0 +1,15 @@
+GURPREET DASH
+gurpreet.dash92@gmail.com | +91 71033 57493 | github.com/gurpreetdas66 | Kolkata
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.59 / 10
+
+SKILLS
+scikit-learn, pandas, PyTorch, Docker, Python
+
+PROJECTS
+Ngo Food Drive Assistant
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Wrote the data import and validation scripts in Python for an NGO food drive.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).

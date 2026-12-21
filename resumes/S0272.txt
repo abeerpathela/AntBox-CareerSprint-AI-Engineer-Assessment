@@ -1,0 +1,25 @@
+AYESHA CHOPRA
+ayesha.chopra20@gmail.com | +91 87729 61589 | github.com/ayeshacho198 | Chandigarh
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2023 - 2027)
+CGPA: 8.16 / 10
+
+SKILLS
+Python, FastAPI, PostgreSQL, SQL, Docker, pytest, Git, Redis, Django, Selenium
+
+PROJECTS
+Ngo Food Drive Assistant
+- Wrote the backend in FastAPI with background tasks for an NGO food drive.
+- Wrote 32 pytest tests covering edge cases.
+- Added Redis caching and a job queue for slow requests.
+
+Hostel Complaint System Platform
+- Developed a Django app with role-based access for a hostel complaint system.
+- Wrote the data import and validation scripts in Python for a hostel complaint system.
+- Containerised the app with Docker and docker-compose.
+
+Campus Canteen Tracker
+- Managed the code on GitHub with pull requests and reviews.
+- Designed a PostgreSQL schema with 24 tables and indexes for a campus canteen.
+- Automated UI tests with Selenium for a campus canteen.

@@ -1,0 +1,18 @@
+SANA RAO
+sana.rao72@gmail.com | +91 88380 81248 | github.com/sanarao444 | Kolkata
+
+EDUCATION
+B.Tech CSE, Eastgate University (2024 - 2028)
+CGPA: 8.36 / 10
+
+SKILLS
+Python, Selenium, pytest, SQL, Pydantic, Java
+
+PROJECTS
+Campus Canteen Portal
+- Wrote 6 pytest tests covering edge cases.
+- Automated UI tests with Selenium for a campus canteen.
+- Wrote SQL queries and views to report weekly numbers for a campus canteen.
+
+Campus Canteen Assistant
+- Implemented the core module in Java with unit tests.

@@ -1,0 +1,24 @@
+SIMRAN MISHRA
+esha.arora7@gmail.com | +91 83288 95278 | github.com/eshaaro14 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.14 / 10
+
+SKILLS
+Java, Spring Boot, SQL, Redis, Git, PostgreSQL, scikit-learn, Python
+
+PROJECTS
+Local Clinic Dashboard
+- Wrote the data import and validation scripts in Python for a local clinic.
+- Implemented the core module in Java with unit tests.
+- Added Redis caching and a job queue for slow requests.
+
+Coaching Centre Tracker
+- Managed the code on GitHub with pull requests and reviews.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Wrote SQL queries and views to report weekly numbers for a coaching centre.
+
+Placement Cell Portal
+- Designed a PostgreSQL schema with 15 tables and indexes for a placement cell.
+- Built a Spring Boot service with JWT auth for a placement cell.

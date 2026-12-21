@@ -1,0 +1,19 @@
+ESHA DESAI
+esha.desai5@gmail.com | +91 90456 27789 | github.com/eshades839 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.61 / 10
+
+SKILLS
+Java, Spring Boot, Docker, Redis, Git, PostgreSQL, pytest
+
+PROJECTS
+Local Clinic Assistant
+- Implemented the core module in Java with unit tests.
+- Managed the code on GitHub with pull requests and reviews.
+- Added Redis caching and a job queue for slow requests.
+
+Small Retail Shop Portal
+- Wrote 30 pytest tests covering edge cases.
+- Designed a PostgreSQL schema with 35 tables and indexes for a small retail shop.

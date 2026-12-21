@@ -1,0 +1,18 @@
+MANSI YADAV
+mansi.yadav67@gmail.com | +91 76449 65361 | github.com/mansiyad35 | Kolkata
+
+EDUCATION
+B.Tech ECE, Sundar Nagar Technical University (2023 - 2027)
+CGPA: 9.53 / 10
+
+SKILLS
+React, TypeScript, PostgreSQL, Docker, Git, SQL, GCP
+
+PROJECTS
+Small Retail Shop Tracker
+- Containerised the app with Docker and docker-compose.
+- Built the React frontend with reusable components for a small retail shop.
+- Designed a PostgreSQL schema with 27 tables and indexes for a small retail shop.
+
+Hostel Complaint System Portal
+- Managed the code on GitHub with pull requests and reviews.

@@ -1,0 +1,19 @@
+SAANVI DAS
+saanvi.das42@gmail.com | +91 76480 71007 | github.com/saanvidas996 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.37 / 10
+
+SKILLS
+Java, SQL, Docker, Redis, Git, PostgreSQL, Django
+
+PROJECTS
+Ngo Food Drive Assistant
+- Implemented the core module in Java with unit tests.
+- Containerised the app with Docker and docker-compose.
+- Wrote SQL queries and views to report weekly numbers for an NGO food drive.
+
+Ngo Food Drive Portal
+- Managed the code on GitHub with pull requests and reviews.
+- Added Redis caching and a job queue for slow requests.

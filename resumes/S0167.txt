@@ -1,0 +1,19 @@
+BHAVYA MEHTA
+bhavya.mehta80@gmail.com | +91 70764 40179 | github.com/bhavyameh71 | Kolkata
+
+EDUCATION
+BCA, Eastgate University (2024 - 2028)
+CGPA: 8.09 / 10
+
+SKILLS
+GCP, Git, RAG, pandas, LLM APIs (Gemini/OpenAI), Power BI, Django, SQL
+
+PROJECTS
+Event Ticketing Portal
+- Managed the code on GitHub with pull requests and reviews.
+- Wrote SQL queries and views to report weekly numbers for event ticketing.
+- Called the Gemini API to summarise event ticketing records into structured notes.
+
+Expense Tracking Dashboard
+- Deployed on Google Cloud Run with Cloud SQL.
+- Built a Power BI dashboard with DAX measures for expense tracking.

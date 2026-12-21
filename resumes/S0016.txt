@@ -1,0 +1,18 @@
+CHIRAG PATNAIK
+chirag.patnaik84@gmail.com | +91 86662 57600 | github.com/chiragpat536 | Phagwara
+
+EDUCATION
+B.Tech CSE (AI and ML), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.9 / 10
+
+SKILLS
+Python, scikit-learn, pandas, FastAPI, Docker, tool calling
+
+PROJECTS
+Farmers Market Dashboard
+- Wrote the data import and validation scripts in Python for a farmers market.
+- Built a FastAPI service exposing 32 REST endpoints for a farmers market.
+- Containerised the app with Docker and docker-compose.
+
+Bus Pass System Dashboard
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).

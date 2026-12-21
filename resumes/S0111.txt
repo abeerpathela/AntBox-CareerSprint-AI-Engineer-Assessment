@@ -1,0 +1,14 @@
+SANA MEHTA
+vihaan.patel42@gmail.com | +91 85041 20478 | github.com/vihaanpat383 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE, Eastgate University (2023 - 2027)
+CGPA: 9.78 / 10
+
+SKILLS
+scikit-learn, pandas, PyTorch, FastAPI, Docker
+
+PROJECTS
+College Fest Assistant
+- Cleaned 26k rows with pandas, handling missing values and duplicates.
+- Containerised the app with Docker and docker-compose.

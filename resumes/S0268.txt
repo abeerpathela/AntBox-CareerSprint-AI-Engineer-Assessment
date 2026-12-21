@@ -1,0 +1,24 @@
+KAVYA RATH
+kavya.rath45@gmail.com | +91 89268 18457 | github.com/kavyarat893 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.9 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, Pydantic, tool calling, FastAPI, SQL, Node.js, pandas
+
+EXPERIENCE
+Data Intern, the university research lab (Dec 2025-Feb 2026)
+- Built a RAG pipeline over 39 documents with chunking and citation of sources.
+
+PROJECTS
+Coaching Centre Dashboard
+- Cleaned 21k rows with pandas, handling missing values and duplicates.
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Built a RAG pipeline over 33 documents with chunking and citation of sources.
+
+Campus Canteen Portal
+- Used LangChain to orchestrate retrieval and generation steps.
+- Automated a weekly report for a campus canteen with a Python script.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.

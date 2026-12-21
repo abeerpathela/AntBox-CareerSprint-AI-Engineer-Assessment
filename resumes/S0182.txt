@@ -1,0 +1,22 @@
+PALLAVI JOSHI
+pallavi.joshi94@gmail.com | +91 75160 38310 | github.com/pallavijos724 | Cuttack
+
+EDUCATION
+B.Tech ECE, Riverside Institute of Technology (2023 - 2027)
+CGPA: 8.35 / 10
+
+SKILLS
+Python, PostgreSQL, SQL, Docker, Git, Redis
+
+EXPERIENCE
+Data Intern, a Hyderabad SaaS company (Dec 2025-Feb 2026)
+- Automated a weekly report for internal tools with a Python script.
+
+PROJECTS
+Coaching Centre Portal
+- Added Redis caching and a job queue for slow requests.
+- Managed the code on GitHub with pull requests and reviews.
+- Designed a PostgreSQL schema with 10 tables and indexes for a coaching centre.
+
+Coaching Centre Platform
+- Automated a weekly report for a coaching centre with a Python script.

@@ -1,0 +1,23 @@
+SAMEER BEHERA
+ankit.nair78@gmail.com | +91 75563 88077 | github.com/ankitnai578 | Delhi
+
+EDUCATION
+B.Tech ECE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.89 / 10
+
+SKILLS
+Python, LangChain, LLM evals, Pydantic, tool calling, FastAPI, Flask, Java
+
+EXPERIENCE
+Software Intern, a Hyderabad SaaS company (May-Jul 2026)
+- Wrote the backend in FastAPI with background tasks for internal tools.
+
+PROJECTS
+Event Ticketing Assistant
+- Used LangChain to orchestrate retrieval and generation steps.
+- Created an eval set of 8 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+Farmers Market Tracker
+- Built a FastAPI service exposing 19 REST endpoints for a farmers market.
+- Served the model behind a Flask API for a farmers market.

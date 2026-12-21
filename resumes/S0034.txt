@@ -1,0 +1,24 @@
+KEERTHI JOSHI
+keerthi.joshi2@gmail.com | +91 78230 15170 | github.com/keerthijos761 | Chandigarh
+
+EDUCATION
+B.Tech CSE, Riverside Institute of Technology (2023 - 2027)
+CGPA: 7.97 / 10
+
+SKILLS
+LLM APIs (Gemini/OpenAI), RAG, LangChain, Pydantic, FastAPI, SQL, Redis, Selenium
+
+PROJECTS
+Bus Pass System Assistant
+- Built a FastAPI service exposing 25 REST endpoints for a bus pass system.
+- Called the Gemini API to summarise a bus pass system records into structured notes.
+- Used LangChain to orchestrate retrieval and generation steps.
+
+Library Assistant
+- Built a RAG pipeline over 38 documents with chunking and citation of sources.
+- Wrote SQL queries and views to report weekly numbers for a library.
+- Validated LLM output with Pydantic models and retried on schema errors.
+
+Bus Pass System Tracker
+- Automated UI tests with Selenium for a bus pass system.
+- Added Redis caching and a job queue for slow requests.

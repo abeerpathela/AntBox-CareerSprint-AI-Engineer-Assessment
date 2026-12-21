@@ -1,0 +1,19 @@
+MEERA CHOPRA
+meera.chopra91@gmail.com | +91 83090 99792 | github.com/meeracho548 | Pune
+
+EDUCATION
+B.Tech IT, Sundar Nagar Technical University (2023 - 2027)
+CGPA: 8.29 / 10
+
+SKILLS
+FastAPI, PostgreSQL, SQL, Docker, pytest, Git, Redis, Django, Flask, React
+
+PROJECTS
+Expense Tracking Dashboard
+- Designed a PostgreSQL schema with 19 tables and indexes for expense tracking.
+- Added Redis caching and a job queue for slow requests.
+- Wrote 40 pytest tests covering edge cases.
+
+Hostel Complaint System Dashboard
+- Developed a Django app with role-based access for a hostel complaint system.
+- Containerised the app with Docker and docker-compose.

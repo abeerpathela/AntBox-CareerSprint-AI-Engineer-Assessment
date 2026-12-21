@@ -1,0 +1,24 @@
+SAANVI MEHTA
+saanvi.mehta18@gmail.com | +91 84323 33092 | github.com/saanvimeh177 | Patna
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.99 / 10
+
+SKILLS
+PyTorch, pandas, Spring Boot, React, LangChain, TypeScript, Django, Redis, GCP
+
+EXPERIENCE
+Software Intern, a Pune fintech (Jun-Aug 2026)
+- Fine-tuned a small PyTorch model and tracked validation loss.
+
+PROJECTS
+Expense Tracking Dashboard
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Built the React frontend with reusable components for expense tracking.
+- Cleaned 32k rows with pandas, handling missing values and duplicates.
+
+Event Ticketing Dashboard
+- Built a Spring Boot service with JWT auth for event ticketing.
+- Developed a Django app with role-based access for event ticketing.
+- Used LangChain to orchestrate retrieval and generation steps.

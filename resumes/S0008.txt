@@ -1,0 +1,24 @@
+ANIRUDH KAUR
+anirudh.kaur88@gmail.com | +91 87311 77886 | github.com/anirudhkau269 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Eastgate University (2024 - 2028)
+CGPA: 7.99 / 10
+
+SKILLS
+React, TypeScript, PostgreSQL, Docker, Git, Node.js, Pydantic
+
+EXPERIENCE
+Backend Intern, the university research lab (Dec 2025-Feb 2026)
+- Wrote the client in TypeScript with typed API calls.
+
+PROJECTS
+Event Ticketing Dashboard
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Containerised the app with Docker and docker-compose.
+- Designed a PostgreSQL schema with 29 tables and indexes for event ticketing.
+
+Local Clinic Dashboard
+- Wrote the client in TypeScript with typed API calls.
+- Managed the code on GitHub with pull requests and reviews.
+- Built the React frontend with reusable components for a local clinic.

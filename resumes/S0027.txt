@@ -1,0 +1,20 @@
+AYUSH KRISHNAN
+ayush.krishnan51@gmail.com | +91 85821 57977 | github.com/ayushkri386 | Cuttack
+
+EDUCATION
+B.Tech CSE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.99 / 10
+
+SKILLS
+SQL, Excel, Power BI, Python, scikit-learn, Twilio, LLM evals
+
+PROJECTS
+Farmers Market Assistant
+- Built an Excel model with pivot tables for a farmers market.
+- Sent SMS and WhatsApp notifications through Twilio.
+- Built a Power BI dashboard with DAX measures for a farmers market.
+
+Small Retail Shop Tracker
+- Created an eval set of 30 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Wrote SQL queries and views to report weekly numbers for a small retail shop.
+- Automated a weekly report for a small retail shop with a Python script.

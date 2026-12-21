@@ -1,0 +1,25 @@
+HARPREET MALHOTRA
+harpreet.malhotra10@gmail.com | +91 96042 19859 | github.com/harpreetmal220 | Chandigarh
+
+EDUCATION
+BCA, Eastgate University (2023 - 2027)
+CGPA: 8.48 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, tool calling, SQL, Docker, GCP
+
+PROJECTS
+Farmers Market Assistant
+- Used LangChain to orchestrate retrieval and generation steps.
+- Containerised the app with Docker and docker-compose.
+- Deployed on Google Cloud Run with Cloud SQL.
+
+Library Portal
+- Built a RAG pipeline over 10 documents with chunking and citation of sources.
+- Wrote the data import and validation scripts in Python for a library.
+- Called the Gemini API to summarise a library records into structured notes.
+
+Expense Tracking Assistant
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Wrote SQL queries and views to report weekly numbers for expense tracking.
+- Validated LLM output with Pydantic models and retried on schema errors.

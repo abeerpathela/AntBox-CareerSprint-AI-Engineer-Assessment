@@ -1,0 +1,19 @@
+NISHA JAIN
+nisha.jain48@gmail.com | +91 84775 70568 | github.com/nishajai211 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Eastgate University (2023 - 2027)
+CGPA: 7.85 / 10
+
+SKILLS
+LLM APIs (Gemini/OpenAI), LangChain, LLM evals, tool calling, FastAPI, SQL, pytest
+
+PROJECTS
+Campus Canteen Platform
+- Called the Gemini API to summarise a campus canteen records into structured notes.
+- Wrote SQL queries and views to report weekly numbers for a campus canteen.
+- Built a FastAPI service exposing 17 REST endpoints for a campus canteen.
+
+Local Clinic Tracker
+- Wrote 12 pytest tests covering edge cases.
+- Used LangChain to orchestrate retrieval and generation steps.

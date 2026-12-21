@@ -1,0 +1,23 @@
+NAINA DESAI
+naina.desai19@gmail.com | +91 96704 24607 | github.com/nainades572 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.9 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, SQL, Node.js
+
+PROJECTS
+Library Assistant
+- Used LangChain to orchestrate retrieval and generation steps.
+- Built a Node.js and Express API for a library.
+- Built a RAG pipeline over 19 documents with chunking and citation of sources.
+
+Expense Tracking Assistant
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Wrote the data import and validation scripts in Python for expense tracking.
+- Wrote SQL queries and views to report weekly numbers for expense tracking.
+
+Library Platform
+- Called the Gemini API to summarise a library records into structured notes.

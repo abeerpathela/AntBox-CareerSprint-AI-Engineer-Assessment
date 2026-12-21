@@ -1,0 +1,20 @@
+TUSHAR JAIN
+tushar.jain40@gmail.com | +91 77427 70522 | github.com/tusharjai203 | Cuttack
+
+EDUCATION
+B.Tech CSE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.71 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LLM evals, Pydantic, tool calling, SQL, React, Git
+
+PROJECTS
+Placement Cell Platform
+- Built a RAG pipeline over 19 documents with chunking and citation of sources.
+- Managed the code on GitHub with pull requests and reviews.
+- Automated a weekly report for a placement cell with a Python script.
+
+Expense Tracking Portal
+- Created an eval set of 8 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Built the React frontend with reusable components for expense tracking.
+- Validated LLM output with Pydantic models and retried on schema errors.

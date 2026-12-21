@@ -1,0 +1,18 @@
+MEERA BOSE
+meera.bose2@gmail.com | +91 91314 67279 | github.com/meerabos989 | Delhi
+
+EDUCATION
+BCA, Eastgate University (2023 - 2027)
+CGPA: 7.73 / 10
+
+SKILLS
+Python, Selenium, pytest, pandas, LLM evals
+
+PROJECTS
+Bus Pass System Tracker
+- Cleaned 25k rows with pandas, handling missing values and duplicates.
+- Created an eval set of 36 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Automated a weekly report for a bus pass system with a Python script.
+
+Event Ticketing Dashboard
+- Automated UI tests with Selenium for event ticketing.

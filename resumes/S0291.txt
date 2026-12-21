@@ -1,0 +1,19 @@
+GAURAV TIWARI
+gaurav.tiwari92@gmail.com | +91 84943 29692 | github.com/gauravtiw617 | Bhubaneswar
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 6.46 / 10
+
+SKILLS
+PostgreSQL, SQL, Docker, Django, Flask, React, Spring Boot
+
+PROJECTS
+Small Retail Shop Portal
+- Containerised the app with Docker and docker-compose.
+- Built the React frontend with reusable components for a small retail shop.
+- Served the model behind a Flask API for a small retail shop.
+
+Hostel Complaint System Platform
+- Developed a Django app with role-based access for a hostel complaint system.
+- Built a Spring Boot service with JWT auth for a hostel complaint system.

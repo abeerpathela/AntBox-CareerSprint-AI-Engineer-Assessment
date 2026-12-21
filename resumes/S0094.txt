@@ -1,0 +1,23 @@
+TANYA TIWARI
+tanya.tiwari48@gmail.com | +91 84487 87293 | github.com/tanyatiw457 | Chandigarh
+
+EDUCATION
+BCA, Eastgate University (2024 - 2028)
+CGPA: 8.08 / 10
+
+SKILLS
+LLM APIs (Gemini/OpenAI), RAG, Pydantic, tool calling, SQL, LangChain, Python
+
+EXPERIENCE
+Backend Intern, a Pune fintech (Dec 2025-Feb 2026)
+- Used LangChain to orchestrate retrieval and generation steps.
+
+PROJECTS
+College Fest Tracker
+- Built a RAG pipeline over 25 documents with chunking and citation of sources.
+- Wrote SQL queries and views to report weekly numbers for a college fest.
+- Validated LLM output with Pydantic models and retried on schema errors.
+
+Event Ticketing Portal
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Used LangChain to orchestrate retrieval and generation steps.

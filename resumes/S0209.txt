@@ -1,0 +1,24 @@
+TANYA BHATT
+tanya.bhatt43@gmail.com | +91 72893 19449 | github.com/tanyabha324 | Bengaluru
+
+EDUCATION
+B.Tech CSE (AI and ML), Eastgate University (2024 - 2028)
+CGPA: 7.96 / 10
+
+SKILLS
+SQL, pandas, Excel, Python, scikit-learn, LangChain, RAG
+
+EXPERIENCE
+Research Intern, the university research lab (Dec 2025-Feb 2026)
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+
+PROJECTS
+Small Retail Shop Dashboard
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Built an Excel model with pivot tables for a small retail shop.
+- Built a RAG pipeline over 15 documents with chunking and citation of sources.
+
+Student Attendance Tracker
+- Automated a weekly report for student attendance with a Python script.
+- Wrote SQL queries and views to report weekly numbers for student attendance.
+- Used LangChain to orchestrate retrieval and generation steps.

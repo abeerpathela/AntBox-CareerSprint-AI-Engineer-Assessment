@@ -1,0 +1,24 @@
+SMRUTI GUPTA
+pallavi.joshi94@gmail.com | +91 79317 21813 | github.com/pallavijos724 | Bengaluru
+
+EDUCATION
+B.Tech CSE (AI and ML), Eastgate University (2024 - 2028)
+CGPA: 7.77 / 10
+
+SKILLS
+pytest, Git, React, Spring Boot, Node.js, LLM evals, Pydantic, TypeScript
+
+EXPERIENCE
+Research Intern, a Hyderabad SaaS company (Jun-Aug 2026)
+- Built a Node.js and Express API for internal tools.
+
+PROJECTS
+Placement Cell Assistant
+- Wrote the client in TypeScript with typed API calls.
+- Built a Spring Boot service with JWT auth for a placement cell.
+- Built a Node.js and Express API for a placement cell.
+
+Student Attendance Dashboard
+- Managed the code on GitHub with pull requests and reviews.
+- Built the React frontend with reusable components for student attendance.
+- Wrote 33 pytest tests covering edge cases.

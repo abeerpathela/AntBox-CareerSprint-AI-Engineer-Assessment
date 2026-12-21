@@ -1,0 +1,23 @@
+SAI PATEL
+akash.nair30@gmail.com | +91 93010 36453 | github.com/akashnai227 | Kolkata
+
+EDUCATION
+BCA, Sundar Nagar Technical University (2023 - 2027)
+CGPA: 8.84 / 10
+
+SKILLS
+TypeScript, Node.js, PostgreSQL, Docker, Git, PyTorch, RAG
+
+EXPERIENCE
+Research Intern, the university research lab (Jun-Aug 2026)
+- Containerised the app with Docker and docker-compose.
+
+PROJECTS
+Student Attendance Assistant
+- Managed the code on GitHub with pull requests and reviews.
+- Designed a PostgreSQL schema with 17 tables and indexes for student attendance.
+- Containerised the app with Docker and docker-compose.
+
+Placement Cell Tracker
+- Built a Node.js and Express API for a placement cell.
+- Wrote the client in TypeScript with typed API calls.

@@ -1,0 +1,24 @@
+GAURAV VARMA
+gaurav.varma21@gmail.com | +91 73678 19769 | github.com/gauravvar815 | Patna
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2024 - 2028)
+CGPA: 7.76 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, FastAPI, SQL, AWS, Selenium
+
+EXPERIENCE
+Research Intern, a Pune fintech (Jun-Aug 2026)
+- Used LangChain to orchestrate retrieval and generation steps.
+
+PROJECTS
+Small Retail Shop Portal
+- Automated UI tests with Selenium for a small retail shop.
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Called the Gemini API to summarise a small retail shop records into structured notes.
+
+Local Clinic Portal
+- Used LangChain to orchestrate retrieval and generation steps.
+- Wrote the backend in FastAPI with background tasks for a local clinic.
+- Created an eval set of 21 labelled cases and tracked accuracy and groundedness on every prompt change.

@@ -1,0 +1,301 @@
+candidate_id,name,university,program,batch,cgpa,city,available_from,role_preferences,email
+S0001,Ishita Reddy,Sundar Nagar Technical University,B.Tech CSE (AI and ML),2028,7.86,Patna,2027-01-31,"ML Engineer, Backend",ishita.reddy89@gmail.com
+S0002,Ayesha Ghosh,Riverside Institute of Technology,BCA,2028,9.33,Pune,2027-01-01,"ML Engineer, Full Stack",ayesha.ghosh69@gmail.com
+S0003,Sneha Nair,Eastgate University,B.Tech CSE (Data Science),2028,8.38,Bengaluru,2027-01-01,"Java Backend, AI Engineer",sneha.nair85@gmail.com
+S0004,Ayush Agarwal,Eastgate University,BCA,2028,8.15,Cuttack,2027-01-01,"Java Backend, Full Stack",ayush.agarwal20@gmail.com
+S0005,Harpreet Mohanty,Riverside Institute of Technology,B.Tech CSE (AI and ML),2028,7.92,Bhubaneswar,2027-01-01,"Data Analyst, AI Engineer",harpreet.mohanty51@gmail.com
+S0006,Simran Joshi,Sundar Nagar Technical University,BCA,2028,9.2,Phagwara,2027-01-15,"AI Engineer, QA",simran.joshi63@gmail.com
+S0007,Ankit Singh,Sundar Nagar Technical University,B.Tech CSE,2028,8.65,Bengaluru,2027-01-08,"AI Engineer, Agent Ops",ankit.singh66@gmail.com
+S0008,Anirudh Kaur,Eastgate University,B.Tech ECE,2028,7.99,Bhubaneswar,2027-01-01,"Agent Ops, Full Stack",anirudh.kaur88@gmail.com
+S0009,Riya Rath,Eastgate University,B.Tech ECE,2027,9.9,Bhubaneswar,2027-01-15,"QA, ML Engineer",riya.rath26@gmail.com
+S0010,Ishaan Rao,Eastgate University,B.Tech CSE (AI and ML),2028,7.66,Kolkata,2027-01-01,"Backend, Data Analyst",ishaan.rao25@gmail.com
+S0011,Esha Varma,Eastgate University,B.Tech CSE,2028,8.5,Kolkata,2027-01-01,"Backend, Java Backend",esha.varma46@gmail.com
+S0012,Arjun Jain,Sundar Nagar Technical University,B.Tech CSE (Data Science),2028,8.23,Phagwara,2027-01-31,"Data Analyst, Backend",arjun.jain78@gmail.com
+S0013,Siddharth Sharma,Eastgate University,B.Tech ECE,2028,8.8,Chandigarh,2027-01-01,"QA, Java Backend",siddharth.sharma53@gmail.com
+S0014,Shreya Dash,Riverside Institute of Technology,B.Tech CSE (AI and ML),2028,7.15,Bhubaneswar,2027-01-01,"Full Stack, Data Analyst",shreya.dash64@gmail.com
+S0015,Vihaan Pillai,Riverside Institute of Technology,B.Tech IT,2028,8.02,Kolkata,2027-01-15,"AI Engineer, Java Backend",vihaan.pillai81@gmail.com
+S0016,Chirag Patnaik,Sundar Nagar Technical University,B.Tech CSE (AI and ML),2028,8.9,Phagwara,2027-01-01,"Backend, AI Engineer",chirag.patnaik84@gmail.com
+S0017,Pranav Chauhan,Eastgate University,B.Tech ECE,2028,7.81,Chandigarh,2027-01-15,"AI Engineer, Data Analyst",pranav.chauhan29@gmail.com
+S0018,Harsh Iyer,Riverside Institute of Technology,B.Tech ECE,2028,8.27,Cuttack,2027-01-01,"ML Engineer, Java Backend",harsh.iyer52@gmail.com
+S0019,Ananya Varma,Eastgate University,B.Tech ECE,2028,7.13,Hyderabad,2027-01-31,"AI Engineer, ML Engineer",ananya.varma55@gmail.com
+S0020,Manav Tiwari,Eastgate University,B.Tech CSE (Data Science),2028,8.77,Bhubaneswar,2027-01-01,"Data Analyst, Agent Ops",manav.tiwari19@gmail.com
+S0021,Avni Chauhan,Riverside Institute of Technology,B.Tech CSE (AI and ML),2028,7.82,Phagwara,2027-01-31,"QA, Java Backend",avni.chauhan56@gmail.com
+S0022,Mansi Pillai,Riverside Institute of Technology,B.Tech IT,2028,8.89,Bhubaneswar,2027-02-15,"Data Analyst, Backend",mansi.pillai12@gmail.com
+S0023,Anika Iyer,Eastgate University,B.Tech CSE (Data Science),2028,7.91,Bhubaneswar,2027-02-15,"Data Analyst, AI Engineer",anika.iyer92@gmail.com
+S0024,Sai Saxena,Riverside Institute of Technology,B.Tech IT,2027,8.09,Chandigarh,2027-01-08,"ML Engineer, QA",sai.saxena19@gmail.com
+S0025,Sana Rao,Sundar Nagar Technical University,B.Tech ECE,2028,7.57,Chandigarh,2027-01-31,"Data Analyst, Agent Ops",sana.rao13@gmail.com
+S0026,Vedika Yadav,Sundar Nagar Technical University,B.Tech IT,2028,8.67,Hyderabad,2027-01-31,"Java Backend, Full Stack",vedika.yadav93@gmail.com
+S0027,Ayush Krishnan,Riverside Institute of Technology,B.Tech CSE,2028,7.69,Cuttack,2027-02-15,"QA, Full Stack",ayush.krishnan51@gmail.com
+S0028,Ishita Gupta,Riverside Institute of Technology,B.Tech IT,2027,8.58,Cuttack,2027-01-01,"Agent Ops, Backend",ishita.gupta33@gmail.com
+S0029,Bhavya Sethi,Eastgate University,B.Tech CSE,2028,7.39,Bhubaneswar,2027-01-08,"Backend, ML Engineer",bhavya.sethi37@gmail.com
+S0030,Pallavi Das,Sundar Nagar Technical University,B.Tech CSE (AI and ML),2028,8.32,Hyderabad,2027-01-08,"Full Stack, Agent Ops",pallavi.das92@gmail.com
+S0031,Mohit Mehta,Riverside Institute of Technology,B.Tech CSE,2028,7.84,Cuttack,2027-01-31,"QA, Backend",mohit.mehta62@gmail.com
+S0032,Ritika Gill,Riverside Institute of Technology,BCA,2027,7.75,Pune,2027-01-08,"AI Engineer, Java Backend",ritika.gill11@gmail.com
+S0033,Sameer Pillai,Eastgate University,B.Tech CSE (Data Science),2028,8.31,Patna,2027-01-31,"Full Stack, Agent Ops",sameer.pillai18@gmail.com
+S0034,Keerthi Joshi,Riverside Institute of Technology,B.Tech CSE,2027,7.97,Chandigarh,2027-01-15,"Backend, QA",keerthi.joshi2@gmail.com
+S0035,Zoya Iyer,Eastgate University,B.Tech CSE (AI and ML),2028,7.34,Phagwara,2027-01-31,"ML Engineer, Full Stack",zoya.iyer43@gmail.com
+S0036,Vihaan Patel,Sundar Nagar Technical University,B.Tech CSE (Data Science),2027,8.33,Bhubaneswar,2027-01-01,"ML Engineer, QA",vihaan.patel42@gmail.com
+S0037,Aditya Jain,Sundar Nagar Technical University,B.Tech CSE (Data Science),2028,7.56,Phagwara,2027-01-08,"Full Stack, AI Engineer",aditya.jain62@gmail.com
+S0038,Aarav Chauhan,Sundar Nagar Technical University,B.Tech CSE (AI and ML),2028,8.56,Bengaluru,2027-02-15,"Backend, Data Analyst",aarav.chauhan12@gmail.com
+S0039,Harpreet Malhotra,Eastgate University,BCA,2027,8.48,Chandigarh,2027-01-01,"Full Stack, QA",harpreet.malhotra10@gmail.com
+S0040,Harpreet Nair,Riverside Institute of Technology,B.Tech CSE (AI and ML),2028,7.61,Bhubaneswar,2027-01-31,"AI Engineer, Backend",harpreet.nair25@gmail.com
+S0041,Aarav Behera,Sundar Nagar Technical University,B.Tech CSE (AI and ML),2028,8.8,Bhubaneswar,2027-01-01,"Data Analyst, Java Backend",aarav.behera18@gmail.com
+S0042,Esha Gupta,Eastgate University,B.Tech CSE (Data Science),2028,8.29,Bengaluru,2027-02-15,"Data Analyst, Backend",esha.gupta2@gmail.com
+S0043,Kabir Mishra,Sundar Nagar Technical University,BCA,2028,7.7,Patna,2027-01-31,"Agent Ops, ML Engineer",kabir.mishra63@gmail.com
+S0044,Riya Rao,Eastgate University,BCA,2028,8.81,Kolkata,2027-01-08,"Full Stack, Backend",riya.rao9@gmail.com
+S0045,Harsh Desai,Riverside Institute of Technology,B.Tech CSE (Data Science),2027,8.79,Bhubaneswar,2027-02-15,"ML Engineer, Java Backend",harsh.desai28@gmail.com
+S0046,Sakshi Mehta,Sundar Nagar Technical University,B.Tech ECE,2028,7.95,Delhi,2027-01-01,"AI Engineer, Agent Ops",sakshi.mehta76@gmail.com
+S0047,Aditya Bose,Eastgate University,B.Tech CSE (Data Science),2028,8.83,Pune,2027-01-01,"QA, Data Analyst",aditya.bose46@gmail.com
+S0048,Sana Das,Riverside Institute of Technology,B.Tech IT,2028,7.99,Patna,2027-02-15,"Java Backend, Agent Ops",sana.das42@gmail.com
+S0049,Akash Chauhan,Riverside Institute of Technology,B.Tech IT,2028,9.76,Bhubaneswar,2027-01-01,"AI Engineer, Agent Ops",akash.chauhan15@gmail.com
+S0050,Ayesha Krishnan,Sundar Nagar Technical University,B.Tech CSE (Data Science),2028,8.23,Bengaluru,2027-01-15,"ML Engineer, Agent Ops",ayesha.krishnan48@gmail.com
+S0051,Devansh Sahoo,Eastgate University,B.Tech ECE,2027,8.08,Bhubaneswar,2027-02-15,"Java Backend, QA",devansh.sahoo61@gmail.com
+S0052,Sakshi Gill,Riverside Institute of Technology,B.Tech IT,2028,7.6,Phagwara,2027-01-01,"Java Backend, Data Analyst",sakshi.gill14@gmail.com
+S0053,Ayush Rath,Riverside Institute of Technology,B.Tech CSE (Data Science),2028,8.84,Bhubaneswar,2027-01-01,"Full Stack, Agent Ops",ayush.rath68@gmail.com
+S0054,Nandini Bose,Sundar Nagar Technical University,BCA,2028,7.3,Patna,2027-01-01,"ML Engineer, Agent Ops",nandini.bose52@gmail.com
+S0055,Sourav Iyer,Riverside Institute of Technology,B.Tech CSE (Data Science),2028,8.72,Phagwara,2027-02-15,"Agent Ops, QA",sourav.iyer82@gmail.com
+S0056,Ishita Gupta,Eastgate University,B.Tech ECE,2028,8.47,Bhubaneswar,2027-01-31,"AI Engineer, Java Backend",ishita.gupta29@gmail.com
+S0057,Nandini Joshi,Sundar Nagar Technical University,B.Tech CSE (Data Science),2028,8.8,Bhubaneswar,2027-01-01,"QA, Full Stack",nandini.joshi57@gmail.com
+S0058,Saanvi Chauhan,Sundar Nagar Technical University,BCA,2028,7.78,Delhi,2027-01-01,"Backend, Data Analyst",saanvi.chauhan59@gmail.com
+S0059,Ayush Sinha,Riverside Institute of Technology,B.Tech IT,2028,8.64,Bengaluru,2027-01-01,"Data Analyst, Agent Ops",ayush.sinha62@gmail.com
+S0060,Pranav Ghosh,Sundar Nagar Technical University,B.Tech CSE,2028,8.42,Phagwara,2027-01-01,"Data Analyst, Java Backend",pranav.ghosh72@gmail.com
+S0061,Parth Desai,Sundar Nagar Technical University,B.Tech ECE,2027,8.16,Kolkata,2027-01-08,"Full Stack, Backend",parth.desai4@gmail.com
+S0062,Aditya Sethi,Sundar Nagar Technical University,B.Tech CSE,2028,8.41,Pune,2027-01-01,"Full Stack, Backend",aditya.sethi30@gmail.com
+S0063,Anika Sharma,Sundar Nagar Technical University,BCA,2028,9.0,Bhubaneswar,2027-01-08,"Data Analyst, Backend",anika.sharma64@gmail.com
+S0064,Tushar Jain,Riverside Institute of Technology,BCA,2028,8.19,Hyderabad,2027-01-08,"ML Engineer, Backend",tushar.jain49@gmail.com
+S0065,Pooja Tiwari,Eastgate University,BCA,2028,8.67,Cuttack,2027-02-15,"Agent Ops, Java Backend",pooja.tiwari52@gmail.com
+S0066,Ritika Tiwari,Sundar Nagar Technical University,B.Tech IT,2028,8.6,Cuttack,2027-01-01,"QA, Full Stack",ritika.tiwari20@gmail.com
+S0067,Meera Dash,Eastgate University,B.Tech IT,2027,7.69,Patna,2027-02-15,"QA, Java Backend",meera.dash74@gmail.com
+S0068,Jaspreet Dash,Sundar Nagar Technical University,B.Tech CSE,2028,7.47,Bhubaneswar,2027-01-15,"Full Stack, ML Engineer",jaspreet.dash99@gmail.com
+S0069,Nandini Patnaik,Sundar Nagar Technical University,BCA,2028,8.63,Bhubaneswar,2027-01-08,"QA, Data Analyst",nandini.patnaik48@gmail.com
+S0070,Venkat Bhatt,Eastgate University,B.Tech ECE,2028,8.27,Cuttack,2027-01-31,"Backend, ML Engineer",venkat.bhatt65@gmail.com
+S0071,Tanya Yadav,Riverside Institute of Technology,B.Tech IT,2027,8.49,Bengaluru,2027-02-15,"QA, Agent Ops",tanya.yadav50@gmail.com
+S0072,Debasish Kaur,Riverside Institute of Technology,BCA,2028,7.49,Bhubaneswar,2027-01-31,"Backend, Data Analyst",debasish.kaur99@gmail.com
+S0073,Debasish Bhatt,Riverside Institute of Technology,B.Tech CSE (Data Science),2028,6.9,Kolkata,2027-01-01,"ML Engineer, Agent Ops",debasish.bhatt41@gmail.com
+S0074,Sneha Varma,Eastgate University,B.Tech CSE,2028,7.74,Pune,2027-01-31,"Backend, AI Engineer",sneha.varma3@gmail.com
+S0075,Mansi Yadav,Sundar Nagar Technical University,B.Tech ECE,2027,8.73,Kolkata,2027-01-31,"Java Backend, Agent Ops",mansi.yadav67@gmail.com
+S0076,Nikhil Das,Sundar Nagar Technical University,BCA,2027,8.06,Bhubaneswar,2027-01-01,"Agent Ops, QA",nikhil.das84@gmail.com
+S0077,Keerthi Khan,Sundar Nagar Technical University,B.Tech ECE,2028,8.2,Bhubaneswar,2027-01-15,"Full Stack, AI Engineer",keerthi.khan70@gmail.com
+S0078,Pallavi Krishnan,Eastgate University,BCA,2027,8.39,Pune,2027-01-08,"Java Backend, Agent Ops",pallavi.krishnan51@gmail.com
+S0079,Venkat Ghosh,Sundar Nagar Technical University,B.Tech CSE,2028,7.8,Bhubaneswar,2027-01-31,"ML Engineer, AI Engineer",venkat.ghosh32@gmail.com
+S0080,Lakshmi Bhatt,Eastgate University,B.Tech CSE (Data Science),2028,8.13,Bengaluru,2027-01-08,"Full Stack, QA",lakshmi.bhatt32@gmail.com
+S0081,Lavanya Ghosh,Eastgate University,B.Tech IT,2028,8.96,Bengaluru,2027-01-31,"Backend, Agent Ops",lavanya.ghosh2@gmail.com
+S0082,Sameer Behera,Riverside Institute of Technology,B.Tech ECE,2028,7.89,Delhi,2027-01-15,"AI Engineer, Full Stack",sameer.behera98@gmail.com
+S0083,Ishita Bansal,Riverside Institute of Technology,B.Tech CSE (AI and ML),2028,8.64,Bhubaneswar,2027-01-01,"Agent Ops, Data Analyst",ishita.bansal23@gmail.com
+S0084,Nandini Pradhan,Sundar Nagar Technical University,B.Tech CSE (AI and ML),2027,7.28,Delhi,2027-01-01,"Full Stack, QA",nandini.pradhan58@gmail.com
+S0085,Ayesha Dash,Eastgate University,BCA,2028,7.96,Bhubaneswar,2027-01-31,"Backend, QA",ayesha.dash71@gmail.com
+S0086,Pranav Sinha,Eastgate University,B.Tech IT,2028,7.53,Chandigarh,2027-01-01,"Full Stack, Data Analyst",pranav.sinha41@gmail.com
+S0087,Arjun Agarwal,Riverside Institute of Technology,B.Tech CSE (Data Science),2028,9.12,Delhi,2027-01-15,"Data Analyst, AI Engineer",arjun.agarwal4@gmail.com
+S0088,Vikram Bhatt,Riverside Institute of Technology,B.Tech ECE,2028,8.89,Bengaluru,2027-01-15,"QA, Data Analyst",vikram.bhatt37@gmail.com
+S0089,Tanvi Bose,Sundar Nagar Technical University,B.Tech IT,2028,7.33,Phagwara,2027-02-15,"Agent Ops, Data Analyst",tanvi.bose39@gmail.com
+S0090,Aditi Gupta,Riverside Institute of Technology,B.Tech CSE,2028,8.4,Chandigarh,2027-01-01,"Java Backend, AI Engineer",aditi.gupta86@gmail.com
+S0091,Sai Bose,Eastgate University,BCA,2028,8.4,Patna,2027-02-15,"AI Engineer, Java Backend",sai.bose69@gmail.com
+S0092,Shreya Mishra,Eastgate University,B.Tech CSE (AI and ML),2028,7.83,Hyderabad,2027-01-01,"ML Engineer, Backend",shreya.mishra12@gmail.com
+S0093,Keerthi Arora,Eastgate University,BCA,2028,8.6,Bengaluru,2027-01-01,"Agent Ops, Data Analyst",keerthi.arora2@gmail.com
+S0094,Tanya Tiwari,Eastgate University,BCA,2028,8.08,Chandigarh,2027-02-15,"QA, ML Engineer",tanya.tiwari48@gmail.com
+S0095,Sameer Dash,Riverside Institute of Technology,B.Tech ECE,2028,8.88,Chandigarh,2027-01-01,"AI Engineer, Data Analyst",sameer.dash21@gmail.com
+S0096,Debasish Krishnan,Sundar Nagar Technical University,B.Tech CSE (Data Science),2028,7.14,Bhubaneswar,2027-01-01,"Agent Ops, AI Engineer",debasish.krishnan59@gmail.com
+S0097,Jaspreet Patel,Eastgate University,BCA,2028,8.01,Pune,2027-01-01,"QA, Full Stack",jaspreet.patel18@gmail.com
+S0098,Devansh Khan,Riverside Institute of Technology,B.Tech CSE (Data Science),2028,7.13,Patna,2027-01-01,"QA, Agent Ops",devansh.khan76@gmail.com
+S0099,Saanvi Mehta,Sundar Nagar Technical University,B.Tech CSE (Data Science),2028,7.99,Patna,2027-01-01,"QA, AI Engineer",saanvi.mehta18@gmail.com
+S0100,Harpreet Gill,Riverside Institute of Technology,B.Tech CSE (AI and ML),2028,8.92,Bengaluru,2027-01-01,"ML Engineer, Full Stack",harpreet.gill32@gmail.com
+S0101,Sana Chauhan,Riverside Institute of Technology,B.Tech CSE (Data Science),2027,7.76,Bhubaneswar,2027-01-31,"ML Engineer, Java Backend",sana.chauhan35@gmail.com
+S0102,Akash Sahoo,Eastgate University,B.Tech CSE,2028,8.55,Pune,2027-01-01,"ML Engineer, Full Stack",akash.sahoo9@gmail.com
+S0103,Tushar Chauhan,Sundar Nagar Technical University,B.Tech CSE (AI and ML),2028,9.1,Bhubaneswar,2027-01-08,"Java Backend, Data Analyst",tushar.chauhan43@gmail.com
+S0104,Saanvi Malhotra,Sundar Nagar Technical University,B.Tech CSE (Data Science),2028,7.96,Bhubaneswar,2027-01-01,"Agent Ops, AI Engineer",saanvi.malhotra71@gmail.com
+S0105,Swati Bhatt,Sundar Nagar Technical University,BCA,2028,8.34,Bhubaneswar,2027-01-01,"ML Engineer, AI Engineer",swati.bhatt44@gmail.com
+S0106,Sai Patel,Sundar Nagar Technical University,BCA,2027,8.84,Kolkata,2027-01-31,"AI Engineer, Java Backend",sai.patel43@gmail.com
+S0107,Esha Nair,Sundar Nagar Technical University,BCA,2028,7.18,Phagwara,2027-01-08,"Data Analyst, Backend",esha.nair26@gmail.com
+S0108,Krish Bansal,Riverside Institute of Technology,B.Tech CSE (Data Science),2027,8.39,Bhubaneswar,2027-01-08,"ML Engineer, Backend",krish.bansal72@gmail.com
+S0109,Parth Naidu,Riverside Institute of Technology,B.Tech CSE,2028,8.24,Bengaluru,2027-02-15,"Backend, Data Analyst",parth.naidu34@gmail.com
+S0110,Pranav Sinha,Sundar Nagar Technical University,B.Tech CSE (Data Science),2028,7.26,Cuttack,2027-02-15,"Java Backend, QA",pranav.sinha22@gmail.com
+S0111,Sana Mehta,Eastgate University,B.Tech CSE,2027,9.78,Bhubaneswar,2027-01-01,"Agent Ops, Full Stack",sana.mehta8@gmail.com
+S0112,Tanvi Joshi,Riverside Institute of Technology,B.Tech CSE,2028,9.9,Phagwara,2027-01-01,"Agent Ops, ML Engineer",tanvi.joshi57@gmail.com
+S0113,Keerthi Agarwal,Riverside Institute of Technology,B.Tech IT,2027,7.36,Bhubaneswar,2027-01-01,"ML Engineer, Agent Ops",keerthi.agarwal51@gmail.com
+S0114,Keerthi Krishnan,Riverside Institute of Technology,BCA,2028,6.06,Bhubaneswar,2027-01-08,"AI Engineer, Java Backend",keerthi.krishnan68@gmail.com
+S0115,Uday Verma,Riverside Institute of Technology,B.Tech CSE (AI and ML),2028,7.26,Kolkata,2027-02-15,"AI Engineer, ML Engineer",uday.verma19@gmail.com
+S0116,Nisha Sinha,Sundar Nagar Technical University,B.Tech CSE (Data Science),2027,8.54,Pune,2027-02-15,"Java Backend, Agent Ops",nisha.sinha62@gmail.com
+S0117,Akash Nair,Eastgate University,B.Tech ECE,2028,8.18,Patna,2027-01-01,"Data Analyst, Full Stack",akash.nair30@gmail.com
+S0118,Pooja Varma,Eastgate University,BCA,2027,7.86,Delhi,2027-01-01,"ML Engineer, Java Backend",pooja.varma62@gmail.com
+S0119,Simran Mishra,Eastgate University,BCA,2028,7.29,Cuttack,2027-01-01,"Backend, Agent Ops",simran.mishra63@gmail.com
+S0120,Gurpreet Dash,Sundar Nagar Technical University,BCA,2028,7.59,Kolkata,2027-01-01,"Data Analyst, AI Engineer",gurpreet.dash92@gmail.com
+S0121,Uday Varma,Riverside Institute of Technology,B.Tech CSE (AI and ML),2027,9.09,Kolkata,2027-01-15,"Java Backend, Data Analyst",uday.varma99@gmail.com
+S0122,Avni Pradhan,Eastgate University,B.Tech CSE,2027,8.88,Bhubaneswar,2027-01-08,"Java Backend, Full Stack",avni.pradhan28@gmail.com
+S0123,Esha Desai,Sundar Nagar Technical University,B.Tech IT,2028,7.61,Bhubaneswar,2027-01-31,"ML Engineer, AI Engineer",esha.desai5@gmail.com
+S0124,Riya Verma,Riverside Institute of Technology,B.Tech CSE,2027,7.79,Delhi,2027-01-01,"Agent Ops, AI Engineer",riya.verma14@gmail.com
+S0125,Manav Malhotra,Sundar Nagar Technical University,B.Tech CSE,2027,7.92,Pune,2027-01-15,"Agent Ops, Full Stack",manav.malhotra85@gmail.com
+S0126,Ritika Behera,Eastgate University,B.Tech CSE (AI and ML),2027,9.45,Bhubaneswar,2027-01-01,"Backend, Agent Ops",ritika.behera6@gmail.com
+S0127,Arjun Dash,Riverside Institute of Technology,B.Tech CSE (Data Science),2028,8.62,Chandigarh,2027-01-01,"AI Engineer, Backend",arjun.dash16@gmail.com
+S0128,Gurpreet Sinha,Riverside Institute of Technology,BCA,2028,7.67,Bhubaneswar,2027-01-31,"Full Stack, AI Engineer",gurpreet.sinha42@gmail.com
+S0129,Lavanya Pillai,Sundar Nagar Technical University,B.Tech ECE,2028,7.59,Phagwara,2027-01-01,"Data Analyst, Agent Ops",lavanya.pillai63@gmail.com
+S0130,Sahil Mehta,Eastgate University,BCA,2027,7.1,Bhubaneswar,2027-01-08,"Full Stack, Backend",sahil.mehta99@gmail.com
+S0131,Mansi Rao,Riverside Institute of Technology,B.Tech CSE,2028,8.4,Delhi,2027-01-01,"Backend, QA",mansi.rao62@gmail.com
+S0132,Simran Mishra,Riverside Institute of Technology,B.Tech ECE,2028,8.14,Bhubaneswar,2027-01-01,"QA, AI Engineer",simran.mishra48@gmail.com
+S0133,Ritika Behera,Riverside Institute of Technology,B.Tech CSE (Data Science),2028,7.61,Bhubaneswar,2027-01-01,"ML Engineer, QA",ritika.behera23@gmail.com
+S0134,Siddharth Pradhan,Sundar Nagar Technical University,B.Tech IT,2028,8.64,Cuttack,2027-01-01,"ML Engineer, Agent Ops",siddharth.pradhan71@gmail.com
+S0135,Bhavya Gill,Riverside Institute of Technology,B.Tech ECE,2028,8.25,Patna,2027-01-08,"Backend, QA",bhavya.gill42@gmail.com
+S0136,Anika Jain,Riverside Institute of Technology,BCA,2028,7.53,Bhubaneswar,2027-01-01,"Backend, Data Analyst",anika.jain23@gmail.com
+S0137,Ananya Bose,Riverside Institute of Technology,B.Tech CSE,2028,8.17,Bhubaneswar,2027-01-31,"QA, ML Engineer",ananya.bose51@gmail.com
+S0138,Abhishek Sethi,Eastgate University,B.Tech IT,2027,7.78,Bhubaneswar,2027-01-01,"Backend, Data Analyst",abhishek.sethi57@gmail.com
+S0139,Avni Menon,Riverside Institute of Technology,B.Tech ECE,2028,7.78,Bhubaneswar,2027-01-31,"ML Engineer, Agent Ops",avni.menon44@gmail.com
+S0140,Bhavya Reddy,Eastgate University,B.Tech CSE (Data Science),2027,6.85,Bhubaneswar,2027-01-01,"Data Analyst, ML Engineer",bhavya.reddy90@gmail.com
+S0141,Meera Krishnan,Sundar Nagar Technical University,B.Tech IT,2028,9.33,Bhubaneswar,2027-01-31,"Agent Ops, AI Engineer",meera.krishnan62@gmail.com
+S0142,Sana Rao,Eastgate University,B.Tech CSE,2028,8.36,Kolkata,2027-01-01,"Agent Ops, Java Backend",sana.rao72@gmail.com
+S0143,Harsh Patnaik,Riverside Institute of Technology,B.Tech ECE,2028,7.38,Pune,2027-01-08,"Agent Ops, Full Stack",harsh.patnaik64@gmail.com
+S0144,Smruti Varma,Sundar Nagar Technical University,BCA,2028,8.44,Chandigarh,2027-01-08,"Agent Ops, AI Engineer",smruti.varma41@gmail.com
+S0145,Jaspreet Agarwal,Eastgate University,B.Tech ECE,2028,8.02,Cuttack,2027-02-15,"Full Stack, Data Analyst",jaspreet.agarwal59@gmail.com
+S0146,Abhishek Varma,Sundar Nagar Technical University,B.Tech CSE (Data Science),2028,6.55,Bengaluru,2027-01-08,"QA, AI Engineer",abhishek.varma14@gmail.com
+S0147,Zoya Swain,Riverside Institute of Technology,B.Tech IT,2028,8.27,Bhubaneswar,2027-01-01,"AI Engineer, Data Analyst",zoya.swain88@gmail.com
+S0148,Smruti Chauhan,Riverside Institute of Technology,BCA,2028,7.23,Cuttack,2027-01-01,"Data Analyst, Full Stack",smruti.chauhan23@gmail.com
+S0149,Imran Iyer,Eastgate University,B.Tech ECE,2028,7.76,Bhubaneswar,2027-01-01,"AI Engineer, QA",imran.iyer5@gmail.com
+S0150,Sahil Kapoor,Eastgate University,B.Tech ECE,2028,6.53,Kolkata,2027-01-01,"Full Stack, Backend",sahil.kapoor72@gmail.com
+S0151,Aarav Das,Sundar Nagar Technical University,B.Tech IT,2028,8.51,Phagwara,2027-01-01,"Backend, Full Stack",aarav.das78@gmail.com
+S0152,Venkat Gupta,Sundar Nagar Technical University,B.Tech ECE,2028,8.17,Pune,2027-01-15,"QA, Backend",venkat.gupta83@gmail.com
+S0153,Meera Chopra,Sundar Nagar Technical University,B.Tech IT,2027,8.29,Pune,2027-01-08,"Java Backend, Agent Ops",meera.chopra91@gmail.com
+S0154,Anirudh Varma,Riverside Institute of Technology,B.Tech CSE,2028,7.63,Bhubaneswar,2027-01-01,"Java Backend, Data Analyst",anirudh.varma45@gmail.com
+S0155,Rohan Sethi,Riverside Institute of Technology,B.Tech IT,2027,9.04,Bhubaneswar,2027-02-15,"Backend, Data Analyst",rohan.sethi99@gmail.com
+S0156,Mansi Sharma,Sundar Nagar Technical University,B.Tech CSE (AI and ML),2027,7.46,Phagwara,2027-01-01,"Backend, AI Engineer",mansi.sharma28@gmail.com
+S0157,Swati Verma,Riverside Institute of Technology,B.Tech CSE (AI and ML),2027,8.89,Bhubaneswar,2027-01-01,"AI Engineer, Data Analyst",swati.verma55@gmail.com
+S0158,Vikram Behera,Riverside Institute of Technology,B.Tech CSE (AI and ML),2027,7.25,Patna,2027-01-08,"Agent Ops, QA",vikram.behera2@gmail.com
+S0159,Pooja Mehta,Riverside Institute of Technology,B.Tech IT,2027,8.24,Bhubaneswar,2027-01-31,"Backend, AI Engineer",pooja.mehta66@gmail.com
+S0160,Rohan Rao,Sundar Nagar Technical University,B.Tech ECE,2027,7.78,Bengaluru,2027-01-15,"Agent Ops, AI Engineer",rohan.rao84@gmail.com
+S0161,Tushar Jain,Sundar Nagar Technical University,B.Tech CSE,2028,7.71,Cuttack,2027-01-01,"ML Engineer, Full Stack",tushar.jain40@gmail.com
+S0162,Smruti Gupta,Eastgate University,B.Tech CSE (AI and ML),2028,7.77,Bengaluru,2027-01-31,"Full Stack, AI Engineer",smruti.gupta88@gmail.com
+S0163,Lakshmi Swain,Riverside Institute of Technology,BCA,2027,8.51,Cuttack,2027-01-01,"ML Engineer, Java Backend",lakshmi.swain7@gmail.com
+S0164,Tushar Chauhan,Eastgate University,B.Tech CSE (AI and ML),2028,6.86,Hyderabad,2027-01-01,"QA, Backend",tushar.chauhan40@gmail.com
+S0165,Venkat Dash,Sundar Nagar Technical University,B.Tech ECE,2027,7.56,Hyderabad,2027-01-31,"Backend, Agent Ops",venkat.dash20@gmail.com
+S0166,Mansi Das,Eastgate University,B.Tech ECE,2028,7.68,Bengaluru,2027-02-15,"Agent Ops, ML Engineer",mansi.das92@gmail.com
+S0167,Bhavya Mehta,Eastgate University,BCA,2028,8.09,Kolkata,2027-01-15,"QA, Agent Ops",bhavya.mehta80@gmail.com
+S0168,Pooja Desai,Riverside Institute of Technology,B.Tech CSE (AI and ML),2028,8.97,Bhubaneswar,2027-01-31,"Agent Ops, QA",pooja.desai77@gmail.com
+S0169,Vihaan Singh,Eastgate University,B.Tech CSE (AI and ML),2028,7.64,Bhubaneswar,2027-01-15,"Java Backend, Data Analyst",vihaan.singh30@gmail.com
+S0170,Nikhil Sethi,Sundar Nagar Technical University,B.Tech CSE,2028,7.84,Kolkata,2027-01-01,"ML Engineer, Java Backend",nikhil.sethi7@gmail.com
+S0171,Gaurav Ghosh,Sundar Nagar Technical University,B.Tech CSE,2028,9.11,Chandigarh,2027-01-01,"Backend, Agent Ops",gaurav.ghosh47@gmail.com
+S0172,Sneha Saxena,Eastgate University,B.Tech CSE (Data Science),2028,7.81,Pune,2027-01-08,"ML Engineer, Agent Ops",sneha.saxena83@gmail.com
+S0173,Simran Kapoor,Riverside Institute of Technology,BCA,2027,8.77,Bhubaneswar,2027-01-31,"QA, Java Backend",simran.kapoor94@gmail.com
+S0174,Abhishek Sethi,Eastgate University,B.Tech ECE,2028,7.9,Bhubaneswar,2027-01-08,"Java Backend, Backend",abhishek.sethi21@gmail.com
+S0175,Saanvi Das,Sundar Nagar Technical University,B.Tech CSE,2028,8.37,Bhubaneswar,2027-01-01,"Agent Ops, Full Stack",saanvi.das42@gmail.com
+S0176,Esha Gill,Sundar Nagar Technical University,B.Tech CSE (AI and ML),2028,7.34,Chandigarh,2027-01-01,"Backend, Agent Ops",esha.gill36@gmail.com
+S0177,Vikram Patel,Eastgate University,B.Tech CSE,2028,9.0,Pune,2027-01-08,"Java Backend, Agent Ops",vikram.patel24@gmail.com
+S0178,Abhishek Bhatt,Eastgate University,B.Tech CSE (Data Science),2028,8.21,Bhubaneswar,2027-01-08,"Java Backend, Backend",abhishek.bhatt96@gmail.com
+S0179,Ankit Naidu,Riverside Institute of Technology,B.Tech ECE,2028,8.37,Kolkata,2027-01-08,"Data Analyst, Full Stack",ankit.naidu88@gmail.com
+S0180,Siddharth Sethi,Eastgate University,B.Tech CSE,2028,8.48,Chandigarh,2027-01-01,"Data Analyst, Backend",siddharth.sethi82@gmail.com
+S0181,Nikhil Khan,Riverside Institute of Technology,B.Tech CSE (AI and ML),2028,8.62,Hyderabad,2027-01-01,"AI Engineer, ML Engineer",nikhil.khan19@gmail.com
+S0182,Pallavi Joshi,Riverside Institute of Technology,B.Tech ECE,2027,7.75,Cuttack,2027-01-15,"ML Engineer, Agent Ops",pallavi.joshi94@gmail.com
+S0183,Anirudh Menon,Sundar Nagar Technical University,B.Tech IT,2028,8.31,Chandigarh,2027-01-08,"Java Backend, Full Stack",anirudh.menon76@gmail.com
+S0184,Venkat Mohanty,Eastgate University,B.Tech ECE,2028,7.72,Chandigarh,2027-01-01,"Agent Ops, Data Analyst",venkat.mohanty45@gmail.com
+S0185,Jatin Kapoor,Riverside Institute of Technology,B.Tech ECE,2027,7.61,Hyderabad,2027-02-15,"Java Backend, Data Analyst",jatin.kapoor31@gmail.com
+S0186,Ananya Kapoor,Riverside Institute of Technology,B.Tech CSE,2027,7.52,Bhubaneswar,2027-01-31,"Java Backend, Full Stack",ananya.kapoor98@gmail.com
+S0187,Siddharth Naidu,Sundar Nagar Technical University,B.Tech CSE (Data Science),2027,7.51,Bhubaneswar,2027-01-08,"Full Stack, QA",siddharth.naidu17@gmail.com
+S0188,Ankit Nair,Eastgate University,B.Tech CSE (Data Science),2028,8.17,Pune,2027-01-08,"QA, Full Stack",ankit.nair78@gmail.com
+S0189,Sneha Shah,Eastgate University,B.Tech IT,2028,8.56,Hyderabad,2027-01-08,"AI Engineer, Backend",sneha.shah51@gmail.com
+S0190,Pranav Ghosh,Eastgate University,B.Tech CSE,2028,8.17,Phagwara,2027-01-01,"Data Analyst, AI Engineer",pranav.ghosh1@gmail.com
+S0191,Gaurav Varma,Riverside Institute of Technology,B.Tech IT,2028,7.76,Patna,2027-01-08,"Full Stack, AI Engineer",gaurav.varma21@gmail.com
+S0192,Jaspreet Menon,Eastgate University,B.Tech ECE,2028,8.41,Bengaluru,2027-01-15,"ML Engineer, Data Analyst",jaspreet.menon73@gmail.com
+S0193,Sneha Sharma,Riverside Institute of Technology,B.Tech CSE (Data Science),2028,8.0,Delhi,2027-01-01,"Backend, AI Engineer",sneha.sharma34@gmail.com
+S0194,Sneha Sahoo,Eastgate University,B.Tech ECE,2028,8.67,Bhubaneswar,2027-01-01,"Full Stack, QA",sneha.sahoo70@gmail.com
+S0195,Nisha Jain,Eastgate University,B.Tech IT,2027,7.85,Bhubaneswar,2027-01-08,"Backend, Java Backend",nisha.jain48@gmail.com
+S0196,Harpreet Chopra,Eastgate University,B.Tech CSE (AI and ML),2028,8.93,Bengaluru,2027-01-08,"Data Analyst, Full Stack",harpreet.chopra87@gmail.com
+S0197,Sneha Rath,Sundar Nagar Technical University,B.Tech CSE (AI and ML),2028,7.92,Chandigarh,2027-02-15,"AI Engineer, Full Stack",sneha.rath78@gmail.com
+S0198,Esha Arora,Eastgate University,BCA,2028,8.13,Kolkata,2027-02-15,"ML Engineer, Full Stack",esha.arora7@gmail.com
+S0199,Ishaan Bose,Eastgate University,B.Tech CSE (Data Science),2028,8.88,Phagwara,2027-01-01,"AI Engineer, Data Analyst",ishaan.bose21@gmail.com
+S0200,Debasish Tiwari,Sundar Nagar Technical University,B.Tech CSE,2028,7.93,Cuttack,2027-01-01,"AI Engineer, Data Analyst",debasish.tiwari78@gmail.com
+S0201,Bhavya Dash,Sundar Nagar Technical University,B.Tech ECE,2028,8.52,Chandigarh,2027-01-31,"Java Backend, Full Stack",bhavya.dash9@gmail.com
+S0202,Naina Desai,Riverside Institute of Technology,B.Tech ECE,2028,7.9,Bhubaneswar,2027-01-01,"Full Stack, QA",naina.desai19@gmail.com
+S0203,Pranav Mohanty,Eastgate University,BCA,2028,8.1,Bhubaneswar,2027-01-31,"ML Engineer, AI Engineer",pranav.mohanty11@gmail.com
+S0204,Harpreet Das,Eastgate University,B.Tech IT,2028,9.21,Bhubaneswar,2027-01-01,"ML Engineer, Data Analyst",harpreet.das91@gmail.com
+S0205,Anirudh Krishnan,Riverside Institute of Technology,B.Tech CSE (AI and ML),2028,9.8,Bhubaneswar,2027-01-31,"ML Engineer, Full Stack",anirudh.krishnan40@gmail.com
+S0206,Debasish Mishra,Riverside Institute of Technology,B.Tech CSE,2028,7.77,Delhi,2027-02-15,"Java Backend, ML Engineer",debasish.mishra1@gmail.com
+S0207,Tanya Reddy,Riverside Institute of Technology,B.Tech IT,2028,6.92,Pune,2027-01-01,"AI Engineer, ML Engineer",tanya.reddy41@gmail.com
+S0208,Imran Arora,Eastgate University,B.Tech IT,2028,8.12,Phagwara,2027-01-15,"Java Backend, Full Stack",imran.arora21@gmail.com
+S0209,Tanya Bhatt,Eastgate University,B.Tech CSE (AI and ML),2028,7.96,Bengaluru,2027-01-15,"QA, AI Engineer",tanya.bhatt43@gmail.com
+S0210,Avni Rao,Sundar Nagar Technical University,B.Tech CSE (Data Science),2028,7.75,Phagwara,2027-01-08,"Agent Ops, ML Engineer",avni.rao91@gmail.com
+S0211,Krish Dash,Eastgate University,B.Tech IT,2028,6.96,Cuttack,2027-01-01,"Backend, Data Analyst",krish.dash87@gmail.com
+S0212,Kavya Das,Eastgate University,B.Tech CSE (Data Science),2028,8.95,Bhubaneswar,2027-01-15,"QA, Full Stack",kavya.das8@gmail.com
+S0213,Sana Arora,Sundar Nagar Technical University,B.Tech IT,2028,7.85,Patna,2027-01-01,"ML Engineer, Java Backend",sana.arora1@gmail.com
+S0214,Esha Krishnan,Sundar Nagar Technical University,BCA,2028,8.51,Bhubaneswar,2027-01-08,"QA, ML Engineer",esha.krishnan19@gmail.com
+S0215,Ishaan Khan,Eastgate University,B.Tech CSE,2028,8.39,Hyderabad,2027-01-01,"AI Engineer, Backend",ishaan.khan73@gmail.com
+S0216,Anirudh Rath,Eastgate University,BCA,2028,7.87,Patna,2027-01-31,"Java Backend, AI Engineer",anirudh.rath41@gmail.com
+S0217,Mohit Bose,Sundar Nagar Technical University,B.Tech CSE,2027,9.9,Cuttack,2027-01-08,"Full Stack, Data Analyst",mohit.bose73@gmail.com
+S0218,Smruti Yadav,Sundar Nagar Technical University,B.Tech ECE,2028,7.32,Phagwara,2027-01-08,"Agent Ops, AI Engineer",smruti.yadav95@gmail.com
+S0219,Vikram Singh,Riverside Institute of Technology,B.Tech CSE (Data Science),2028,7.53,Bhubaneswar,2027-01-31,"Full Stack, AI Engineer",vikram.singh95@gmail.com
+S0220,Simran Naidu,Sundar Nagar Technical University,B.Tech CSE (Data Science),2028,8.12,Bhubaneswar,2027-01-01,"Agent Ops, Backend",simran.naidu6@gmail.com
+S0221,Om Nair,Eastgate University,B.Tech IT,2028,8.24,Bhubaneswar,2027-01-08,"QA, Agent Ops",om.nair46@gmail.com
+S0222,Rohan Kaur,Sundar Nagar Technical University,B.Tech ECE,2028,7.98,Kolkata,2027-02-15,"Data Analyst, Java Backend",rohan.kaur29@gmail.com
+S0223,Aditi Kaur,Riverside Institute of Technology,B.Tech IT,2028,7.82,Pune,2027-01-01,"Java Backend, Full Stack",aditi.kaur28@gmail.com
+S0224,Naina Behera,Sundar Nagar Technical University,BCA,2028,7.99,Chandigarh,2027-01-31,"Data Analyst, Agent Ops",naina.behera79@gmail.com
+S0225,Deepak Bhatt,Eastgate University,BCA,2027,7.03,Phagwara,2027-02-15,"Java Backend, Data Analyst",deepak.bhatt51@gmail.com
+S0226,Jatin Agarwal,Riverside Institute of Technology,B.Tech CSE (Data Science),2028,9.12,Kolkata,2027-01-08,"Full Stack, AI Engineer",jatin.agarwal44@gmail.com
+S0227,Uday Patel,Sundar Nagar Technical University,B.Tech CSE (Data Science),2028,8.13,Chandigarh,2027-01-01,"Java Backend, AI Engineer",uday.patel49@gmail.com
+S0228,Arjun Malhotra,Eastgate University,B.Tech IT,2027,7.99,Bhubaneswar,2027-01-01,"AI Engineer, QA",arjun.malhotra72@gmail.com
+S0229,Saanvi Agarwal,Riverside Institute of Technology,B.Tech IT,2028,7.84,Bengaluru,2027-01-08,"QA, Data Analyst",saanvi.agarwal34@gmail.com
+S0230,Harpreet Rao,Riverside Institute of Technology,B.Tech ECE,2028,8.12,Bhubaneswar,2027-01-08,"Java Backend, QA",harpreet.rao27@gmail.com
+S0231,Zoya Kaur,Riverside Institute of Technology,BCA,2027,7.94,Delhi,2027-01-01,"QA, AI Engineer",zoya.kaur78@gmail.com
+S0232,Harsh Nair,Eastgate University,BCA,2027,8.81,Bhubaneswar,2027-01-15,"Backend, Full Stack",harsh.nair84@gmail.com
+S0233,Avni Jain,Eastgate University,B.Tech CSE (Data Science),2028,7.81,Bhubaneswar,2027-01-01,"QA, Backend",avni.jain76@gmail.com
+S0234,Imran Mishra,Riverside Institute of Technology,BCA,2028,9.19,Bhubaneswar,2027-01-31,"AI Engineer, Agent Ops",imran.mishra63@gmail.com
+S0235,Harpreet Bansal,Riverside Institute of Technology,B.Tech CSE (AI and ML),2027,8.03,Cuttack,2027-01-01,"Java Backend, Agent Ops",harpreet.bansal31@gmail.com
+S0236,Anirudh Desai,Eastgate University,B.Tech ECE,2028,8.36,Bhubaneswar,2027-01-08,"Java Backend, Full Stack",anirudh.desai29@gmail.com
+S0237,Zoya Saxena,Riverside Institute of Technology,B.Tech IT,2028,8.06,Phagwara,2027-01-01,"Full Stack, Data Analyst",zoya.saxena91@gmail.com
+S0238,Arjun Sinha,Sundar Nagar Technical University,BCA,2028,8.62,Chandigarh,2027-01-01,"Backend, ML Engineer",arjun.sinha95@gmail.com
+S0239,Rohan Behera,Sundar Nagar Technical University,B.Tech IT,2028,7.1,Kolkata,2027-01-01,"ML Engineer, Backend",rohan.behera97@gmail.com
+S0240,Anika Sinha,Sundar Nagar Technical University,B.Tech IT,2027,8.89,Hyderabad,2027-01-01,"Full Stack, ML Engineer",anika.sinha24@gmail.com
+S0241,Sakshi Kapoor,Riverside Institute of Technology,B.Tech CSE (AI and ML),2027,7.66,Bhubaneswar,2027-01-15,"Java Backend, Agent Ops",sakshi.kapoor70@gmail.com
+S0242,Aditi Kumar,Eastgate University,BCA,2027,7.88,Phagwara,2027-01-31,"ML Engineer, Backend",aditi.kumar11@gmail.com
+S0243,Harpreet Pillai,Eastgate University,B.Tech CSE (Data Science),2028,8.59,Bhubaneswar,2027-01-08,"QA, Data Analyst",harpreet.pillai26@gmail.com
+S0244,Imran Nair,Riverside Institute of Technology,B.Tech IT,2027,9.03,Bhubaneswar,2027-01-01,"QA, Agent Ops",imran.nair15@gmail.com
+S0245,Smruti Tiwari,Riverside Institute of Technology,B.Tech IT,2028,8.39,Patna,2027-01-08,"ML Engineer, Java Backend",smruti.tiwari24@gmail.com
+S0246,Sneha Swain,Riverside Institute of Technology,B.Tech ECE,2028,8.9,Kolkata,2027-01-01,"Full Stack, Agent Ops",sneha.swain88@gmail.com
+S0247,Sana Mishra,Sundar Nagar Technical University,B.Tech ECE,2028,7.55,Bhubaneswar,2027-01-01,"Data Analyst, Java Backend",sana.mishra96@gmail.com
+S0248,Tushar Mehta,Eastgate University,B.Tech CSE,2028,7.38,Bhubaneswar,2027-01-01,"Agent Ops, Data Analyst",tushar.mehta71@gmail.com
+S0249,Riya Bansal,Eastgate University,B.Tech CSE,2028,8.01,Patna,2027-02-15,"Java Backend, ML Engineer",riya.bansal49@gmail.com
+S0250,Smruti Patel,Riverside Institute of Technology,B.Tech CSE (Data Science),2028,7.94,Bhubaneswar,2027-01-01,"Agent Ops, QA",smruti.patel35@gmail.com
+S0251,Avni Behera,Riverside Institute of Technology,B.Tech CSE,2027,9.51,Patna,2027-01-31,"AI Engineer, ML Engineer",avni.behera92@gmail.com
+S0252,Lavanya Menon,Eastgate University,B.Tech IT,2027,8.12,Bengaluru,2027-01-08,"Backend, Data Analyst",lavanya.menon89@gmail.com
+S0253,Lavanya Shah,Eastgate University,BCA,2027,7.91,Phagwara,2027-01-01,"Backend, Agent Ops",lavanya.shah26@gmail.com
+S0254,Saanvi Ghosh,Riverside Institute of Technology,B.Tech CSE,2028,7.42,Chandigarh,2027-02-15,"Agent Ops, Data Analyst",saanvi.ghosh5@gmail.com
+S0255,Ritika Kaur,Sundar Nagar Technical University,B.Tech IT,2028,8.59,Bhubaneswar,2027-01-01,"Full Stack, Backend",ritika.kaur88@gmail.com
+S0256,Aarav Bansal,Eastgate University,B.Tech CSE,2028,8.94,Bhubaneswar,2027-01-31,"ML Engineer, Java Backend",aarav.bansal51@gmail.com
+S0257,Smruti Bhatt,Riverside Institute of Technology,B.Tech ECE,2028,7.85,Bhubaneswar,2027-01-31,"QA, AI Engineer",smruti.bhatt65@gmail.com
+S0258,Farhan Chauhan,Eastgate University,B.Tech ECE,2027,8.32,Chandigarh,2027-02-15,"AI Engineer, Java Backend",farhan.chauhan1@gmail.com
+S0259,Imran Bansal,Riverside Institute of Technology,B.Tech CSE (AI and ML),2028,8.34,Bhubaneswar,2027-02-15,"Backend, Data Analyst",imran.bansal31@gmail.com
+S0260,Om Nair,Riverside Institute of Technology,B.Tech CSE (AI and ML),2028,7.91,Bhubaneswar,2027-01-01,"AI Engineer, ML Engineer",om.nair11@gmail.com
+S0261,Smruti Arora,Riverside Institute of Technology,B.Tech CSE (AI and ML),2028,8.66,Pune,2027-01-01,"Data Analyst, AI Engineer",smruti.arora34@gmail.com
+S0262,Gurpreet Dash,Riverside Institute of Technology,B.Tech ECE,2027,9.11,Phagwara,2027-01-01,"Agent Ops, Full Stack",gurpreet.dash57@gmail.com
+S0263,Riya Verma,Eastgate University,B.Tech CSE (Data Science),2028,7.44,Pune,2027-01-31,"Agent Ops, Data Analyst",riya.verma73@gmail.com
+S0264,Esha Dash,Eastgate University,B.Tech CSE (Data Science),2028,8.38,Bhubaneswar,2027-01-01,"ML Engineer, Java Backend",esha.dash84@gmail.com
+S0265,Ayesha Saxena,Eastgate University,B.Tech CSE (Data Science),2028,7.38,Kolkata,2027-01-15,"Full Stack, ML Engineer",ayesha.saxena46@gmail.com
+S0266,Sai Gill,Eastgate University,B.Tech ECE,2027,7.91,Bhubaneswar,2027-01-01,"Java Backend, Backend",sai.gill68@gmail.com
+S0267,Ankit Bhatt,Sundar Nagar Technical University,BCA,2028,7.35,Kolkata,2027-01-01,"Full Stack, AI Engineer",ankit.bhatt91@gmail.com
+S0268,Kavya Rath,Riverside Institute of Technology,B.Tech CSE,2028,7.9,Bhubaneswar,2027-01-31,"ML Engineer, AI Engineer",kavya.rath45@gmail.com
+S0269,Nandini Verma,Riverside Institute of Technology,B.Tech IT,2028,8.58,Bengaluru,2027-01-01,"Full Stack, Data Analyst",nandini.verma87@gmail.com
+S0270,Sahil Pradhan,Eastgate University,B.Tech CSE,2028,7.63,Cuttack,2027-01-31,"Java Backend, QA",sahil.pradhan31@gmail.com
+S0271,Sourav Kumar,Riverside Institute of Technology,B.Tech CSE (Data Science),2027,8.68,Phagwara,2027-01-08,"ML Engineer, Full Stack",sourav.kumar69@gmail.com
+S0272,Ayesha Chopra,Riverside Institute of Technology,B.Tech IT,2027,8.16,Chandigarh,2027-01-01,"Data Analyst, QA",ayesha.chopra20@gmail.com
+S0273,Kavya Gupta,Riverside Institute of Technology,BCA,2028,8.07,Cuttack,2027-01-08,"Data Analyst, Java Backend",kavya.gupta40@gmail.com
+S0274,Arjun Sethi,Sundar Nagar Technical University,BCA,2028,7.19,Chandigarh,2027-01-31,"QA, Backend",arjun.sethi45@gmail.com
+S0275,Diya Naidu,Riverside Institute of Technology,B.Tech CSE,2028,8.08,Bhubaneswar,2027-02-15,"Java Backend, QA",diya.naidu98@gmail.com
+S0276,Rohan Iyer,Riverside Institute of Technology,BCA,2028,7.7,Bengaluru,2027-02-15,"ML Engineer, AI Engineer",rohan.iyer71@gmail.com
+S0277,Pallavi Das,Sundar Nagar Technical University,B.Tech CSE (Data Science),2028,7.55,Phagwara,2027-01-08,"AI Engineer, Java Backend",pallavi.das40@gmail.com
+S0278,Aryan Kapoor,Sundar Nagar Technical University,B.Tech ECE,2027,7.72,Phagwara,2027-01-08,"Full Stack, Backend",aryan.kapoor9@gmail.com
+S0279,Kavya Tiwari,Sundar Nagar Technical University,B.Tech CSE (Data Science),2028,8.15,Bhubaneswar,2027-02-15,"Agent Ops, Data Analyst",kavya.tiwari49@gmail.com
+S0280,Akash Nair,Sundar Nagar Technical University,BCA,2028,7.97,Kolkata,2027-02-15,"Backend, ML Engineer",akash.nair55@gmail.com
+S0281,Keerthi Joshi,Eastgate University,B.Tech IT,2028,8.04,Bhubaneswar,2027-01-01,"Java Backend, Backend",keerthi.joshi43@gmail.com
+S0282,Siddharth Dash,Riverside Institute of Technology,B.Tech CSE (Data Science),2028,7.77,Chandigarh,2027-01-01,"Java Backend, Agent Ops",siddharth.dash38@gmail.com
+S0283,Karan Krishnan,Riverside Institute of Technology,B.Tech CSE (Data Science),2027,7.88,Kolkata,2027-01-01,"Agent Ops, AI Engineer",karan.krishnan74@gmail.com
+S0284,Pooja Sharma,Sundar Nagar Technical University,BCA,2028,7.15,Bengaluru,2027-01-08,"Backend, Full Stack",pooja.sharma41@gmail.com
+S0285,Arjun Krishnan,Riverside Institute of Technology,B.Tech CSE (Data Science),2028,7.94,Bengaluru,2027-01-31,"Data Analyst, Full Stack",arjun.krishnan16@gmail.com
+S0286,Chirag Rao,Riverside Institute of Technology,BCA,2028,9.7,Bengaluru,2027-01-31,"AI Engineer, Data Analyst",chirag.rao56@gmail.com
+S0287,Gaurav Pradhan,Eastgate University,B.Tech CSE (Data Science),2028,8.69,Bhubaneswar,2027-01-01,"Agent Ops, AI Engineer",gaurav.pradhan12@gmail.com
+S0288,Nandini Pradhan,Eastgate University,B.Tech CSE (Data Science),2028,8.11,Hyderabad,2027-01-01,"ML Engineer, Full Stack",nandini.pradhan88@gmail.com
+S0289,Varun Saxena,Sundar Nagar Technical University,B.Tech CSE (AI and ML),2028,8.56,Hyderabad,2027-01-01,"Data Analyst, Java Backend",varun.saxena53@gmail.com
+S0290,Harpreet Varma,Riverside Institute of Technology,B.Tech CSE,2027,7.84,Phagwara,2027-01-15,"ML Engineer, QA",harpreet.varma84@gmail.com
+S0291,Gaurav Tiwari,Sundar Nagar Technical University,BCA,2028,6.46,Bhubaneswar,2027-02-15,"Backend, QA",gaurav.tiwari92@gmail.com
+S0292,Vihaan Desai,Riverside Institute of Technology,B.Tech IT,2028,7.77,Bhubaneswar,2027-01-08,"AI Engineer, QA",vihaan.desai20@gmail.com
+S0293,Anika Varma,Sundar Nagar Technical University,B.Tech IT,2028,8.54,Bhubaneswar,2027-01-08,"Java Backend, AI Engineer",anika.varma44@gmail.com
+S0294,Sana Patnaik,Riverside Institute of Technology,BCA,2028,7.71,Chandigarh,2027-01-31,"ML Engineer, Data Analyst",sana.patnaik94@gmail.com
+S0295,Meera Bose,Eastgate University,BCA,2027,7.73,Delhi,2027-01-01,"Backend, QA",meera.bose2@gmail.com
+S0296,Uday Kumar,Eastgate University,B.Tech CSE (Data Science),2028,7.64,Bhubaneswar,2027-01-08,"ML Engineer, Data Analyst",uday.kumar35@gmail.com
+S0297,Gaurav Das,Riverside Institute of Technology,B.Tech CSE (AI and ML),2028,8.56,Patna,2027-02-15,"Backend, Data Analyst",gaurav.das74@gmail.com
+S0298,Ishita Rath,Riverside Institute of Technology,B.Tech CSE (Data Science),2028,7.7,Cuttack,2027-01-15,"Java Backend, Agent Ops",ishita.rath44@gmail.com
+S0299,Tushar Kapoor,Riverside Institute of Technology,BCA,2028,9.38,Chandigarh,2027-01-08,"Java Backend, Data Analyst",tushar.kapoor55@gmail.com
+S0300,Sahil Saxena,Eastgate University,BCA,2028,6.73,Hyderabad,2027-01-01,"ML Engineer, Data Analyst",sahil.saxena69@gmail.com

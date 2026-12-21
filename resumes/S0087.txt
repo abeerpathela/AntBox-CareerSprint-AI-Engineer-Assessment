@@ -1,0 +1,23 @@
+ARJUN AGARWAL
+arjun.agarwal4@gmail.com | +91 90337 33992 | github.com/arjunaga513 | Delhi
+
+EDUCATION
+B.Tech CSE (Data Science), Riverside Institute of Technology (2024 - 2028)
+CGPA: 9.12 / 10
+
+SKILLS
+React, Node.js, PostgreSQL, Docker, Git, AWS, scikit-learn
+
+PROJECTS
+Local Clinic Tracker
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Containerised the app with Docker and docker-compose.
+- Deployed on AWS (EC2 and S3) with environment-based config.
+
+Farmers Market Platform
+- Built the React frontend with reusable components for a farmers market.
+- Built a Node.js and Express API for a farmers market.
+- Managed the code on GitHub with pull requests and reviews.
+
+Bus Pass System Platform
+- Designed a PostgreSQL schema with 26 tables and indexes for a bus pass system.

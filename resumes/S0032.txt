@@ -1,0 +1,19 @@
+RITIKA GILL
+ritika.gill11@gmail.com | +91 95286 65209 | github.com/ritikagil266 | Pune
+
+EDUCATION
+BCA, Riverside Institute of Technology (2023 - 2027)
+CGPA: 7.75 / 10
+
+SKILLS
+TypeScript, Node.js, PostgreSQL, Docker, Git, LLM APIs (Gemini/OpenAI), Redis
+
+PROJECTS
+Small Retail Shop Tracker
+- Wrote the client in TypeScript with typed API calls.
+- Managed the code on GitHub with pull requests and reviews.
+- Designed a PostgreSQL schema with 12 tables and indexes for a small retail shop.
+
+Hostel Complaint System Dashboard
+- Built a Node.js and Express API for a hostel complaint system.
+- Called the Gemini API to summarise a hostel complaint system records into structured notes.

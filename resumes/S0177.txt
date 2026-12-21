@@ -1,0 +1,24 @@
+VIKRAM PATEL
+vikram.patel24@gmail.com | +91 83209 22375 | github.com/vikrampat694 | Pune
+
+EDUCATION
+B.Tech CSE, Eastgate University (2024 - 2028)
+CGPA: 9.0 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, SQL, React
+
+PROJECTS
+Placement Cell Dashboard
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Wrote SQL queries and views to report weekly numbers for a placement cell.
+- Called the Gemini API to summarise a placement cell records into structured notes.
+
+Student Attendance Platform
+- Used LangChain to orchestrate retrieval and generation steps.
+- Created an eval set of 28 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Built a RAG pipeline over 9 documents with chunking and citation of sources.
+
+Placement Cell Assistant
+- Wrote the data import and validation scripts in Python for a placement cell.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.

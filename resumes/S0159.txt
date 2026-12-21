@@ -1,0 +1,25 @@
+POOJA MEHTA
+pooja.mehta66@gmail.com | +91 88975 38180 | github.com/poojameh38 | Bhubaneswar
+
+EDUCATION
+B.Tech IT, Riverside Institute of Technology (2023 - 2027)
+CGPA: 8.24 / 10
+
+SKILLS
+Python, LLM APIs (Gemini/OpenAI), LangChain, LLM evals, Pydantic, tool calling, FastAPI, SQL, Excel, Django
+
+PROJECTS
+Library Dashboard
+- Wrote the backend in FastAPI with background tasks for a library.
+- Called the Gemini API to summarise a library records into structured notes.
+- Used LangChain to orchestrate retrieval and generation steps.
+
+Bus Pass System Platform
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Built an Excel model with pivot tables for a bus pass system.
+- Created an eval set of 14 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+College Fest Assistant
+- Developed a Django app with role-based access for a college fest.
+- Wrote SQL queries and views to report weekly numbers for a college fest.
+- Wrote the data import and validation scripts in Python for a college fest.

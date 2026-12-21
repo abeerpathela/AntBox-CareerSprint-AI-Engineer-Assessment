@@ -1,0 +1,20 @@
+SANA MISHRA
+sana.mishra96@gmail.com | +91 96891 59144 | github.com/sanamis340 | Bhubaneswar
+
+EDUCATION
+B.Tech ECE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.55 / 10
+
+SKILLS
+React, TypeScript, Node.js, Docker, Git, scikit-learn, Twilio
+
+PROJECTS
+Hostel Complaint System Portal
+- Wrote the client in TypeScript with typed API calls.
+- Containerised the app with Docker and docker-compose.
+- Managed the code on GitHub with pull requests and reviews.
+
+Ngo Food Drive Tracker
+- Sent SMS and WhatsApp notifications through Twilio.
+- Built the React frontend with reusable components for an NGO food drive.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).

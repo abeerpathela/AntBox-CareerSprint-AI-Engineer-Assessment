@@ -1,0 +1,28 @@
+RIYA VERMA
+riya.verma73@gmail.com | +91 84661 52060 | github.com/riyaver702 | Pune
+
+EDUCATION
+B.Tech CSE (Data Science), Eastgate University (2024 - 2028)
+CGPA: 7.44 / 10
+
+SKILLS
+Python, RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, SQL, Twilio
+
+EXPERIENCE
+Backend Intern, a Hyderabad SaaS company (May-Jul 2026)
+- Created an eval set of 38 labelled cases and tracked accuracy and groundedness on every prompt change.
+
+PROJECTS
+Coaching Centre Tracker
+- Created an eval set of 22 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+Farmers Market Tracker
+- Wrote the backend in FastAPI with background tasks for a farmers market.
+- Wrote the data import and validation scripts in Python for a farmers market.
+- Used LangChain to orchestrate retrieval and generation steps.
+
+College Fest Dashboard
+- Sent SMS and WhatsApp notifications through Twilio.
+- Wrote SQL queries and views to report weekly numbers for a college fest.

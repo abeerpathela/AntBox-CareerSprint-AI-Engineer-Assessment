@@ -1,0 +1,24 @@
+VENKAT GUPTA
+venkat.gupta83@gmail.com | +91 76537 53318 | github.com/venkatgup638 | Pune
+
+EDUCATION
+B.Tech ECE, Sundar Nagar Technical University (2024 - 2028)
+CGPA: 8.17 / 10
+
+SKILLS
+Python, RAG, LangChain, LLM evals, Pydantic, tool calling, FastAPI, LLM APIs (Gemini/OpenAI), TypeScript
+
+PROJECTS
+Placement Cell Portal
+- Built a RAG pipeline over 17 documents with chunking and citation of sources.
+- Wrote the data import and validation scripts in Python for a placement cell.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+
+Ngo Food Drive Platform
+- Built a FastAPI service exposing 10 REST endpoints for an NGO food drive.
+- Created an eval set of 24 labelled cases and tracked accuracy and groundedness on every prompt change.
+- Wrote the client in TypeScript with typed API calls.
+
+Local Clinic Platform
+- Validated LLM output with Pydantic models and retried on schema errors.
+- Used LangChain to orchestrate retrieval and generation steps.

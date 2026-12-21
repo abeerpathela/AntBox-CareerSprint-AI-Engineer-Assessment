@@ -1,0 +1,20 @@
+TUSHAR CHAUHAN
+tushar.chauhan43@gmail.com | +91 82881 24583 | github.com/tusharcha704 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (AI and ML), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 9.1 / 10
+
+SKILLS
+Python, scikit-learn, pandas, PyTorch, Docker, PostgreSQL, LLM APIs (Gemini/OpenAI)
+
+PROJECTS
+Expense Tracking Dashboard
+- Containerised the app with Docker and docker-compose.
+- Cleaned 9k rows with pandas, handling missing values and duplicates.
+- Automated a weekly report for expense tracking with a Python script.
+
+Bus Pass System Platform
+- Fine-tuned a small PyTorch model and tracked validation loss.
+- Trained scikit-learn classifiers and compared them with cross-validation (F1 reported).
+- Designed a PostgreSQL schema with 19 tables and indexes for a bus pass system.

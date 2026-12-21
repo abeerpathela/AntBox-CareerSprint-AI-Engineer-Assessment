@@ -1,0 +1,19 @@
+SAANVI MALHOTRA
+saanvi.malhotra71@gmail.com | +91 95056 81237 | github.com/saanvimal513 | Bhubaneswar
+
+EDUCATION
+B.Tech CSE (Data Science), Sundar Nagar Technical University (2024 - 2028)
+CGPA: 7.96 / 10
+
+SKILLS
+pandas, PyTorch, FastAPI, AWS, tool calling
+
+EXPERIENCE
+Software Intern, a Hyderabad SaaS company (Dec 2025-Feb 2026)
+- Cleaned 33k rows with pandas, handling missing values and duplicates.
+
+PROJECTS
+Expense Tracking Assistant
+- Deployed on AWS (EC2 and S3) with environment-based config.
+- Cleaned 24k rows with pandas, handling missing values and duplicates.
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.

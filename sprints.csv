@@ -1,0 +1,181 @@
+candidate_id,sprint,score,reviewer_note
+S0001,Frontend sprint,67,"Decent, but the README did not match the code."
+S0003,Backend sprint,60,"Correct output, slow approach. Could explain it when asked."
+S0009,Frontend sprint,44,Submitted late with no tests.
+S0010,Backend sprint,57,"Decent, but the README did not match the code."
+S0011,Frontend sprint,63,"Decent, but the README did not match the code."
+S0012,Frontend sprint,34,Submitted late with no tests.
+S0015,Frontend sprint,53,"Copied structure from a tutorial, could not explain parts of it."
+S0016,AI sprint,68,"Decent, but the README did not match the code."
+S0017,Data sprint,57,"Decent, but the README did not match the code."
+S0018,Frontend sprint,80,"Shipped a working version early, then improved it. Good commits."
+S0019,Data sprint,47,Incomplete. Core feature missing.
+S0020,AI sprint,69,"Decent, but the README did not match the code."
+S0022,AI sprint,59,"Decent, but the README did not match the code."
+S0027,AI sprint,77,"Clean, well-tested solution. Explained trade-offs clearly."
+S0028,Backend sprint,77,Strong. Handled edge cases nobody else did.
+S0030,Frontend sprint,77,Strong. Handled edge cases nobody else did.
+S0032,Frontend sprint,66,"Decent, but the README did not match the code."
+S0033,AI sprint,76,"Clean, well-tested solution. Explained trade-offs clearly."
+S0034,Backend sprint,52,Submitted late with no tests.
+S0035,Data sprint,53,Submitted late with no tests.
+S0036,AI sprint,23,Submitted late with no tests.
+S0037,Data sprint,54,"Copied structure from a tutorial, could not explain parts of it."
+S0038,Frontend sprint,71,"Decent, but the README did not match the code."
+S0040,Data sprint,49,"Copied structure from a tutorial, could not explain parts of it."
+S0041,Data sprint,58,"Decent, but the README did not match the code."
+S0042,Frontend sprint,63,"Correct output, slow approach. Could explain it when asked."
+S0043,AI sprint,66,"Correct output, slow approach. Could explain it when asked."
+S0044,Frontend sprint,50,"Copied structure from a tutorial, could not explain parts of it."
+S0045,AI sprint,59,"Decent, but the README did not match the code."
+S0049,Backend sprint,58,"Correct output, slow approach. Could explain it when asked."
+S0050,Backend sprint,79,"Shipped a working version early, then improved it. Good commits."
+S0054,Frontend sprint,68,"Correct output, slow approach. Could explain it when asked."
+S0055,Frontend sprint,42,Incomplete. Core feature missing.
+S0060,Backend sprint,57,Works on the happy path. Missed input validation.
+S0062,Frontend sprint,72,Works on the happy path. Missed input validation.
+S0063,Data sprint,42,Incomplete. Core feature missing.
+S0064,AI sprint,65,"Correct output, slow approach. Could explain it when asked."
+S0065,Data sprint,20,Submitted late with no tests.
+S0068,Frontend sprint,83,"Shipped a working version early, then improved it. Good commits."
+S0070,Backend sprint,69,Works on the happy path. Missed input validation.
+S0071,Backend sprint,76,"Shipped a working version early, then improved it. Good commits."
+S0072,Data sprint,67,Works on the happy path. Missed input validation.
+S0073,Backend sprint,67,"Correct output, slow approach. Could explain it when asked."
+S0076,AI sprint,62,"Decent, but the README did not match the code."
+S0078,Frontend sprint,66,"Correct output, slow approach. Could explain it when asked."
+S0079,Data sprint,76,Strong. Handled edge cases nobody else did.
+S0080,Backend sprint,50,"Copied structure from a tutorial, could not explain parts of it."
+S0084,Frontend sprint,75,"Clean, well-tested solution. Explained trade-offs clearly."
+S0085,AI sprint,71,Works on the happy path. Missed input validation.
+S0087,Data sprint,52,"Copied structure from a tutorial, could not explain parts of it."
+S0089,AI sprint,65,Works on the happy path. Missed input validation.
+S0094,AI sprint,63,"Correct output, slow approach. Could explain it when asked."
+S0096,Backend sprint,85,Strong. Handled edge cases nobody else did.
+S0097,Backend sprint,46,Submitted late with no tests.
+S0099,AI sprint,76,Strong. Handled edge cases nobody else did.
+S0100,Data sprint,44,Incomplete. Core feature missing.
+S0101,Data sprint,67,"Correct output, slow approach. Could explain it when asked."
+S0102,Frontend sprint,66,"Correct output, slow approach. Could explain it when asked."
+S0103,Backend sprint,60,"Correct output, slow approach. Could explain it when asked."
+S0105,AI sprint,69,Works on the happy path. Missed input validation.
+S0106,Frontend sprint,53,"Copied structure from a tutorial, could not explain parts of it."
+S0107,Data sprint,72,"Correct output, slow approach. Could explain it when asked."
+S0108,Backend sprint,55,"Correct output, slow approach. Could explain it when asked."
+S0111,Data sprint,71,"Decent, but the README did not match the code."
+S0113,Frontend sprint,63,Works on the happy path. Missed input validation.
+S0115,AI sprint,67,"Correct output, slow approach. Could explain it when asked."
+S0116,Frontend sprint,60,"Decent, but the README did not match the code."
+S0117,Frontend sprint,26,Incomplete. Core feature missing.
+S0118,AI sprint,38,"Copied structure from a tutorial, could not explain parts of it."
+S0120,Backend sprint,71,"Decent, but the README did not match the code."
+S0121,Frontend sprint,53,"Copied structure from a tutorial, could not explain parts of it."
+S0122,Frontend sprint,45,"Copied structure from a tutorial, could not explain parts of it."
+S0124,AI sprint,93,"Clean, well-tested solution. Explained trade-offs clearly."
+S0128,AI sprint,89,Strong. Handled edge cases nobody else did.
+S0129,Backend sprint,57,"Correct output, slow approach. Could explain it when asked."
+S0130,Data sprint,54,Submitted late with no tests.
+S0132,Backend sprint,66,Works on the happy path. Missed input validation.
+S0133,Data sprint,98,Strong. Handled edge cases nobody else did.
+S0134,Backend sprint,75,"Shipped a working version early, then improved it. Good commits."
+S0136,Frontend sprint,75,"Clean, well-tested solution. Explained trade-offs clearly."
+S0138,Data sprint,70,"Decent, but the README did not match the code."
+S0141,AI sprint,54,Incomplete. Core feature missing.
+S0148,Frontend sprint,30,Incomplete. Core feature missing.
+S0149,Data sprint,68,Works on the happy path. Missed input validation.
+S0150,AI sprint,58,"Correct output, slow approach. Could explain it when asked."
+S0151,AI sprint,55,"Correct output, slow approach. Could explain it when asked."
+S0152,Backend sprint,70,"Correct output, slow approach. Could explain it when asked."
+S0153,Backend sprint,49,"Copied structure from a tutorial, could not explain parts of it."
+S0154,Frontend sprint,81,"Clean, well-tested solution. Explained trade-offs clearly."
+S0155,Data sprint,61,Works on the happy path. Missed input validation.
+S0156,Backend sprint,42,"Copied structure from a tutorial, could not explain parts of it."
+S0157,Data sprint,71,Works on the happy path. Missed input validation.
+S0161,Frontend sprint,83,"Shipped a working version early, then improved it. Good commits."
+S0162,Backend sprint,71,"Correct output, slow approach. Could explain it when asked."
+S0164,Backend sprint,42,"Copied structure from a tutorial, could not explain parts of it."
+S0165,Backend sprint,59,"Correct output, slow approach. Could explain it when asked."
+S0166,Backend sprint,53,"Copied structure from a tutorial, could not explain parts of it."
+S0167,Frontend sprint,78,"Clean, well-tested solution. Explained trade-offs clearly."
+S0168,Frontend sprint,65,"Correct output, slow approach. Could explain it when asked."
+S0169,Frontend sprint,72,Works on the happy path. Missed input validation.
+S0170,Frontend sprint,77,"Clean, well-tested solution. Explained trade-offs clearly."
+S0171,Frontend sprint,55,Works on the happy path. Missed input validation.
+S0172,Data sprint,64,"Decent, but the README did not match the code."
+S0174,Data sprint,53,Incomplete. Core feature missing.
+S0175,Frontend sprint,47,Submitted late with no tests.
+S0178,AI sprint,71,"Decent, but the README did not match the code."
+S0179,AI sprint,64,Works on the happy path. Missed input validation.
+S0180,Data sprint,70,"Correct output, slow approach. Could explain it when asked."
+S0181,Data sprint,60,"Correct output, slow approach. Could explain it when asked."
+S0182,Backend sprint,68,"Correct output, slow approach. Could explain it when asked."
+S0184,Backend sprint,74,"Correct output, slow approach. Could explain it when asked."
+S0187,Data sprint,28,Submitted late with no tests.
+S0188,Backend sprint,80,"Clean, well-tested solution. Explained trade-offs clearly."
+S0191,Backend sprint,75,Strong. Handled edge cases nobody else did.
+S0194,Data sprint,60,Works on the happy path. Missed input validation.
+S0197,AI sprint,58,Works on the happy path. Missed input validation.
+S0200,Backend sprint,57,"Decent, but the README did not match the code."
+S0201,Backend sprint,62,Works on the happy path. Missed input validation.
+S0202,AI sprint,68,Works on the happy path. Missed input validation.
+S0204,Data sprint,68,"Correct output, slow approach. Could explain it when asked."
+S0207,AI sprint,67,"Decent, but the README did not match the code."
+S0208,AI sprint,65,Works on the happy path. Missed input validation.
+S0209,Frontend sprint,50,"Copied structure from a tutorial, could not explain parts of it."
+S0211,Data sprint,61,"Correct output, slow approach. Could explain it when asked."
+S0212,Frontend sprint,98,Strong. Handled edge cases nobody else did.
+S0213,AI sprint,65,"Decent, but the README did not match the code."
+S0215,Data sprint,50,"Copied structure from a tutorial, could not explain parts of it."
+S0216,Data sprint,90,"Shipped a working version early, then improved it. Good commits."
+S0220,Data sprint,49,Incomplete. Core feature missing.
+S0222,Frontend sprint,74,Works on the happy path. Missed input validation.
+S0223,Frontend sprint,45,Incomplete. Core feature missing.
+S0225,Frontend sprint,58,"Correct output, slow approach. Could explain it when asked."
+S0227,Data sprint,70,"Decent, but the README did not match the code."
+S0229,AI sprint,65,Works on the happy path. Missed input validation.
+S0230,AI sprint,74,"Correct output, slow approach. Could explain it when asked."
+S0231,Frontend sprint,62,"Correct output, slow approach. Could explain it when asked."
+S0232,Data sprint,66,"Decent, but the README did not match the code."
+S0233,Backend sprint,68,"Decent, but the README did not match the code."
+S0234,AI sprint,44,Incomplete. Core feature missing.
+S0235,Frontend sprint,68,Works on the happy path. Missed input validation.
+S0237,Frontend sprint,83,"Shipped a working version early, then improved it. Good commits."
+S0238,Backend sprint,41,Submitted late with no tests.
+S0239,Frontend sprint,61,Works on the happy path. Missed input validation.
+S0240,Data sprint,84,Strong. Handled edge cases nobody else did.
+S0242,AI sprint,57,"Correct output, slow approach. Could explain it when asked."
+S0245,AI sprint,98,"Clean, well-tested solution. Explained trade-offs clearly."
+S0246,Backend sprint,55,"Decent, but the README did not match the code."
+S0247,Frontend sprint,60,"Decent, but the README did not match the code."
+S0249,Data sprint,57,Works on the happy path. Missed input validation.
+S0251,Frontend sprint,22,Incomplete. Core feature missing.
+S0252,Frontend sprint,42,Submitted late with no tests.
+S0253,Data sprint,87,"Shipped a working version early, then improved it. Good commits."
+S0254,AI sprint,46,Incomplete. Core feature missing.
+S0256,AI sprint,54,Incomplete. Core feature missing.
+S0257,Frontend sprint,70,"Decent, but the README did not match the code."
+S0259,Frontend sprint,68,Works on the happy path. Missed input validation.
+S0260,AI sprint,56,"Decent, but the README did not match the code."
+S0261,Frontend sprint,65,Works on the happy path. Missed input validation.
+S0263,Data sprint,54,Incomplete. Core feature missing.
+S0265,Backend sprint,64,"Correct output, slow approach. Could explain it when asked."
+S0267,Frontend sprint,45,"Copied structure from a tutorial, could not explain parts of it."
+S0268,Backend sprint,58,"Decent, but the README did not match the code."
+S0269,Data sprint,53,Submitted late with no tests.
+S0272,Data sprint,91,"Shipped a working version early, then improved it. Good commits."
+S0273,Frontend sprint,49,Submitted late with no tests.
+S0274,AI sprint,58,Works on the happy path. Missed input validation.
+S0276,AI sprint,94,Strong. Handled edge cases nobody else did.
+S0278,Backend sprint,75,Strong. Handled edge cases nobody else did.
+S0279,AI sprint,76,"Clean, well-tested solution. Explained trade-offs clearly."
+S0281,Frontend sprint,75,"Clean, well-tested solution. Explained trade-offs clearly."
+S0283,Frontend sprint,49,Incomplete. Core feature missing.
+S0284,Frontend sprint,83,"Shipped a working version early, then improved it. Good commits."
+S0285,AI sprint,71,Works on the happy path. Missed input validation.
+S0288,Frontend sprint,94,"Clean, well-tested solution. Explained trade-offs clearly."
+S0289,Frontend sprint,44,Incomplete. Core feature missing.
+S0291,Backend sprint,80,"Clean, well-tested solution. Explained trade-offs clearly."
+S0295,Backend sprint,44,Incomplete. Core feature missing.
+S0296,AI sprint,77,"Clean, well-tested solution. Explained trade-offs clearly."
+S0297,Frontend sprint,54,Submitted late with no tests.
+S0300,Backend sprint,58,Works on the happy path. Missed input validation.

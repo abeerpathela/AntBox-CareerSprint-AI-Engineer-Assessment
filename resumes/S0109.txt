@@ -1,0 +1,20 @@
+PARTH NAIDU
+parth.naidu34@gmail.com | +91 79023 57390 | github.com/parthnai872 | Bengaluru
+
+EDUCATION
+B.Tech CSE, Riverside Institute of Technology (2024 - 2028)
+CGPA: 8.24 / 10
+
+SKILLS
+FastAPI, PostgreSQL, SQL, pytest, Git, Redis, Django, Flask, tool calling, PyTorch
+
+PROJECTS
+Farmers Market Dashboard
+- Built an agent that calls tools (search, calendar, database) and stops for human approval on risky actions.
+- Wrote the backend in FastAPI with background tasks for a farmers market.
+- Fine-tuned a small PyTorch model and tracked validation loss.
+
+Expense Tracking Tracker
+- Wrote 29 pytest tests covering edge cases.
+- Managed the code on GitHub with pull requests and reviews.
+- Served the model behind a Flask API for expense tracking.

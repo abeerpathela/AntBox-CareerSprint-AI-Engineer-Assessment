@@ -274,6 +274,77 @@ def verify_span(span: str, source_text: str) -> bool:
     return normalized_span in normalized_source
 
 
+_CLAIM_STOP = {
+    "uses", "use", "used", "using", "has", "have", "had", "with", "and", "the",
+    "for", "from", "career", "sprint", "reviewer", "note", "skill", "skills",
+    "strong", "good", "great", "solid", "experience", "experienced", "know",
+    "knows", "knowledge", "candidate", "candidates", "role", "intern",
+    "internship", "team", "person", "people",
+}
+
+# Curated, one-way technical aliases. Kept deliberately tiny: only spellings that
+# are unambiguously the same tool/idea are collapsed, so the matcher stops calling
+# "PostgreSQL" a hallucination when the span says "SQL" without opening the door to
+# genuinely unrelated claims.
+_CLAIM_ALIASES = {
+    "postgres": "sql", "postgresql": "sql", "mysql": "sql", "sqlite": "sql",
+    "fastapi": "api",
+    "node": "javascript", "nodejs": "javascript", "node.js": "javascript",
+    "kubernetes": "k8s",
+}
+
+
+def _claim_tokens(text: str) -> list[str]:
+    """Significant, alias-normalized tokens of a claim/span (order-preserving, unique)."""
+    out: list[str] = []
+    for raw in re.findall(r"[A-Za-z0-9.+#/&]{3,}", text.lower()):
+        if raw in _CLAIM_STOP:
+            continue
+        token = _CLAIM_ALIASES.get(raw, raw)
+        if token not in out:
+            out.append(token)
+    return out
+
+
+def _shared_stem(left: str, right: str) -> bool:
+    """True when two >=4-char tokens share a >=4-char prefix (built/building,
+    microservice/microservices) without matching accidental short overlaps."""
+    if len(left) < 4 or len(right) < 4:
+        return False
+    shared = 0
+    for lchar, rchar in zip(left, right):
+        if lchar != rchar:
+            break
+        shared += 1
+    return shared >= 4
+
+
+def _token_in_span(token: str, span_low: str, span_tokens: set[str]) -> bool:
+    if token in span_low or token in span_tokens:
+        return True
+    return any(_shared_stem(token, other) for other in span_tokens)
+
+
+def claim_supported(claim: str, span: str) -> bool:
+    """Second grounding level: is the claim evidenced by its cited verbatim span?
+
+    "No span, no claim" guarantees the span exists; this guarantees the claim itself
+    does not extrapolate beyond that span. A claim made only of evidential stop-words
+    is trivially supported. Otherwise at least one significant claim token must appear
+    in the span as-is, via a shared stem, or via a curated alias. Unrelated claims
+    (e.g. "Led a 10-person ML team" against "Python, Docker") still fail.
+    """
+    if not span:
+        return False
+    tokens = _claim_tokens(claim)
+    if not tokens:
+        return True
+    span_low = span.lower()
+    span_tokens = set(_claim_tokens(span))
+    span_tokens.update(re.findall(r"[A-Za-z0-9.+#/&]{3,}", span_low))
+    return any(_token_in_span(token, span_low, span_tokens) for token in tokens)
+
+
 def wrap_untrusted(text: str) -> str:
     """Keep the raw resume intact for span checks; escape a forged closing tag."""
     safe = text.replace(UNTRUSTED_CLOSE, "<\\/untrusted_resume_data>")

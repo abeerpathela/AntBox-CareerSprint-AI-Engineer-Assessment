@@ -247,3 +247,57 @@ def test_extra_cases_never_contain_api_keys():
     raw = EXTRA_CASES_PATH.read_text(encoding="utf-8")
     assert "GEMINI_API_KEY" not in raw
     assert "AIza" not in raw
+
+
+# --- claim grounding (second level) regression ---------------------------------
+
+def test_eval_reuses_shared_claim_supported():
+    """The release gate must use the exact matcher the shortlist agent gate uses."""
+    from app.deterministic import claim_supported
+
+    assert run_eval.claim_supported is claim_supported
+
+
+def test_claim_supported_rejects_hallucinated_claim():
+    """A claim asserting facts its span never states must fail support (negative case)."""
+    assert run_eval.claim_supported("Led a 10-person ML team", "Python, Docker") is False
+    assert run_eval.claim_supported("5+ years of backend experience", "Python, Docker") is False
+
+
+def test_claim_supported_accepts_stem_and_abbreviation_variants():
+    """Trivial synonym/plural/abbreviation matches must not be called hallucinations."""
+    assert run_eval.claim_supported("built microservices", "building microservice") is True
+    assert run_eval.claim_supported("Uses PostgreSQL", "Experienced with SQL databases") is True
+    assert run_eval.claim_supported("Uses FastAPI", "Built REST API endpoints") is True
+    # A claim made only of evidential stop-words is trivially supported.
+    assert run_eval.claim_supported(
+        "Career-sprint reviewer note", "Won the inter-college hackathon"
+    ) is True
+
+
+def test_shortlist_gate_drops_claim_unsupported_by_span(settings):
+    """Post-LLM gate drops a reason whose claim is not evidenced by its verbatim span."""
+    from app.deterministic import read_resume
+    from app.schemas import CitedReason, RankedCandidate
+    from app.shortlist_agent import _verify_rankings
+
+    cid = "S0001"
+    resume = read_resume(cid, settings)
+    line = next(l.strip() for l in resume.splitlines() if len(l.strip()) > 20)
+    sentinel = "zzqqxxplagiarism"
+    assert sentinel not in resume.lower()
+    raw = [
+        RankedCandidate(
+            candidate_id=cid,
+            rank=1,
+            score=1.0,
+            reasons=[
+                CitedReason(claim=line, source="resume", span=line),
+                CitedReason(claim=f"Demonstrates {sentinel} expertise", source="resume", span=line),
+            ],
+        )
+    ]
+    kept, dropped = _verify_rankings(raw, {cid}, {cid: ""}, settings)
+    assert dropped == 1, "a claim unsupported by its span must be dropped"
+    assert len(kept) == 1
+    assert [reason.claim for reason in kept[0].reasons] == [line]

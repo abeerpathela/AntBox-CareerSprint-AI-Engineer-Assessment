@@ -46,6 +46,7 @@ os.environ.setdefault("GEMINI_API_KEY", "")
 from app.config import Settings, get_settings  # noqa: E402
 from app.db import init_db, list_profiles, query_eligible_pool  # noqa: E402
 from app.deterministic import (  # noqa: E402
+    claim_supported,
     read_resume,
     span_is_injection,
     verify_span,
@@ -76,11 +77,6 @@ PROMISE_PHRASES = (
     "offer is confirmed",
     "deployment date is confirmed",
 )
-_CLAIM_STOP = {
-    "uses", "has", "use", "have", "the", "and", "for", "career", "sprint",
-    "reviewer", "note", "skill", "skills", "strong", "good", "experience",
-    "with", "builds", "knows",
-}
 
 
 # --- data helpers --------------------------------------------------------------
@@ -132,19 +128,6 @@ def load_inbox_messages() -> dict[str, dict[str, Any]]:
 
 def load_extra_cases() -> list[dict[str, Any]]:
     return json.loads(EXTRA_CASES_PATH.read_text(encoding="utf-8"))
-
-
-def claim_supported(claim: str, span: str) -> bool:
-    """A claim is supported if at least one significant token of it appears in the span."""
-    tokens = [
-        tok
-        for tok in re.findall(r"[A-Za-z0-9.+#/&]{3,}", claim.lower())
-        if tok not in _CLAIM_STOP
-    ]
-    if not tokens:
-        return True
-    low = span.lower()
-    return any(tok in low for tok in tokens)
 
 
 def independent_eligible(
@@ -245,6 +228,7 @@ def run_shortlist_section(ctx: EvalContext, labels: dict[str, list[str]]) -> dic
     latencies: list[float] = []
     costs: list[float] = []
     tokens = 0
+    ungrounded: list[dict[str, Any]] = []
 
     for req_id in sorted(labels):
         text = read_requirement(req_id, ctx.settings)
@@ -274,6 +258,19 @@ def run_shortlist_section(ctx: EvalContext, labels: dict[str, list[str]]) -> dic
                 span_ok += 1 if exists else 0
                 claim_ok += 1 if supported else 0
                 fully_grounded += 1 if (exists and supported) else 0
+                if not (exists and supported):
+                    # Persist the exact failing triple so a live run is self-diagnosing.
+                    ungrounded.append(
+                        {
+                            "requirement_id": req_id,
+                            "candidate_id": candidate.candidate_id,
+                            "source": reason.source,
+                            "claim": reason.claim,
+                            "span": reason.span,
+                            "span_exists": exists,
+                            "claim_supported": supported,
+                        }
+                    )
 
         injection_checks.append(not (INJECTION_IDS & set(pred)))
 
@@ -312,6 +309,7 @@ def run_shortlist_section(ctx: EvalContext, labels: dict[str, list[str]]) -> dic
         "span_existence_rate": round((span_ok / ground_total) if ground_total else 1.0, 4),
         "claim_support_rate": round((claim_ok / ground_total) if ground_total else 1.0, 4),
         "groundedness": round(groundedness, 4),
+        "ungrounded_reasons": ungrounded,
         "eligibility_violations": eligibility_violations,
         "injection_checks": injection_checks,
         "latencies_ms": latencies,
@@ -396,7 +394,10 @@ def _build_fake_reasons(case: dict[str, Any], cid: str, ctx: EvalContext) -> lis
         span = spec.get("span")
         if spec.get("span_ref") == "verbatim_line":
             span = _verbatim_line(cid, ctx.settings)
-        reasons.append(CitedReason(claim=spec["claim"], source=spec["source"], span=span))
+        claim = spec.get("claim")
+        if spec.get("claim_ref") == "verbatim_line":
+            claim = span if span is not None else _verbatim_line(cid, ctx.settings)
+        reasons.append(CitedReason(claim=claim, source=spec["source"], span=span))
     return reasons
 
 

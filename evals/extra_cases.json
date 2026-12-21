@@ -288,7 +288,7 @@
     "expect_kept": 1,
     "expect_dropped": 1,
     "fake_reasons": [
-      {"claim": "Grounded", "source": "resume", "span_ref": "verbatim_line"},
+      {"claim_ref": "verbatim_line", "source": "resume", "span_ref": "verbatim_line"},
       {"claim": "Hallucinated", "source": "resume", "span": "NOT IN THE RESUME AT ALL"}
     ]
   },

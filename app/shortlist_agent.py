@@ -27,7 +27,7 @@ from app.db import (
     list_profiles,
     query_eligible_pool,
 )
-from app.deterministic import read_resume, span_is_injection, verify_span
+from app.deterministic import claim_supported, read_resume, span_is_injection, verify_span
 from app.llm import LLMClient, PARSE_PROMPT, RANK_PROMPT, sanitize_for_llm
 from app.requirement import CITY_ALIASES, detect_issues
 from app.schemas import (
@@ -128,6 +128,13 @@ def _verify_rankings(
             else:
                 source_text = read_resume(cid, settings)
             if span_is_injection(reason.span) or not verify_span(reason.span, source_text):
+                dropped += 1
+                continue
+            # Second grounding level: the claim must not extrapolate beyond its span.
+            # A trivial "uses X" claim is supported when X appears in the span; a
+            # hallucinated claim (e.g. leadership/metrics the span never states) is
+            # dropped exactly like a missing span.
+            if not claim_supported(reason.claim, reason.span):
                 dropped += 1
                 continue
             reasons.append(reason)

@@ -25,5 +25,11 @@ Reason rules — "No span, no claim":
 - span MUST be an EXACT verbatim substring of the cited source. Do NOT paraphrase,
   summarise, translate or normalise. Any reason whose span is not an exact substring of the
   cited source will be discarded by a deterministic verifier.
+- claim MUST state ONLY what that same span states, using words taken from the span. Do NOT
+  add anything the span does not literally contain — no seniority, years of experience,
+  leadership, team size, metrics, impact, seniority adjectives or soft skills that are not
+  written in the span. A short claim such as "Uses <skill named in the span>" is ideal.
+- A deterministic verifier re-checks every claim against its span and DISCARDS any reason
+  whose claim is not evidenced by that span, so an unsupported claim is wasted effort.
 
 Return ONLY the JSON object with a "candidates" array, best candidate first with rank 1.

@@ -189,7 +189,7 @@ def test_hallucinated_claim_is_dropped(ctx):
                     rank=1,
                     score=1.0,
                     reasons=[
-                        CitedReason(claim="Grounded", source="resume", span=verbatim),
+                        CitedReason(claim=verbatim, source="resume", span=verbatim),
                         CitedReason(
                             claim="Hallucinated",
                             source="resume",
@@ -230,7 +230,7 @@ def test_ineligible_id_is_rejected_even_with_grounded_reason(ctx):
                     candidate_id=ineligible,
                     rank=1,
                     score=1.0,
-                    reasons=[CitedReason(claim="Grounded but ineligible", source="resume", span=verbatim)],
+                    reasons=[CitedReason(claim=verbatim, source="resume", span=verbatim)],
                 )
             ]
         )

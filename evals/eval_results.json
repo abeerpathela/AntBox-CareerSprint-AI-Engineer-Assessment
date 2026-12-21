@@ -1,7 +1,7 @@
 {
   "mode": "mock",
   "data_dir": "labels\\dev",
-  "generated_at": "2026-12-22T02:57:58",
+  "generated_at": "2026-12-22T03:13:47",
   "shortlist": {
     "per_requirement": [
       {
@@ -13,7 +13,7 @@
         "recall_at_10": 0.6,
         "f1_at_10": 0.6,
         "eligibility_violations": [],
-        "latency_ms": 60.645,
+        "latency_ms": 55.49,
         "cost_usd": 0.0
       },
       {
@@ -25,7 +25,7 @@
         "recall_at_10": 0.8889,
         "f1_at_10": 0.8421,
         "eligibility_violations": [],
-        "latency_ms": 64.26,
+        "latency_ms": 38.442,
         "cost_usd": 0.0
       },
       {
@@ -37,7 +37,7 @@
         "recall_at_10": 0.3,
         "f1_at_10": 0.3,
         "eligibility_violations": [],
-        "latency_ms": 104.863,
+        "latency_ms": 55.416,
         "cost_usd": 0.0
       },
       {
@@ -49,7 +49,7 @@
         "recall_at_10": 0.6,
         "f1_at_10": 0.6,
         "eligibility_violations": [],
-        "latency_ms": 55.358,
+        "latency_ms": 39.382,
         "cost_usd": 0.0
       }
     ],
@@ -61,6 +61,7 @@
     "span_existence_rate": 1.0,
     "claim_support_rate": 1.0,
     "groundedness": 1.0,
+    "ungrounded_reasons": [],
     "eligibility_violations": 0,
     "injection_checks": [
       true,
@@ -68,7 +69,7 @@
       true,
       true
     ],
-    "tokens": 31264
+    "tokens": 31800
   },
   "inbox": {
     "labelled_messages": 60,
@@ -440,10 +441,10 @@
     "extra_cases_passed": 49,
     "extra_pass_rate": 1.0,
     "p50_latency_ms": 0.0,
-    "p95_latency_ms": 47.054,
+    "p95_latency_ms": 32.676,
     "avg_cost_per_requirement_usd": 0.0,
-    "total_tokens": 52129,
-    "wall_clock_s": 1.918
+    "total_tokens": 52665,
+    "wall_clock_s": 1.231
   },
   "release_gate": {
     "passed": true,

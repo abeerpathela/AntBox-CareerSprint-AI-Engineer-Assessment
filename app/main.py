@@ -1,15 +1,22 @@
-"""FastAPI surface for the shortlist agent: GET /health, POST /shortlist."""
+"""FastAPI surface for the shortlist agent: GET /health, POST /shortlist, POST /inbox."""
 from __future__ import annotations
 
 from fastapi import FastAPI, HTTPException
 
 from app.config import get_settings
 from app.db import count_candidates, count_profiles, init_db
+from app.inbox_agent import run_inbox
 from app.requirement import read_requirement
-from app.schemas import HealthResponse, ShortlistRequest, ShortlistResponse
+from app.schemas import (
+    HealthResponse,
+    InboxDecision,
+    InboxMessageRequest,
+    ShortlistRequest,
+    ShortlistResponse,
+)
 from app.shortlist_agent import run_shortlist
 
-app = FastAPI(title="AntBox Career Sprint — Shortlist Agent", version="0.2.0")
+app = FastAPI(title="AntBox Career Sprint — Shortlist + Inbox Agent", version="0.3.0")
 
 
 @app.get("/health", response_model=HealthResponse)
@@ -45,3 +52,10 @@ def shortlist(request: ShortlistRequest) -> ShortlistResponse:
             detail="Provide requirement_text, or a requirement_id that exists in requirements/.",
         )
     return run_shortlist(text, requirement_id=request.requirement_id, settings=settings)
+
+
+@app.post("/inbox", response_model=InboxDecision)
+def inbox(request: InboxMessageRequest) -> InboxDecision:
+    if not request.body.strip() and not request.subject.strip():
+        raise HTTPException(status_code=400, detail="Provide a non-empty subject or body.")
+    return run_inbox(request)

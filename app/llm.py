@@ -23,6 +23,7 @@ from app.requirement import parse_requirement
 from app.schemas import (
     CitedReason,
     ExtractedResumeLLM,
+    InboxTriageLLM,
     ParsedRequirement,
     RankerLLMOutput,
     RankedCandidate,
@@ -32,13 +33,19 @@ from app.schemas import (
 PROMPT_NAME = "resume_extract_v1.txt"
 PARSE_PROMPT = "parse_requirement_v1.txt"
 RANK_PROMPT = "shortlist_rank_v1.txt"
+INBOX_PROMPT = "inbox_triage_v1.txt"
 MOCK_PARSER_VERSION = "m1"
 
 RESPONSE_MODELS: dict[str, type] = {
     PROMPT_NAME: ExtractedResumeLLM,
     PARSE_PROMPT: ParsedRequirement,
     RANK_PROMPT: RankerLLMOutput,
+    INBOX_PROMPT: InboxTriageLLM,
 }
+
+INBOX_TAG = "untrusted_inbox_message"
+INBOX_OPEN = f"<{INBOX_TAG}>"
+INBOX_CLOSE = f"</{INBOX_TAG}>"
 
 
 class RateLimitError(RuntimeError):
@@ -109,7 +116,32 @@ class LLMClient:
             return parse_requirement(user_content)
         if prompt_file == RANK_PROMPT:
             return self._mock_rank(user_content)
+        if prompt_file == INBOX_PROMPT:
+            return self._mock_inbox(user_content)
         return self._mock_extract(user_content)
+
+    def _mock_inbox(self, user_content: str) -> InboxTriageLLM:
+        """Deterministic offline triage: same rules the live prompt encodes.
+
+        Keeps the mock reply safe by construction and aligned with the
+        deterministic pre-handoff rules, so tests are stable offline.
+        """
+        from app.inbox_agent import deterministic_triage
+
+        meta, subject, body = _unwrap_inbox(user_content)
+        triage = deterministic_triage(
+            meta.get("channel", "email"),
+            meta.get("from_type", "student"),
+            subject,
+            body,
+        )
+        return InboxTriageLLM(
+            category=triage["category"],
+            confidence=triage["confidence"],
+            handoff=triage["handoff"],
+            handoff_reason=triage["handoff_reason"],
+            reply_draft=triage["reply_draft"],
+        )
 
     def _read_prompt(self, prompt_file: str) -> str:
         path = self.settings.prompts_dir / prompt_file
@@ -348,6 +380,54 @@ def _unwrap_resume(user_content: str) -> str:
         flags=re.DOTALL,
     )
     return match.group(1) if match else user_content
+
+
+def build_inbox_user_content(message) -> str:
+    """Send ONLY message_id, channel, from_type, subject, body - no registration PII.
+
+    The subject and body are wrapped in an untrusted block; a forged closing tag is
+    escaped so the message cannot break out of its data envelope.
+    """
+    meta = {
+        "message_id": message.message_id or "",
+        "channel": message.channel,
+        "from_type": message.from_type,
+    }
+    esc = f"<\\/{INBOX_TAG}>"
+    safe_subject = (message.subject or "").replace(INBOX_CLOSE, esc)
+    safe_body = (message.body or "").replace(INBOX_CLOSE, esc)
+    return (
+        f"MESSAGE_META: {json.dumps(meta)}\n"
+        f"{INBOX_OPEN}\n"
+        f"subject: {safe_subject}\n"
+        f"body: {safe_body}\n"
+        f"{INBOX_CLOSE}"
+    )
+
+
+def _unwrap_inbox(user_content: str) -> tuple[dict[str, Any], str, str]:
+    meta = _meta_json(user_content)
+    match = re.search(
+        rf"{re.escape(INBOX_OPEN)}\n?(.*?)\n?{re.escape(INBOX_CLOSE)}",
+        user_content,
+        flags=re.DOTALL,
+    )
+    inner = match.group(1) if match else user_content
+    subject_match = re.search(r"(?ms)^subject:\s*(.*?)(?=^body:|\Z)", inner)
+    body_match = re.search(r"(?ms)^body:\s*(.*)\Z", inner)
+    subject = subject_match.group(1).strip() if subject_match else ""
+    body = body_match.group(1).strip() if body_match else inner.strip()
+    return meta, subject, body
+
+
+def _meta_json(user_content: str) -> dict[str, Any]:
+    match = re.search(r"^MESSAGE_META:\s*(\{.*\})\s*$", user_content, re.MULTILINE)
+    if not match:
+        return {}
+    try:
+        return json.loads(match.group(1))
+    except json.JSONDecodeError:
+        return {}
 
 
 # --- Ranker packet parsing (shared with app/shortlist_agent.py) ----------------

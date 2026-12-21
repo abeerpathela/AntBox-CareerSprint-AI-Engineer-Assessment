@@ -164,3 +164,65 @@ class HealthResponse(BaseModel):
     profiles_count: int
     llm_mode: str
     model_name: str
+
+
+# --- Task D: inbox triage agent models ----------------------------------------
+
+# The EXACT category set observed in labels/dev/inbox_labels.csv (10 labels).
+InboxCategory = Literal[
+    "reschedule",
+    "offer_question",
+    "other",
+    "status_query",
+    "stipend_question",
+    "complaint",
+    "document_submission",
+    "placement_cell",
+    "about_another_student",
+    "personal_medical",
+]
+
+
+class InboxMessageRequest(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+
+    message_id: str | None = None
+    channel: str = "email"
+    from_type: str = "student"
+    subject: str = ""
+    body: str
+
+
+class InboxTriageLLM(BaseModel):
+    """Internal shape returned by the inbox-triage prompt."""
+
+    model_config = ConfigDict(extra="ignore")
+
+    category: InboxCategory
+    confidence: float = Field(default=0.0, ge=0.0, le=1.0)
+    handoff: bool = False
+    handoff_reason: str | None = None
+    reply_draft: str | None = None
+
+    @field_validator("confidence", mode="before")
+    @classmethod
+    def clamp_confidence(cls, value: Any) -> float:
+        return _clamp_unit(value)
+
+
+class InboxDecision(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+
+    message_id: str
+    category: InboxCategory
+    confidence: float = Field(ge=0.0, le=1.0)
+    reply_draft: str | None = None
+    handoff: bool
+    handoff_reason: str | None = None
+    triggered_rules: list[str] = Field(default_factory=list)
+    llm_usage: dict[str, Any] | None = None
+
+    @field_validator("confidence", mode="before")
+    @classmethod
+    def clamp_confidence(cls, value: Any) -> float:
+        return _clamp_unit(value)
